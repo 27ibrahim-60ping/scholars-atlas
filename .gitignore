@@ -1,0 +1,6 @@
+canvas_test/node_modules/
+canvas_test/bundle.js
+canvas_test/shots/
+canvas_test/assets/relief4.webp
+geo/__pycache__/
+geo/p2/*_bd.html

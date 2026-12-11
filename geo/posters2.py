@@ -11,14 +11,17 @@ TITLE={'early':('I','Early','From the Tābiʿūn to the end of the fourth centur
        'middle':('II','Middle','The fifth to the eighth centuries AH'),
        'later':('III','Later','The ninth century AH to the present')}
 MAPW,MAPH=562,206
+NUMS_PER_LINE=7
+# places drawn in a closer inset are left out of a wider one
+INSET_SKIP={'later':{'C':{'jizan','rukubah','najamiyyah','samitah','jaradiyah'}}}
 CROP={'early':(-9.5,73,14.5,45.2),'middle':(-10.5,66,15,45.2),'later':(-16.5,89.5,4.5,45.4)}
 # insets: (name, lon0,lon1,lat0,lat1, x_mm,y_mm,w_mm,h_mm, z)  position inside map frame
 INSETS={
  'early':[('A','al-Shām',34.2,37.6,31.0,34.6, 6,88,92,112,10),('B','al-ʿIrāq',42.6,48.4,30.0,34.6, 104,124,120,76,7)],
  'middle':[('A','al-Shām',34.2,37.6,31.0,34.6, 6,88,92,112,10),('B','al-ʿIrāq and al-Jazīrah',38.6,45.6,32.6,37.4, 104,124,108,76,7)],
- 'later':[('A','Najd',43.3,47.6,23.4,27.2, 150,80,104,120,10),('B','Jāzān',42.3,43.9,16.45,17.75, 6,134,88,66,10)],
+ 'later':[('A','Najd',43.3,47.6,23.4,27.2, 150,80,104,120,10),('B','Jāzān',42.45,43.12,16.48,16.98, 334,6,104,60,10),('C','al-Yaman',43.05,44.85,13.95,17.15, 6,96,86,104,7),('D','Miṣr',29.6,31.6,29.8,31.4, 444,6,112,60,7)],
 }
-SRCS={'siyar':'Siyar','durar':'Durar','daw':'Ḍawʾ','kawakib':'Kawākib','khulasa':'Khulāṣah','silk':'Silk','badr':'Badr','aclam':'Aʿlām','dsn':'Durar Saniyyah','tadhkira':'Tadhkirah','nuzhat':'Nuzhah','majmu-hammad':'Majmūʿ','wasitiyyah':'Wāsiṭiyyah','mujam':'Muʿjam Jāmiʿ','watan':'al-Waṭan','royal-court':'Royal Court','jabiri-tarjamah':'Tarjamah','banna-sirah':'Sīrah','multaqa':'Multaqā','subayyil':'al-Subayyil','bayan-99':'al-Bayān','hayat-albani':'Ḥayāt al-Albānī','jami-uthaymin':'al-Jāmiʿ (al-ʿUthaymīn)','tarjamat-muqbil':'Tarjamat Muqbil','hayat-hakami':'Ḥayāt al-Ḥakamī','fatawa-afifi':'Fatāwā ʿAfīfī','tarjamat-hilali':'Tarjamat al-Hilālī'}
+SRCS={'siyar':'Siyar','durar':'Durar','daw':'Ḍawʾ','kawakib':'Kawākib','khulasa':'Khulāṣah','silk':'Silk','badr':'Badr','aclam':'Aʿlām','dsn':'Durar Saniyyah','tadhkira':'Tadhkirah','nuzhat':'Nuzhah','majmu-hammad':'Majmūʿ','wasitiyyah':'Wāsiṭiyyah','mujam':'Muʿjam Jāmiʿ','watan':'al-Waṭan','royal-court':'Royal Court','jabiri-tarjamah':'Tarjamah','banna-sirah':'Sīrah','multaqa':'Multaqā','subayyil':'al-Subayyil','bayan-99':'al-Bayān','hayat-albani':'Ḥayāt al-Albānī','jami-uthaymin':'al-Jāmiʿ (al-ʿUthaymīn)','tarjamat-muqbil':'Tarjamat Muqbil','hayat-hakami':'Ḥayāt al-Ḥakamī','fatawa-afifi':'Fatāwā ʿAfīfī','tarjamat-hilali':'Tarjamat al-Hilālī','takillah':'Tarjamah (al-Takillah)','watan-luhaydan':'al-Waṭan','dibaj':'Dībāj'}
 FONT_I=os.path.join(os.path.dirname(__file__),'fonts_local','CormorantGaramond-Italic.ttf')
 _fcache={}
 def textw(t,size_mm,font=FONT_I):
@@ -58,6 +61,7 @@ def hires_paths(ll,margin=0.6):
     return land,lakes
 def backdrop(tag,vb,wmm,hmm,dpi,z,exag,ll=None):
     x0,y0,x1,y1=vb; wpx=int(round(wmm/25.4*dpi)); hpx=int(round(hmm/25.4*dpi))
+    if os.environ.get('REUSE_BD') and os.path.exists(f'{OUT}/{tag}_bd.jpg'): return f'{tag}_bd.jpg'
     rel=f'{OUT}/{tag}_relief.jpg'; RL.render(vb,wpx,hpx,z,exag,rel,quality=92)
     saved=(RM.G['land'],RM.G['lakes'])
     if ll is not None:
@@ -81,10 +85,11 @@ def primary(s):
     return (l[-1] if l else s['places'][-1])['key']
 def ref(s):
     src=s['source']
-    if s['verification']=='unverified' or src['key'] not in SRCS:
-        # no 'not verified' tag (user request): show the named work if there is one, otherwise leave the source cell empty
-        if src['key']=='none' or src['key'] not in SRCS: return ''
-        return SRCS[src['key']]
+    if src['key'] not in SRCS:
+        # marked † (owner decision, 11 Dec 2026): no source was consulted
+        if s['verification']=='unverified': return 'no source consulted'
+        raise SystemExit('poster: no short name for source '+src['key']+' ('+s['id']+'); add it to SRCS')
+    if s['verification']=='unverified': return SRCS[src['key']]
     if src['volume']: return SRCS[src['key']]+' '+str(src['volume'])+'/'+str(src['page'])
     if src['page']: return SRCS[src['key']]+' p. '+str(src['page'])
     return SRCS[src['key']]
@@ -101,7 +106,7 @@ def place_labels(items,obst,frame,u):
     placed=list(obst); out=[]
     for it in items:
         x,y,r,w,h=it['x'],it['y'],it['r'],it['w'],it['h']; done=None
-        for ring_i,dist in enumerate([0.9,2.2,4.0,6.5,9.5]):
+        for ring_i,dist in enumerate([0.9,2.2,4.0,6.5,9.5,13.0,17.0,22.0]):
             for ang in [0,180,-30,30,150,-150,-90,90,-60,60,-120,120]:
                 a=math.radians(ang); d=r+dist*u
                 ax=x+math.cos(a)*d; ay=y+math.sin(a)*d
@@ -115,13 +120,16 @@ def place_labels(items,obst,frame,u):
                 done=dict(it,bx=bx,by=by,leader=ring_i>=1); placed.append(box); break
             if done: break
         if not done: done=dict(it,bx=x+r+0.8*u,by=y-h/2,leader=False,forced=True)
+        if not done.get('bx') is None and done.get('forced') and os.environ.get('DEBUG_LABELS'): print('  forced:',it['name'])
         out.append(done)
     return out
 def overlay(period,sch,vb,wmm,col,insets_mm=(),legend_mm=None,inset_boxes=(),label_all=True,region_labels=True,skip=(),msc=1.0):
     x0,y0,x1,y1=vb; u=(x1-x0)/wmm
-    cities={}
+    cities={}; died={}
     for s in sch:
-        for p in s['places']: cities.setdefault(p['key'],set()).add(s['num'])
+        for p in s['places']:
+            cities.setdefault(p['key'],set()).add(s['num'])
+            if p['role'] in ('died','buried'): died.setdefault(p['key'],set()).add(s['num'])
     o=[]
     def inside(c): return x0<=c['x']<=x1 and y0<=c['y']<=y1
     # region + sea labels (vector)
@@ -137,7 +145,7 @@ def overlay(period,sch,vb,wmm,col,insets_mm=(),legend_mm=None,inset_boxes=(),lab
         obst.append((x0+bx*u-2*u,y0+by*u-2*u,x0+(bx+bw)*u+2*u,y0+(by+bh)*u+2*u))
     def in_inset_box(c):
         return any(a<=c['x']<=b and cc<=c['y']<=d for (a,cc,b,d) in inset_boxes)
-    items=[]; marks=[]
+    items=[]; marks=[]; counts=[]; drawn=[]
     for k,nums in sorted(cities.items(),key=lambda kv:-len(kv[1])):
         c=G['cities'][k]
         if not inside(c) or k in skip: continue
@@ -147,10 +155,17 @@ def overlay(period,sch,vb,wmm,col,insets_mm=(),legend_mm=None,inset_boxes=(),lab
             marks.append(f'<circle cx="{c["x"]}" cy="{c["y"]}" r="{0.75*u:.2f}" fill="{col}" stroke="#f6efdc" stroke-width="{0.25*u:.2f}"/>'); continue
         obst.append((c['x']-r-0.3*u,c['y']-r-0.3*u,c['x']+r+0.3*u,c['y']+r+0.3*u))
         marks.append(f'<circle cx="{c["x"]}" cy="{c["y"]}" r="{r+0.45*u:.2f}" fill="#f6efdc" fill-opacity="0.92"/><circle cx="{c["x"]}" cy="{c["y"]}" r="{r:.2f}" fill="{col}"/>')
-        if n>=2: marks.append(f'<text x="{c["x"]}" y="{c["y"]+r*0.36:.2f}" text-anchor="middle" font-family="EB Garamond" font-weight="600" font-size="{min(r*1.05,2.6*u):.2f}" fill="#f6efdc">{n}</text>')
+        overl=any(math.hypot(c['x']-ox,c['y']-oy)<(r+orr)*0.85 for ox,oy,orr in drawn)
+        drawn.append((c['x'],c['y'],r))
+        if n>=2 and not overl: counts.append(f'<text x="{c["x"]}" y="{c["y"]+r*0.36:.2f}" text-anchor="middle" font-family="EB Garamond" font-weight="600" font-size="{min(r*1.05,2.6*u):.2f}" fill="#f6efdc">{n}</text>')
         fs=(3.1 if n<3 else 3.5 if n<8 else 4.0)*u
-        nm=c['name']; w=textw(nm,fs/u)*u; h=fs*1.0
-        items.append(dict(k=k,x=c['x'],y=c['y'],r=r,w=w,h=h,name=nm,fs=fs,n=n))
+        nm=c['name']; fsn=max(2.9*u,fs*0.86)
+        ns=sorted(nums); per=NUMS_PER_LINE
+        chunks=[ns[i:i+per] for i in range(0,len(ns),per)]
+        dk=died.get(k,set())
+        wn=max(textw(', '.join(map(str,ch)),fsn/u)*u*1.3 for ch in chunks)
+        w=max(textw(nm,fs/u)*u,wn); h=fs*1.0+len(chunks)*fsn*1.08
+        items.append(dict(k=k,x=c['x'],y=c['y'],r=r,w=w,h=h,name=nm,fs=fs,n=n,fsn=fsn,chunks=chunks,dk=dk))
     for (a,cc,b,d) in inset_boxes:
         o.append(f'<rect x="{a:.1f}" y="{cc:.1f}" width="{b-a:.1f}" height="{d-cc:.1f}" fill="none" stroke="#5a4426" stroke-width="{0.22*u:.2f}" stroke-dasharray="{1.0*u:.2f} {0.7*u:.2f}"/>')
     lab=place_labels(items,obst,(x0,y0,x1,y1),u)
@@ -163,8 +178,19 @@ def overlay(period,sch,vb,wmm,col,insets_mm=(),legend_mm=None,inset_boxes=(),lab
             sx=l['x']+(qx-l['x'])/dd*(l['r']+0.3*u); sy=l['y']+(qy-l['y'])/dd*(l['r']+0.3*u)
             ex=qx-(qx-l['x'])/dd*0.6*u; ey=qy-(qy-l['y'])/dd*0.6*u
             lines.append(f'<line x1="{sx:.2f}" y1="{sy:.2f}" x2="{ex:.2f}" y2="{ey:.2f}" stroke="#4a3a26" stroke-width="{0.16*u:.2f}" stroke-opacity="0.75"/>')
+        ty=l['by']+l['fs']*0.8
         texts.append(f'<text x="{tx:.2f}" y="{ty:.2f}" font-family="Cormorant Garamond" font-style="italic" font-weight="{700 if l["n"]>=3 else 600}" font-size="{l["fs"]:.2f}" fill="#241a10" stroke="#f3ead4" stroke-opacity="0.9" stroke-width="{0.55*u:.2f}" stroke-linejoin="round" paint-order="stroke">{esc(l["name"])}</text>')
-    return ''.join(o)+''.join(lines)+''.join(marks)+''.join(texts), sum(1 for l in lab if l.get('forced'))
+        yy=l['by']+l['fs']*1.0
+        for ch in l['chunks']:
+            yy+=l['fsn']*1.0
+            parts=[]
+            for j,nn in enumerate(ch):
+                sep=', ' if j<len(ch)-1 else ''
+                if nn in l['dk']: parts.append(f'<tspan font-weight="700" fill="{col}">{nn}</tspan><tspan>{sep}</tspan>')
+                else: parts.append(f'<tspan>{nn}{sep}</tspan>')
+            texts.append(f'<text x="{tx:.2f}" y="{yy:.2f}" font-family="EB Garamond" font-weight="500" font-size="{l["fsn"]:.2f}" fill="#4a3a26" style="font-variant-numeric:lining-nums" stroke="#f3ead4" stroke-opacity="0.92" stroke-width="{0.5*u:.2f}" stroke-linejoin="round" paint-order="stroke">{"".join(parts)}</text>')
+            yy+=l['fsn']*0.08
+    return ''.join(o)+''.join(lines)+''.join(marks)+''.join(counts)+''.join(texts), sum(1 for l in lab if l.get('forced'))
 def mapsvg(bd,vb,wmm,hmm,ov):
     x0,y0,x1,y1=vb
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0:.2f} {y0:.2f} {x1-x0:.2f} {y1-y0:.2f}" width="{wmm}mm" height="{hmm}mm">'
@@ -181,12 +207,12 @@ def poster(period,dpi=230):
     vb=fitvb(CROP[period],MAPW,MAPH); u=(vb[2]-vb[0])/MAPW
     insets=INSETS[period]
     ins_mm=[(i[6],i[7],i[8],i[9]) for i in insets]
-    leg_mm=(MAPW-6-96,MAPH-6-30,96,30) if period!='later' else (MAPW-6-96,MAPH-6-30,96,30)
+    leg_mm=(MAPW-6-104,MAPH-6-34,104,34)
     ins_boxes=[]; ins_html=[]; forced=0
     for (L,title,l0,l1,a0,a1,ix,iy,iw,ih,z) in insets:
         ivb=fitvb((l0,l1,a0,a1),iw,ih-7); ins_boxes.append(ivb)
         bd=backdrop(f'{period}_{L}',ivb,iw,ih-7,300,z,3.0 if z>=10 else 7.0,ll=(l0,l1,a0,a1))
-        ov,f=overlay(period,sch,ivb,iw,col,region_labels=False,msc=0.8); forced+=f
+        ov,f=overlay(period,sch,ivb,iw,col,region_labels=False,msc=0.8,skip=INSET_SKIP.get(period,{}).get(L,set())); forced+=f
         ins_html.append(f'<div class="inset" style="left:{ix}mm;top:{iy}mm;width:{iw}mm;height:{ih}mm"><div class="it"><b>{L}</b>&ensp;{esc(title)}</div>{mapsvg(bd,ivb,iw,ih-7,ov)}</div>')
         # letter tag on main map
     bd=backdrop(f'{period}_main',vb,MAPW,MAPH,dpi,7,14.0)
@@ -194,7 +220,7 @@ def poster(period,dpi=230):
     tags=''.join(f'<text x="{b[0]+0.8*u:.1f}" y="{b[1]-0.9*u:.1f}" font-family="Cormorant SC" font-weight="600" font-size="{2.6*u:.1f}" fill="#5a4426">{L}</text>' for (L,*_),b in zip(insets,ins_boxes))
     main=mapsvg(bd,vb,MAPW,MAPH,ov+tags)
     # index
-    flags={'partial':'<sup class="fl">‡</sup>'}
+    flags={'partial':'<sup class="fl">‡</sup>','unverified':'<sup class="fl">†</sup>'}
     rows=[]
     for s in sch:
         fl=flags.get(s['verification'],'')
@@ -215,8 +241,8 @@ def poster(period,dpi=230):
     leg=(f'<div class="leg" style="left:{leg_mm[0]}mm;top:{leg_mm[1]}mm;width:{leg_mm[2]}mm;height:{leg_mm[3]}mm">'
          f'<div class="lk">Key</div><div class="lrow"><svg width="22mm" height="7mm" viewBox="0 0 22 7">'
          f'<circle cx="2.5" cy="3.5" r="1.6" fill="{col}"/><circle cx="8.2" cy="3.5" r="2.1" fill="{col}"/><circle cx="15.4" cy="3.5" r="2.9" fill="{col}"/></svg>'
-         f'<span>A city named in a scholar’s entry, sized by how many scholars of this plate it names; the figure is that count.</span></div>'
-         f'<div class="lrow2"><span class="dash"></span><span>Area shown enlarged in an inset (A, B).</span></div></div>')
+         f'<span>A place named in a scholar’s entry, sized by how many scholars of this plate it names. The numbers beside it are those scholars in the index; <b style="color:{col}">bold</b> marks where one died or was buried.</span></div>'
+         f'<div class="lrow2"><span class="dash"></span><span>Area shown enlarged in an inset (lettered).</span></div></div>')
     htm=f'''<html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="sheet">
 <header><div class="hl"><div class="kick">The Scholars of Ahl al-Sunnah <span>·</span> A Historical Atlas</div>
 <h1>The <i>{word}</i> Scholars</h1><div class="sub">{esc(sub)} <span class="sep">·</span> {len(sch)} scholars</div></div>
@@ -225,7 +251,7 @@ def poster(period,dpi=230):
 <section class="ix"><div class="ixh"><span>Index of scholars</span><em>in order of death · year AH / CE · place of death or last residence · source</em></div>
 <div class="cols">{''.join(rows)}</div>
 <div class="gz"><span class="gzh">Gazetteer</span> {gz}</div></section>
-<footer><span>{esc(srcnote)} {nsiy} from Siyar · {len(sch)-nsiy} from other named sources{(' ('+str(npar)+' ‡ partly verified)') if npar else ''}.</span><span>Relief: AWS Terrain Tiles (SRTM, GMTED, ETOPO1) · Coastlines: Natural Earth · Lambert conformal conic</span></footer>
+<footer><span>{esc(srcnote)} {nsiy} from Siyar · {len(sch)-nsiy} from other named sources{(' ('+str(npar)+' ‡ partly verified)') if npar else ''}{('; † '+str(nun)+' whose named work was not consulted, or for whom no source was consulted') if nun else ''}.</span><span>Relief: AWS Terrain Tiles (SRTM, GMTED, ETOPO1) · Coastlines: Natural Earth · Lambert conformal conic</span></footer>
 </div></body></html>'''
     fn=f'{ROOT}/geo/p2/poster_{period}.html'; open(fn,'w').write(htm)
     print(period,len(sch),'forced labels:',forced)
