@@ -1,0 +1,161 @@
+  }, [cities, u, selS, cityKey]);
+
+  const counts: Record<"all" | PKey, number> = { all: D.S.length, early: D.S.filter((s) => s.p === "early").length, middle: D.S.filter((s) => s.p === "middle").length, later: D.S.filter((s) => s.p === "later").length };
+  const siyarN = D.S.filter((s) => s.sk === "siyar").length, otherN = D.S.filter((s) => s.sk !== "siyar").length;
+  const cityN = new Set(D.S.flatMap((s) => uniqCities(s))).size;
+
+  const tab = (key: "all" | PKey) => {
+    const active = period === key; const col = key === "all" ? GOLD2 : PER[key].color;
+    return (
+      <button key={key} onClick={() => { setPeriod(key); setCityKey(null); if (sel && key !== "all" && selS?.p !== key) setSel(null); }} aria-pressed={active}
+        style={{ all: "unset", cursor: "pointer", flex: narrow ? "0 0 auto" : 1, padding: narrow ? "11px 8px 10px" : "14px 18px 12px", position: "relative", color: active ? PARCH : "rgba(243,234,212,0.55)", transition: "color .3s", whiteSpace: "nowrap", borderRight: key === "later" ? "none" : "1px solid rgba(176,141,74,.22)" }}>
+        <div style={{ display: "flex", alignItems: "baseline", gap: narrow ? 6 : 10 }}>
+          <span style={{ fontFamily: SERIF, fontSize: narrow ? 19.2 : 24.9, fontWeight: 500, color: active ? col : "inherit", minWidth: narrow ? 0 : 26 }}>{key === "all" ? "◆" : PER[key].numeral}</span>
+          <span style={{ fontFamily: SC, fontSize: narrow ? 16.9 : 19.2, letterSpacing: "0.12em" }}>{key === "all" ? "All periods" : PER[key].label}</span>
+          <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: narrow ? 14.7 : 15.8, opacity: 0.75, fontVariantNumeric: "oldstyle-nums" }}>{counts[key]}</span>
+        </div>
+        {!narrow && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 14.7, opacity: 0.62, marginTop: 3, paddingLeft: 36 }}>{key === "all" ? "first to fifteenth centuries AH" : PER[key].range}</div>}
+        <span style={{ position: "absolute", left: 0, right: 0, bottom: -1, height: 2, background: active ? col : "transparent", transition: "background .3s" }} />
+      </button>
+    );
+  };
+
+  const Source = ({ s }: { s: Sch }) => (
+    <span style={{ fontFamily: SC, fontSize: 14.1, letterSpacing: "0.06em", color: s.sk === "siyar" ? INK2 : "#80642f", whiteSpace: "nowrap" }}>{srcShort(s)}{flag(s) && <span style={{ fontFamily: SERIF, marginLeft: 2 }}>{flag(s)}</span>}</span>
+  );
+
+  const Row = ({ s, extra }: { s: Sch; extra?: string }) => {
+    const on = hover === s.i;
+    return (
+      <div role="button" tabIndex={0} onClick={() => choose(s.i)} onKeyDown={(e: KeyboardEvent<HTMLDivElement>) => { if (e.key === "Enter") choose(s.i); }} onMouseEnter={() => hoverSoon(s.i)} onMouseLeave={() => hoverSoon(null)}
+        style={{ cursor: "pointer", padding: "10px 8px 10px 12px", position: "relative", background: on ? "rgba(176,141,74,0.08)" : "transparent", transition: "background .2s", borderBottom: "1px solid rgba(106,88,67,0.13)" }}>
+        <span style={{ position: "absolute", left: 0, top: 10, bottom: 10, width: 2, background: on ? pcol(s.p) : "transparent", transition: "background .2s" }} />
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 10 }}>
+          <span style={{ fontFamily: SERIF, fontSize: 20.3, fontWeight: 600, color: INK, lineHeight: 1.15 }}>{s.n}</span>
+          <span style={{ fontFamily: SERIF, fontSize: 16.9, color: INK2, fontVariantNumeric: "oldstyle-nums", whiteSpace: "nowrap" }}>{s.d == null ? "—" : s.d}</span>
+        </div>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 10, marginTop: 3 }}>
+          <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 16.4, color: INK2, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{extra ?? uniqCities(s).map((k) => city(k).name).join(" · ")}</span>
+          <Source s={s} />
+        </div>
+      </div>
+    );
+  };
+
+  const groups = PKEYS.map((key) => ({ key, items: filtered.filter((s) => s.p === key) })).filter((g) => g.items.length > 0);
+  const cityObj = cityKey ? cities.find((c) => c.k === cityKey) ?? null : null;
+  const idx = selS ? filtered.findIndex((s) => s.i === selS.i) : -1;
+  const smallBtn = (enabled: boolean): CSSProperties => ({ all: "unset", cursor: enabled ? "pointer" : "default", fontFamily: SC, fontSize: 15.3, letterSpacing: "0.1em", color: enabled ? INK2 : "rgba(106,88,67,.28)" });
+  const kicker: CSSProperties = { fontFamily: SC, fontSize: 14.7, letterSpacing: "0.2em", color: INK2 };
+
+  const sidebarInner = selS ? (
+    <div style={{ padding: narrow ? "18px 20px 26px" : "22px 28px 30px", animation: "fadeIn .45s ease" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+        <button onClick={() => { setSel(null); home(); }} style={smallBtn(true)}>← Directory</button>
+        <div style={{ display: "flex", gap: 16 }}>
+          <button disabled={idx <= 0} onClick={() => idx > 0 && choose(filtered[idx - 1].i)} style={smallBtn(idx > 0)}>‹ Previous</button>
+          <button disabled={idx < 0 || idx >= filtered.length - 1} onClick={() => idx >= 0 && idx < filtered.length - 1 && choose(filtered[idx + 1].i)} style={smallBtn(idx >= 0 && idx < filtered.length - 1)}>Next ›</button>
+        </div>
+      </div>
+      <div style={{ marginTop: 26, display: "flex", alignItems: "baseline", gap: 10, color: pcol(selS.p) }}>
+        <span style={{ fontFamily: SERIF, fontSize: 22.6, fontWeight: 500 }}>{perOf(selS.p).numeral}</span>
+        <span style={{ fontFamily: SC, fontSize: 15.3, letterSpacing: "0.2em" }}>{perOf(selS.p).label + " scholars"}</span>
+      </div>
+      <h2 style={{ fontFamily: SERIF, fontWeight: 600, fontSize: narrow ? 36.2 : 40.7, lineHeight: 1.04, color: INK, margin: "6px 0 8px", letterSpacing: "-0.01em" }}>{selS.n}</h2>
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 19.2, color: INK2 }}>{[selS.k, selS.l].filter(Boolean).join(" · ") || "Kunyah not given in the source entry"}</div>
+      <div dir="rtl" lang="ar" style={{ fontFamily: ARABIC, fontSize: 21.5, color: "rgba(80,64,46,.92)", marginTop: 8, lineHeight: 1.7 }}>{selS.a}</div>
+      <div style={{ margin: "18px 0 16px" }}><Rule color="rgba(176,141,74,.6)" star={pcol(selS.p)} /></div>
+      <div style={{ fontFamily: SERIF, fontSize: 23.7, color: INK, fontVariantNumeric: "oldstyle-nums" }}>{deathLabel(selS)}</div>
+      {cleanNote(selS.dn) && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 16.4, color: INK2, marginTop: 4, lineHeight: 1.45 }}>{cleanNote(selS.dn)}</div>}
+      <div style={{ ...kicker, marginTop: 22, marginBottom: 6 }}>Places named in the entry</div>
+      <div>
+        {selCities.map((k, i) => (
+          <div key={k} style={{ display: "grid", gridTemplateColumns: "26px 1fr auto", alignItems: "baseline", gap: 8, padding: "5px 0", borderBottom: "1px solid rgba(106,88,67,.12)" }}>
+            <span style={{ width: 19, height: 19, borderRadius: 19, background: pcol(selS.p), color: PARCH, fontFamily: SERIF, fontWeight: 700, fontSize: 13.6, display: "inline-flex", alignItems: "center", justifyContent: "center", transform: "translateY(3px)" }}>{i + 1}</span>
+            <span style={{ fontFamily: SERIF, fontSize: 20.3, color: INK }}>{city(k).name}</span>
+            <span style={{ fontFamily: SC, fontSize: 14.1, letterSpacing: "0.1em", color: INK2, textAlign: "right" }}>{rolesAt(selS, k).map((r) => ROLE[r] ?? r).join(" · ")}</span>
+          </div>
+        ))}
+      </div>
+      <p style={{ fontFamily: SERIF, fontSize: 20.3, lineHeight: 1.55, color: INK, margin: "20px 0 0", hyphens: "auto" }}>{selS.b}</p>
+      <div style={{ marginTop: 22, paddingTop: 12, borderTop: "1px solid rgba(176,141,74,.6)" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 8, flexWrap: "wrap" }}>
+          <span style={kicker}>Source</span>
+          <span style={{ fontFamily: SC, fontSize: 14.1, letterSpacing: "0.1em", color: selS.sk === "siyar" && selS.v !== "partial" ? "#2d6a5f" : "#80642f" }}>
+            {selS.sk === "siyar" ? (selS.v === "partial" ? "In Siyar · partly verified" : "Verified in Siyar") : selS.v === "partial" ? "‡ Named source · partly verified" : selS.v === "verified-other" ? "Named source · verified" : ""}
+          </span>
+        </div>
+        {cleanCite(selS.sc) && <div style={{ fontFamily: SERIF, fontSize: 18.1, color: INK, marginTop: 8, fontStyle: "italic", lineHeight: 1.4 }}>{cleanCite(selS.sc)}</div>}
+        {selS.sa && <div style={{ fontFamily: SERIF, fontSize: 16.4, color: INK2, marginTop: 3 }}>{selS.sa + (cleanCite(selS.se) ? (selS.sa ? " — " : "") + cleanCite(selS.se) : "")}</div>}
+        {cleanNote(selS.nt) && <div style={{ fontFamily: SERIF, fontSize: 16.4, color: INK2, marginTop: 10, lineHeight: 1.5 }}>{cleanNote(selS.nt)}</div>}
+      </div>
+    </div>
+  ) : cityObj ? (
+    <div style={{ padding: narrow ? "18px 18px 22px" : "22px 26px 26px", animation: "fadeIn .4s ease" }}>
+      <button onClick={() => { setCityKey(null); }} style={smallBtn(true)}>← Directory</button>
+      <div style={{ ...kicker, color: "#80642f", marginTop: 22 }}>City</div>
+      <h2 style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 40.7, lineHeight: 1.05, color: INK, margin: "4px 0 4px", letterSpacing: "-0.01em" }}>{city(cityObj.k).name}</h2>
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 18.1, color: INK2, marginBottom: 12 }}>{cityObj.list.length + " scholars linked to the city" + (period === "all" ? "" : " · " + PER[period].label + " period")}</div>
+      {[...cityObj.list].sort((a, b) => (a.s.d ?? (a.s.p === "later" ? 1450 : 650)) - (b.s.d ?? (b.s.p === "later" ? 1450 : 650))).map((x) => <Row key={x.s.i} s={x.s} extra={x.roles.map((r) => ROLE[r] ?? r).join(" · ")} />)}
+    </div>
+  ) : (
+    <div>
+      <div style={{ padding: narrow ? "16px 18px 8px" : "20px 24px 10px", position: "sticky", top: 0, background: PARCH, zIndex: 2, borderBottom: "1px solid rgba(176,141,74,.35)" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
+          <span style={kicker}>Directory of scholars</span>
+          <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 15.8, color: INK2, fontVariantNumeric: "oldstyle-nums" }}>{filtered.length === D.S.length ? D.S.length + " names" : filtered.length + " of " + D.S.length}</span>
+        </div>
+        <div style={{ position: "relative", marginTop: 8 }}>
+          <input value={q} onChange={(e: ChangeEvent<HTMLInputElement>) => setQ(e.target.value)} placeholder="Search a name, city, source or Arabic…" aria-label="Search scholars"
+            style={{ width: "100%", boxSizing: "border-box", padding: "8px 26px 8px 2px", fontFamily: SERIF, fontSize: 20.3, fontStyle: q ? "normal" : "italic", color: INK, background: "transparent", border: "none", borderBottom: "1px solid " + GOLD, outline: "none", borderRadius: 0 }} />
+          {q && <button onClick={() => setQ("")} aria-label="Clear search" style={{ all: "unset", cursor: "pointer", position: "absolute", right: 2, top: 8, fontFamily: SERIF, fontSize: 20.3, color: INK2 }}>×</button>}
+        </div>
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 15.3, color: INK2, marginTop: 6 }}>Ordered by year of death (AH) · ‡ partly verified</div>
+      </div>
+      <div style={{ padding: narrow ? "0 12px 18px" : "0 16px 22px" }}>
+        {groups.map((g) => (
+          <div key={g.key}>
+            <div style={{ display: "flex", alignItems: "baseline", gap: 10, padding: "20px 4px 6px" }}>
+              <span style={{ fontFamily: SERIF, fontSize: 19.2, fontWeight: 500, color: PER[g.key].color }}>{PER[g.key].numeral}</span>
+              <span style={{ fontFamily: SC, fontSize: 15.8, letterSpacing: "0.2em", color: PER[g.key].color }}>{PER[g.key].label}</span>
+              <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 15.3, color: INK2 }}>{PER[g.key].short}</span>
+              <div style={{ flex: 1, height: 1, background: "rgba(176,141,74,.45)", alignSelf: "center" }} />
+              <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 15.3, color: INK2, fontVariantNumeric: "oldstyle-nums" }}>{g.items.length}</span>
+            </div>
+            {g.items.map((s) => <Row key={s.i} s={s} />)}
+          </div>
+        ))}
+        {filtered.length === 0 && <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 18.6, color: INK2, padding: "22px 6px" }}>No scholar matches that search in this period.</div>}
+      </div>
+    </div>
+  );
+
+  const btn: CSSProperties = { all: "unset", cursor: "pointer", width: 32, height: 32, display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(243,234,212,.94)", border: "1px solid " + GOLD, color: INK, fontFamily: SERIF, fontSize: 22.6, lineHeight: 1 };
+  const mapH = narrow ? Math.round(Math.max(340, Math.min(460, rootW * 0.92))) : Math.round(Math.max(380, Math.min(rootW - 530, 1300) / 2.15));
+  const regFade = zoom > 3.2 ? 0 : zoom > 2 ? 0.5 : 1;
+  const hovS = hover ? D.S.find((s) => s.i === hover) ?? null : null;
+
+  const T0 = 0, T1 = 1450; const TW = narrow ? 420 : 1000; const tx = (d: number) => 12 + (d - T0) / (T1 - T0) * (TW - 24);
+  const flagS = hovS ?? selS;
+  const timeline = (
+    <div style={{ marginTop: narrow ? 26 : 26 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 4 }}>
+        <span style={{ fontFamily: SC, fontSize: 14.7, letterSpacing: "0.24em", color: GOLD2 }}>Chronology</span>
+        <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 15.3, color: "rgba(243,234,212,.55)", textAlign: "right" }}>{narrow ? "year of death (AH)" : "each stroke is one scholar, placed at the year of death (AH)"}</span>
+      </div>
+      <svg viewBox={"0 0 " + TW + " 98"} width="100%" style={{ display: "block", overflow: "visible" }}>
+        {PKEYS.map((k) => { const x0 = tx(PER[k].a), x1 = tx(PER[k].b); const on = period === "all" || period === k; return (
+          <g key={k} style={{ cursor: "pointer" }} onClick={() => { setPeriod(k); setCityKey(null); if (selS && selS.p !== k) setSel(null); }}>
+            <rect x={x0} y={34} width={x1 - x0} height={30} fill={PER[k].color} opacity={on ? 0.2 : 0.06} />
+            <line x1={x0} x2={x0} y1={30} y2={68} stroke={GOLD} strokeWidth={0.6} opacity={0.6} />
+            <text x={x0 + 6} y={77} fontFamily={SC} fontSize={11.9} letterSpacing={1.4} fill={GOLD2} opacity={on ? 0.95 : 0.45}>{PER[k].numeral + " · " + PER[k].label}</text>
+          </g>); })}
+        {D.S.filter((s) => s.d != null).map((s) => { const x = tx(s.d as number); const on = filtered.includes(s); const isS = sel === s.i; const isH = hover === s.i; return (
+          <g key={s.i} style={{ cursor: "pointer" }} onClick={() => choose(s.i)} onMouseEnter={() => hoverSoon(s.i)} onMouseLeave={() => hoverSoon(null)}>
+            <title>{s.n + " — d. " + s.d + " AH"}</title>
+            <line x1={x} x2={x} y1={isS || isH ? 28 : 37} y2={isS || isH ? 66 : 61} stroke={isS || isH ? PARCH : pcol(s.p)} strokeWidth={isS || isH ? 2 : 1.3} opacity={on ? 1 : 0.16} style={{ filter: on ? "none" : "none" }} />
+            <rect x={x - 3} y={30} width={6} height={36} fill="transparent" />
+          </g>); })}
+        {flagS && flagS.d != null && (() => { const x = tx(flagS.d as number); const an: Anchor = x > TW * 0.8 ? "end" : x < TW * 0.2 ? "start" : "middle"; return (
+          <g pointerEvents="none"><circle cx={x} cy={26} r={2.4} fill={PARCH} /><text x={x} y={18} textAnchor={an} fontFamily={SERIF} fontStyle="italic" fontSize={15.3} fill={PARCH}>{flagS.n + ", d. " + flagS.d}</text></g>); })()}
+        {(narrow ? [0, 200, 400, 600, 800, 1000, 1200, 1400] : [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400]).map((t) => { const x = tx(t); return <g key={t}><line x1={x} x2={x} y1={84} y2={88} stroke={GOLD} strokeWidth={0.7} /><text x={x} y={96} textAnchor="middle" fontFamily={SERIF} fontSize={11.9} fill="rgba(243,234,212,.55)" style={{ fontVariantNumeric: "oldstyle-nums" }}>{t === 0 ? "AH" : t}</text></g>; })}

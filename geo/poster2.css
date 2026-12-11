@@ -1,0 +1,46 @@
+@page{size:594mm 420mm;margin:0}
+*{box-sizing:border-box}
+body{margin:0;width:594mm;height:420mm;background:#0d1828;font-family:'EB Garamond',serif;color:#241a10;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-variant-numeric:oldstyle-nums}
+.sheet{position:absolute;left:8mm;top:8mm;width:578mm;height:404mm;background:#f3ead4;border:0.5mm solid #b08d4a;outline:0.2mm solid #d6bd86;outline-offset:1.4mm;padding:7mm 8mm 5mm}
+header{display:flex;justify-content:space-between;align-items:flex-end;height:31mm;border-bottom:0.25mm solid #b08d4a;padding-bottom:2.6mm}
+.kick{font-family:'Cormorant SC';font-weight:500;letter-spacing:.34em;font-size:11.5pt;color:#7d6230}
+.kick span{color:#b08d4a}
+h1{font-family:'Cormorant Garamond';font-weight:500;font-size:46pt;line-height:.95;margin:1.6mm 0 0;letter-spacing:-.005em}
+h1 i{color:$COL;font-weight:500}
+.sub{font-family:'Cormorant Garamond';font-style:italic;font-size:15pt;color:#6a5843;margin-top:1.4mm}
+.sep{color:#b08d4a;padding:0 .2em}
+.hr{display:flex;flex-direction:column;align-items:flex-end}
+.hr svg{margin-bottom:-1mm}
+.num{font-family:'Cormorant SC';font-weight:500;font-size:54pt;line-height:.86;color:$COL}
+.pl{font-family:'Cormorant SC';letter-spacing:.3em;font-size:10pt;color:#6a5843;margin-top:1mm}
+.map{position:relative;margin-top:4mm;width:562mm;height:206mm;border:0.35mm solid #241a10;outline:0.18mm solid #b08d4a;outline-offset:0.9mm;overflow:hidden;background:#d3d2bd}
+.map>svg{position:absolute;left:0;top:0}
+.inset{position:absolute;background:#f3ead4;border:0.3mm solid #241a10;box-shadow:0 0 0 0.9mm #f3ead4,0 0 0 1.1mm #b08d4a}
+.inset .it{height:7mm;line-height:7.2mm;padding:0 2.4mm;font-family:'Cormorant SC';font-weight:500;letter-spacing:.18em;font-size:10pt;color:#5a4426;border-bottom:0.2mm solid #b08d4a}
+.inset .it b{color:$COL;font-weight:600}
+.inset svg{display:block}
+.leg{position:absolute;background:rgba(243,234,212,.95);border:0.25mm solid #b08d4a;padding:2.4mm 3.4mm;font-size:9.6pt;line-height:1.28;color:#3a2c1c}
+.lk{font-family:'Cormorant SC';letter-spacing:.24em;font-size:9.5pt;color:#7d6230;margin-bottom:1mm}
+.lrow{display:flex;gap:2.4mm;align-items:center}.lrow svg{flex:none}
+.lrow2{display:flex;gap:2.4mm;align-items:center;margin-top:1.4mm}
+.dash{flex:none;width:22mm;height:3.4mm;border:0.25mm dashed #5a4426}
+.ix{margin-top:4.2mm}
+.ixh{display:flex;align-items:baseline;gap:4mm;border-bottom:0.2mm solid #b08d4a;padding-bottom:1.2mm;margin-bottom:2.4mm}
+.ixh span{font-family:'Cormorant SC';font-weight:600;letter-spacing:.3em;font-size:11pt;color:$COL}
+.ixh em{font-family:'Cormorant Garamond';font-size:11pt;color:#6a5843}
+.cols{column-count:$NCOLS;column-gap:7mm;column-rule:0.15mm solid rgba(176,141,74,.55);column-fill:balance}
+.e{display:grid;grid-template-columns:7mm 1fr;break-inside:avoid;padding:0.55mm 0 0.8mm}
+.e .n{font-family:'Cormorant Garamond';font-weight:600;font-size:11.5pt;color:$COL;text-align:right;padding-right:1.6mm;line-height:1.15}
+.e .nm{font-family:'Cormorant Garamond';font-weight:600;font-size:11.6pt;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fl{font-size:8pt;color:#7d6230;margin-left:.15em}.fl.u{color:#9b3b25}
+.mt{display:flex;gap:1.6mm;align-items:baseline;font-size:9.2pt;line-height:1.2;color:#5d4c38;white-space:nowrap}
+.mt .d{font-style:italic}
+.mt .pc{overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0}
+.mt .pc:before{content:'';display:inline-block;width:1.2mm;height:1.2mm;border-radius:50%;background:$COL;opacity:.7;margin-right:1.1mm;vertical-align:.25mm}
+.mt .r{font-family:'Cormorant SC';font-size:9pt;letter-spacing:.05em;color:#7d6230}
+.mt .r.u{color:#9b3b25}
+.gz{margin-top:2.6mm;padding-top:1.8mm;border-top:0.15mm solid rgba(176,141,74,.6);font-size:9.2pt;line-height:1.38;color:#4a3a28;text-align:justify;hyphens:none}
+.gzh{font-family:'Cormorant SC';font-weight:600;letter-spacing:.24em;color:$COL;margin-right:1.6mm}
+.gk{font-style:italic;color:#241a10}
+footer{position:absolute;left:8mm;right:8mm;bottom:4mm;display:flex;justify-content:space-between;gap:10mm;font-family:'Cormorant Garamond';font-style:italic;font-size:9.4pt;color:#6a5843;border-top:0.18mm solid rgba(176,141,74,.7);padding-top:1.4mm}
+footer span:last-child{white-space:nowrap}

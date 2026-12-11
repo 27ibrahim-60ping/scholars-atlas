@@ -1,0 +1,12 @@
+import puppeteer from "puppeteer-core";
+const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox","--allow-file-access-from-files"], headless: "new" });
+const p = await b.newPage(); await p.setViewport({ width: 1440, height: 900 });
+await p.goto("file://" + process.cwd() + "/index.html", { waitUntil: "networkidle0" });
+await new Promise(r => setTimeout(r, 1200));
+await p.evaluate(() => { window.__log = []; for (const t of ["pointerdown","pointerup","pointercancel","click","gotpointercapture"]) document.addEventListener(t, e => { const el = e.target; window.__log.push(t + " target=" + el.tagName + " city=" + (el.closest && el.closest("[data-city]") ? el.closest("[data-city]").getAttribute("data-city") : "-")); }, true); });
+const pt = await p.evaluate(() => { const g = document.querySelector('[data-city="baghdad"]'); const c = g.querySelector("circle"); const r = c.getBoundingClientRect(); return { x: r.x + r.width/2, y: r.y + r.height/2 }; });
+await p.mouse.click(pt.x, pt.y); await new Promise(r => setTimeout(r, 800));
+console.log(await p.evaluate(() => window.__log.join("\n")));
+const t = await p.evaluate(() => document.body.innerText);
+console.log("city panel:", /scholars linked to the city/.test(t), "profile:", /Places named in the entry/.test(t));
+await b.close();

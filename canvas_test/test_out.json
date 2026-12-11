@@ -1,0 +1,48 @@
+{
+ "d": {
+  "fonts": [
+   "Atlas Cormorant:true",
+   "Atlas Cormorant SC:true",
+   "Atlas Amiri:true"
+  ],
+  "errs": [],
+  "q:albani": "1 of 147",
+  "q:ابن تيمية": "0 of 147",
+  "q:Baghdad": "21 of 147",
+  "q:ghudayyan": "1 of 147",
+  "q:zzzz": "0 of 147",
+  "p:Early": "63 of 147",
+  "p:Middle": "31 of 147",
+  "p:Later": "53 of 147",
+  "p:All periods": "147 names",
+  "sel": true,
+  "selText": true,
+  "paths": 0,
+  "next": "ok",
+  "city": true,
+  "cityPanel": "21 scholars linked to the city"
+ },
+ "m": {
+  "fonts": [
+   "Atlas Cormorant:true",
+   "Atlas Cormorant SC:true",
+   "Atlas Amiri:true"
+  ],
+  "errs": [],
+  "q:albani": "1 of 147",
+  "q:ابن تيمية": "0 of 147",
+  "q:Baghdad": "21 of 147",
+  "q:ghudayyan": "1 of 147",
+  "q:zzzz": "0 of 147",
+  "p:Early": "63 of 147",
+  "p:Middle": "31 of 147",
+  "p:Later": "53 of 147",
+  "p:All periods": "147 names",
+  "sel": true,
+  "selText": true,
+  "paths": 0,
+  "next": "ok",
+  "city": true,
+  "cityPanel": "21 scholars linked to the city"
+ }
+}

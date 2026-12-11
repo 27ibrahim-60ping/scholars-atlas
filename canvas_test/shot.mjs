@@ -1,0 +1,14 @@
+import puppeteer from "puppeteer-core";
+const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox","--allow-file-access-from-files"], headless: "new" });
+const p = await b.newPage(); await p.setViewport({ width: 1440, height: 900, deviceScaleFactor: 1 });
+const errs=[]; p.on("pageerror", e=>errs.push(String(e)));
+await p.goto("file://" + process.cwd() + "/index.html", { waitUntil: "networkidle0" });
+await new Promise(r => setTimeout(r, 1500));
+const t = await p.evaluate(() => document.body.innerText);
+console.log(JSON.stringify({ header: (t.match(/an? historical atlas/i)||[null])[0], anHist: /\ban historical/i.test(t), errs }));
+await p.screenshot({ path: "shots/copy_d.png" });
+const inp = await p.$("input"); await inp.type("Somali"); await new Promise(r=>setTimeout(r,300));
+await p.evaluate(() => { const el=[...document.querySelectorAll("[role=button]")].find(e=>/al-Ṣūmālī/.test(e.textContent)); el && el.click(); });
+await new Promise(r=>setTimeout(r,1000));
+await p.screenshot({ path: "shots/copy_somali.png" });
+await b.close();
