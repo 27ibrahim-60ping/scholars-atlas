@@ -75,7 +75,7 @@ def backdrop(tag,vb,wmm,hmm,dpi,z,exag,ll=None):
     jpg=f'{OUT}/{tag}_bd.jpg'; Image.open(png).convert('RGB').save(jpg,quality=86,optimize=True); os.remove(png)
     return os.path.basename(jpg)
 def primary(s):
-    d=[p for p in s['places'] if p['role']=='died']
+    d=[p for p in s['places'] if p['role']=='died'] or [p for p in s['places'] if p['role']=='buried']
     if d: return d[0]['key']
     l=[p for p in s['places'] if p['role'] in('lived','taught')]
     return (l[-1] if l else s['places'][-1])['key']

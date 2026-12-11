@@ -6605,9 +6605,9 @@
   "kunyah": null,
   "laqab": null,
   "death": {
-   "ah": null,
-   "ce": null,
-   "note": "Living when the source was compiled; current status not checked."
+   "ah": 1447,
+   "ce": "2025–26",
+   "note": "Died on Wednesday 9 July 2025 (14 Muḥarram 1447), aged about ninety-two, and was buried in al-Baqīʿ, Madinah (press reports of 11 July 2025: aboutmsr.com; The New Arab). His place of death is not stated there, so no death place is marked."
   },
   "period": "later",
   "places": [
@@ -6645,6 +6645,15 @@
     "lat": 21.42,
     "lon": 39.83,
     "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "buried",
     "approx": false
    }
   ],
@@ -7129,7 +7138,7 @@
   "death": {
    "ah": null,
    "ce": null,
-   "note": "Living, as far as known (not checked)."
+   "note": "Living: reported chairing the Permanent Committee for Fatwā as Grand Muftī in May 2026 (Sabq, 17 May 2026)."
   },
   "period": "later",
   "places": [
@@ -7152,7 +7161,7 @@
     "approx": false
    }
   ],
-  "bio": "Member of the Council of Senior Scholars of Saudi Arabia and of its Permanent Committee for Fatwā.",
+  "bio": "Member of the Council of Senior Scholars of Saudi Arabia and of its Permanent Committee for Fatwā; appointed Grand Muftī, head of the Council of Senior Scholars and head of the General Presidency for Scholarly Research and Iftāʾ by royal order on 22 October 2025.",
   "source": {
    "key": "none",
    "work": "No source checked",

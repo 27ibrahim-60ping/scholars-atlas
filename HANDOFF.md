@@ -34,7 +34,7 @@ Abbreviations: Siyar = Siyar Aʿlām al-Nubalāʾ (Risālah ed.). Page = the int
   - partial: ibn-muflih, ibn-baz, harras, jami, najmi, zayd-madkhali, rabi, tuwayjiri, ghudayyan, mufti-abd-al-aziz, jabiri, hasan-banna, muhammad-banna, somali, rashidi.
   - unverified: albani, ibn-uthaymin, muqbil, hafiz-hakami, ithyubi, afifi, hilali, abbad, fawzan, salih-al-shaykh.
 - Places: 110 distinct place keys used by scholars. Page city table D.C has 111 keys; bahrayn is unused.
-- No death year (5): ali-miaw (source gives none), rabi, abbad, fawzan, salih-al-shaykh.
+- No death year (4): ali-miaw (source gives none), abbad, fawzan, salih-al-shaykh (the last three living as of Dec 2026).
 - Appendix: handoff/scholars_min.tsv (149 rows; id, translit, death_ah, death_ce, period E/M/L, source_key, citation).
 
 ## 4. Data
@@ -132,6 +132,7 @@ Top-level fields, all present on all 149:
 - Round 7 additions: aqil (L, d. 1432, Takillah/al-Alukah); qurtubi (M, d. 671, al-Dībāj 2/308; no Siyar entry). Rabiʿ: Makkah added as "lived" (question recorded "in his house in Makkah", 8 Jumādā II 1424, mujam). Abu Dawud display name -> "Abū Dāwūd Sulaymān ibn al-Ashʿath al-Sijistānī".
 - Round 7 wording: "Added at the user's request" removed from the two new entries.
 - Round 8: luhaydan added (L, d. 1443 / 2 Jumādā II 1443 = 5 Jan 2022, al-Waṭan obituary). Places: al-Bukayriyyah (born), al-Riyāḍ (taught, lived = judge, died). "Added/Included at the user's request" removed from all older entries; the 8 criterion notes now start "Outside the atlas's strict Atharī criterion."
+- Round 9 (11 Dec 2026, Claude): rabi marked deceased: d. 14 Muḥarram 1447 / 9 July 2025, buried al-Baqīʿ (press reports, 11 July 2025); no death place marked. fawzan bio: appointed Grand Muftī by royal order 22 Oct 2025; death note records him active in May 2026 (Sabq). Page deathLabel now reads "Living" from the death note too (it previously showed "Death year not stated" for the living). abbad and salih-al-shaykh checked: no death reported.
 - Abu Dawud's son (Abū Bakr ʿAbd Allāh ibn Abī Dāwūd al-Sijistānī): Siyar 13/221 entry 118 (index checked). Not in dataset; not added.
 - Technical:
   - Map: vector coasts/rivers/lakes/graticule (SVG) over shaded relief raster (relief4.webp). Frame 1600×780, extended south to ~4–5°N for Harar/Ogaden.
