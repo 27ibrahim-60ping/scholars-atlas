@@ -134,6 +134,7 @@ Top-level fields, all present on all 149:
 - Round 8: luhaydan added (L, d. 1443 / 2 Jumādā II 1443 = 5 Jan 2022, al-Waṭan obituary). Places: al-Bukayriyyah (born), al-Riyāḍ (taught, lived = judge, died). "Added/Included at the user's request" removed from all older entries; the 8 criterion notes now start "Outside the atlas's strict Atharī criterion."
 - Round 9 (11 Dec 2026, Claude): rabi marked deceased: d. 14 Muḥarram 1447 / 9 July 2025, buried al-Baqīʿ (press reports, 11 July 2025); no death place marked. fawzan bio: appointed Grand Muftī by royal order 22 Oct 2025; death note records him active in May 2026 (Sabq). Page deathLabel now reads "Living" from the death note too (it previously showed "Death year not stated" for the living). abbad and salih-al-shaykh checked: no death reported.
 - Round 10 (11 Dec 2026, Claude), owner decisions: (1) the 10 'unverified' scholars are now marked † on Page and posters ("† Named source · not consulted" / "† No source consulted"; 6 named-not-consulted, 4 with no source); this replaces the earlier rule that hid such wording. (2) Posters redesigned so the map links scholars to places: beside every place, the index numbers of the scholars whose entry names it; bold numbers = died or buried there. Later plate gained insets C al-Yaman and D Miṣr; B Jāzān zoomed in. Index source cells fixed for al-ʿAqīl, al-Luḥaydān and al-Qurṭubī (were blank).
+- Round 11 (11 Dec 2026, Claude), owner decision "Phase one", with the rule that no one refuted for major errors in creed or method is linked: teacher–student links among atlas scholars. links.json (227 links; fields teacher, student, found_in, cite, evidence_ar, note). Each link rests on one passage in the source entry already used for one of the two scholars (Siyar for 85); nothing from general knowledge. The 8 "Outside the atlas's strict Atharī criterion." scholars get no links (they stay in the atlas; their profile says links are not given). 112 of the other 141 have at least one link; 29 have none because neither entry names the other. Page: collapsible "Teachers in this atlas" / "Students in this atlas" in each profile (count, name links to that scholar, source button opens the Arabic passage + full citation); map draws curved lines from the scholar's main place (died > buried > last place) to each linked scholar's main place, dashed = teacher, solid = student, coloured by the other scholar's period. Embedded as `const LNK` on line 6 of canvas_round3.tsx ([teacher, student, found_in, evidence, note]); keep in sync with links.json. Build scripts in links/ (extract2/3 → hand review → decisions.py → build.py). Notes on six links: by ijāzah (2), heard but did not narrate (2), questions not ḥadīth (1), one ḥadīth (1).
 - Abu Dawud's son (Abū Bakr ʿAbd Allāh ibn Abī Dāwūd al-Sijistānī): Siyar 13/221 entry 118 (index checked). Not in dataset; not added.
 - Technical:
   - Map: vector coasts/rivers/lakes/graticule (SVG) over shaded relief raster (relief4.webp). Frame 1600×780, extended south to ~4–5°N for Harar/Ogaden.
@@ -142,6 +143,9 @@ Top-level fields, all present on all 149:
   - Visible "Unverified" labels and gap wording removed earlier (round 3 fixes).
 
 ## 7. Open items (owner)
+- Backlog: poster index numbers beside places are too faint; make them darker/larger on all three plates (owner, 11 Dec 2026).
+- Backlog: Phase 2 (students/works beyond the atlas) not started.
+- Website: planned as a separate page/subdomain on towerhamletsdawah.com (Hostinger); not started.
 - Posters rebuilt 11 Dec 2026 (see §4). Rebuild again only if scholars.json changes.
 - GitHub: no repo created (as stated in brief; not checked). Owner's account @27ibrahim-60ping connected; Cursor can't create repos; owner creates empty private repo and shares URL; push via cloud agent.
 - Abu Dawud's son: add or not (Siyar 13/221, entry 118).
@@ -151,7 +155,7 @@ Top-level fields, all present on all 149:
 - bukayriyyah and ogaden added to geo/map_ext.json (coordinates copied from Page D.C).
 
 ## 8. File inventory (/workspace/scholars-atlas/)
-- Data: scholars.json (master); page_data.json (mirror of Page D); backups scholars_v3.json, scholars_pre_r7.json, scholars_pre_r8.json, page_data_pre_r7.json.
+- Data: scholars.json (master); links.json (teacher–student links, round 11); page_data.json (mirror of Page D); backups scholars_v3.json, scholars_pre_r7.json, scholars_pre_r8.json, page_data_pre_r7.json.
 - Page source: canvas_round3.tsx (current). Backups: canvas_pre_r7.tsx, canvas_pre_r8.tsx, canvas_round5*_pre.tsx, canvas_round3_v3.tsx, canvas_round3_pre_fixes.tsx, canvas_current.txt (old).
 - Edit scripts: build_db*.py (stale), data_src.py, data_later*.py, data_round3*.py, gaz.py, gen_page_data.py, update_cities.py, edit2–edit12.py, round7*.py, round8.py, copy_fix.py, patchq.py.
 - Log: qa_log.md (through round 3 fixes). side.txt (code excerpt).
