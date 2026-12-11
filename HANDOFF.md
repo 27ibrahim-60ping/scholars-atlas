@@ -9,7 +9,7 @@ Abbreviations: Siyar = Siyar Aʿlām al-Nubalāʾ (Risālah ed.). Page = the int
 - Periods by death year: E up to 400 AH, M 401–800, L 801+. All 149 records match this rule (checked).
 - Period colours (Page code, line 23–25): E #9b3b25 (rust), M #2d6a5f (teal), L #2c4a7c (blue).
 - Palette constants (line 19): NAVY #0e1a2b, NAVY2 #132235, PARCH #f3ead4, PARCH2 #ece1c4, INK #2a2016, INK2 #6a5843, GOLD #b08d4a, GOLD2 #d6bd86, RUST #9b3b25.
-- Poster script uses different period colours: E #8e3420, M #265f55, L #27426f (geo/posters2.py line 9).
+- Poster script now uses the same period colours as the Page (geo/posters2.py line 9; fixed 11 Dec 2026).
 
 ## 2. Owner's rules (binding)
 - Siyar (Risālah ed.) is the exclusive source wherever it has an entry; cite volume/page.
@@ -88,7 +88,9 @@ Top-level fields, all present on all 149:
   3. Publish: WriteCanvas with canvas_id ab4fabe1-6cf9-4340-86af-01eb649449e4 and the full file.
   - Asset: relief shown via <Image src="asset:relief4.webp"> (line 615). Vector coasts/rivers/lakes/graticule are inline SVG (const VEC, line 15).
 - Posters: MAPJSON=geo/map_ext.json python3 geo/posters2.py early middle later -> geo/p2/poster_<p>.html; then geo/render2.sh early middle later -> posters/poster_<p>.png (4490×3176, 2x) and posters/poster_<p>.pdf (A2, 1684×1191 pt). The MAPJSON override is required because render_map.py and relief.py default to old geo/map.json; not tested this session.
-- Posters are stale: posters/ outputs are from 20:45 and show "An Historical Atlas" and a diagonal line across the map (old geometry; visible in posters/preview_later.jpg). Counts on them: 63/31/54 = 148 vs current 63/32/54 = 149. Later poster still lists ibn Muʿammar and Saʿd ibn ʿAtīq; no al-ʿAqīl, al-Qurṭubī, al-Luḥaydān. Poster HTML sources (geo/p2, 21:15) have "A Historical Atlas" but still lack the round 7–8 scholar changes. Poster fonts not checked separately.
+- Posters rebuilt 11 Dec 2026 from current scholars.json (63/32/54 = 149): posters/poster_<p>.png, .pdf, preview_<p>.jpg. Changes: Page palette; Ogaden and al-Bukayriyyah added to geo/map_ext.json cities; middle-plate source note now names al-Dībāj for al-Qurṭubī.
+- Poster fonts: Chrome needs Cormorant Garamond, Cormorant SC and EB Garamond installed system-wide. Full TTFs (from Fontsource, OFL) are in fonts/poster/; copy to ~/.fonts and run fc-cache -f before render2.sh. geo/posters2.py measures label widths with geo/fonts_local/CormorantGaramond-Italic.ttf (converted from page_fonts/cgi.woff).
+- Rendering: scripts still hardcode /workspace/scholars-atlas (symlink the checkout there). The later plate needs about 8 GB RAM peak; on a smaller machine add swap or run one period per process.
 
 ## 5. Sources used (non-Siyar), from scholars.json source fields
 - dsn (16): al-Durar al-Saniyyah, compiled by Ibn Qāsim, 6th ed. 1417/1996, vol. 16. miaw, abd-allah-miaw, husayn-miaw, ali-miaw, hamad-ibn-muammar, sulayman-ibn-abd-allah, abd-al-aziz-husayn, abd-al-rahman-ibn-hasan, abd-al-latif, aba-butayn, hamad-ibn-atiq, ishaq-ibn-abd-al-rahman, abd-allah-ibn-abd-al-latif, ibn-sahman, ibn-humayd, ibn-baz.
@@ -138,13 +140,13 @@ Top-level fields, all present on all 149:
   - Visible "Unverified" labels and gap wording removed earlier (round 3 fixes).
 
 ## 7. Open items (owner)
-- Approve Page, then rebuild posters once (see §4 staleness).
+- Posters rebuilt 11 Dec 2026 (see §4). Rebuild again only if scholars.json changes.
 - GitHub: no repo created (as stated in brief; not checked). Owner's account @27ibrahim-60ping connected; Cursor can't create repos; owner creates empty private repo and shares URL; push via cloud agent.
 - Abu Dawud's son: add or not (Siyar 13/221, entry 118).
 - Pending candidates (from brief): Ibn Nāṣir al-Dīn, Ibn al-Wazīr, Ibn al-Mibrad, ʿAbd al-Bāqī al-Baʿlī, Ḥayāt al-Sindī, plus a "weaker list". The weaker list's contents are not in project files (unverified).
 - somali note "Kept pending the user's decision on his creed (see report)." still present in Page and scholars.json; to be removed.
 - Caveats: pinch-zoom on a real phone untested (stated in brief). useLayoutEffect is not exported by the canvas kit; stage re-base uses a ref callback in the commit phase (lines 229–235). Any residual sync glitch unverified.
-- bukayriyyah and ogaden exist in Page D.C but not in geo/map_ext.json cities; a poster rebuild from map_ext would need them if those scholars are plotted.
+- bukayriyyah and ogaden added to geo/map_ext.json (coordinates copied from Page D.C).
 
 ## 8. File inventory (/workspace/scholars-atlas/)
 - Data: scholars.json (master); page_data.json (mirror of Page D); backups scholars_v3.json, scholars_pre_r7.json, scholars_pre_r8.json, page_data_pre_r7.json.

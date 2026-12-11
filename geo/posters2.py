@@ -6,7 +6,7 @@ from PIL import Image, ImageFont
 G=RM.G; P=RM.P
 ROOT='/workspace/scholars-atlas'; OUT=ROOT+'/geo/p2'; os.makedirs(OUT,exist_ok=True)
 S=json.load(open(ROOT+'/scholars.json'))
-COL={'early':'#8e3420','middle':'#265f55','later':'#27426f'}
+COL={'early':'#9b3b25','middle':'#2d6a5f','later':'#2c4a7c'}
 TITLE={'early':('I','Early','From the Tābiʿūn to the end of the fourth century AH'),
        'middle':('II','Middle','The fifth to the eighth centuries AH'),
        'later':('III','Later','The ninth century AH to the present')}
@@ -19,7 +19,7 @@ INSETS={
  'later':[('A','Najd',43.3,47.6,23.4,27.2, 150,80,104,120,10),('B','Jāzān',42.3,43.9,16.45,17.75, 6,134,88,66,10)],
 }
 SRCS={'siyar':'Siyar','durar':'Durar','daw':'Ḍawʾ','kawakib':'Kawākib','khulasa':'Khulāṣah','silk':'Silk','badr':'Badr','aclam':'Aʿlām','dsn':'Durar Saniyyah','tadhkira':'Tadhkirah','nuzhat':'Nuzhah','majmu-hammad':'Majmūʿ','wasitiyyah':'Wāsiṭiyyah','mujam':'Muʿjam Jāmiʿ','watan':'al-Waṭan','royal-court':'Royal Court','jabiri-tarjamah':'Tarjamah','banna-sirah':'Sīrah','multaqa':'Multaqā','subayyil':'al-Subayyil','bayan-99':'al-Bayān','hayat-albani':'Ḥayāt al-Albānī','jami-uthaymin':'al-Jāmiʿ (al-ʿUthaymīn)','tarjamat-muqbil':'Tarjamat Muqbil','hayat-hakami':'Ḥayāt al-Ḥakamī','fatawa-afifi':'Fatāwā ʿAfīfī','tarjamat-hilali':'Tarjamat al-Hilālī'}
-FONT_I='/usr/share/fonts/truetype/sand-box/google/Cormorant Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf'
+FONT_I=os.path.join(os.path.dirname(__file__),'fonts_local','CormorantGaramond-Italic.ttf')
 _fcache={}
 def textw(t,size_mm,font=FONT_I):
     k=(font,round(size_mm*20))
@@ -207,7 +207,7 @@ def poster(period,dpi=230):
     gz=' <span class="sep">·</span> '.join(f'<span class="gk">{esc(G["cities"][k]["name"])}</span>&nbsp;{", ".join(map(str,v))}' for k,v in sorted(gaz.items(),key=lambda kv:sk(kv[0])))
     nsiy=sum(1 for s in sch if s['source']['key']=='siyar'); nun=sum(1 for s in sch if s['verification']=='unverified'); npar=sum(1 for s in sch if s['verification']=='partial')
     srcnote={'early':'Every entry is cited from al-Dhahabī’s Siyar Aʿlām al-Nubalāʾ, by volume and page of the Risālah edition (3rd ed., 1405/1985).',
-             'middle':'Entries to 656 AH are cited from Siyar (Risālah edition); al-Nawawī from Tadhkirat al-Ḥuffāẓ; eighth-century scholars from Ibn Ḥajar’s al-Durar al-Kāminah (Hyderabad).',
+             'middle':'Entries to 656 AH are cited from Siyar (Risālah edition); al-Nawawī from Tadhkirat al-Ḥuffāẓ; al-Qurṭubī from Ibn Farḥūn’s al-Dībāj al-Mudhahhab; eighth-century scholars from Ibn Ḥajar’s al-Durar al-Kāminah (Hyderabad).',
              'later':'Siyar ends c. 660 AH. Each scholar is cited from the work used, chiefly vol. 16 of Ibn Qāsim’s al-Durar al-Saniyyah for Najd; modern entries from published biographies, official statements and obituaries, marked ‡ where the source is not a printed tarjamah.'}[period]
     ncols=6 if len(sch)>40 else 4
     css=open(ROOT+'/geo/poster2.css').read().replace('$COL',col).replace('$NCOLS',str(ncols))
