@@ -8890,8 +8890,8 @@
   "laqab": null,
   "death": {
    "ah": 1420,
-   "ce": "1999–2000",
-   "note": "He died at dawn on Thursday 27 Muḥarram 1420 in al-Ṭāʾif (biography on Islam Online)."
+   "ce": "1999",
+   "note": "He died of a heart attack at dawn on Thursday 27 Muḥarram 1420 (13 May 1999) in al-Ṭāʾif. The funeral prayer was led in al-Masjid al-Ḥarām after the Friday prayer, before a vast crowd, and prayers in absence were held across the Muslim world."
   },
   "period": "later",
   "places": [
@@ -8905,31 +8905,67 @@
     "approx": false
    },
    {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "studied",
+    "approx": false
+   },
+   {
+    "key": "kharj",
+    "city": "al-Kharj",
+    "city_ar": "الخرج",
+    "lat": 24.15,
+    "lon": 47.31,
+    "role": "judge",
+    "approx": false
+   },
+   {
     "key": "riyadh",
     "city": "al-Riyāḍ",
     "city_ar": "الرياض",
     "lat": 24.71,
     "lon": 46.68,
-    "role": "lived",
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "taif",
+    "city": "al-Ṭāʾif",
+    "city_ar": "الطائف",
+    "lat": 21.27,
+    "lon": 40.42,
+    "role": "died",
     "approx": false
    }
   ],
-  "bio": "A ḥadīth scholar and jurist, Ibn Bāz was born in al-Riyāḍ in 1330 and lost his sight in 1350. He had memorised the Qurʾān before puberty, and went on to study with the scholars of al-Riyāḍ, among them Muḥammad ibn ʿAbd al-Laṭīf, Ṣāliḥ ibn ʿAbd al-ʿAzīz Āl al-Shaykh, Saʿd ibn ʿAtīq and Muḥammad ibn Ibrāhīm. In 1357 he was appointed a judge.",
+  "bio": "ʿAbd al-ʿAzīz ibn ʿAbd Allāh ibn Bāz was the foremost scholar of Arabia in his time: a jurist and ḥadīth scholar whose judgements on whether a ḥadīth was sound or weak carried real weight, and in his last years Grand Muftī of Saudi Arabia. He was born in al-Riyāḍ on 12 Dhū al-Ḥijjah 1330 and grew up an orphan in his mother's care, his father having died in 1333 when he was in his third year. He memorised the Qurʾān before puberty. An illness weakened his eyes in 1346 and by 1350 he had lost his sight entirely, yet he never stopped studying. His teachers in al-Riyāḍ included Ṣāliḥ ibn ʿAbd al-ʿAzīz Āl al-Shaykh, Saʿd ibn Ḥamad ibn ʿAtīq, Muḥammad ibn ʿAbd al-Laṭīf Āl al-Shaykh and Ḥamad ibn Fāris, and above all Muḥammad ibn Ibrāhīm Āl al-Shaykh, whose circles he attended for about ten years, reading fiqh, ḥadīth and grammar with him. In Makkah in 1355 he studied tajwīd with Saʿd Waqqāṣ al-Bukhārī.\n\nIn Jumādā al-Ākhirah 1357 he was appointed judge of al-Kharj, a post he held for fourteen and a half years. He then taught at the Riyadh Institute and, from its opening, at the College of Sharīʿah. In 1381 he moved to al-Madīnah as vice-president of the newly founded Islamic University, and in 1390, after the death of Muḥammad ibn Ibrāhīm, he became its president. In Shawwāl 1395 he was made head of the General Presidency for Scholarly Research, Iftāʾ, Daʿwah and Guidance, and in 1413 Grand Muftī and head of the Council of Senior Scholars, offices he held until his death. He also chaired the Constituent Council of the Muslim World League and its Fiqh Council in Makkah, and in 1402 he received the King Faisal Prize for Service to Islam. Al-Albānī called him the renewer (mujaddid) of this century.",
   "source": {
    "key": "dsn",
-   "work": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah",
+   "work": "His own account of his life (binbaz.org.sa), with al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah",
    "work_ar": "الدرر السنية في الأجوبة النجدية",
    "author": "compiled by ʿAbd al-Raḥmān ibn Muḥammad ibn Qāsim (d. 1392)",
    "edition": "6th ed., 1417/1996; vol. 16, biographies of the authors",
    "volume": 16,
    "page": 484,
    "entry": null,
-   "citation": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah, 16/484",
+   "citation": "His own account of his life (Liqāʾ ḥawla sīrat al-Shaykh, binbaz.org.sa); al-Durar al-Saniyyah, 16/484",
    "in_siyar": false
   },
-  "verification": "partial",
+  "verification": "verified-other",
   "evidence_ar": null,
-  "notes": "His entry in al-Durar al-Saniyyah (16/484) was written in his lifetime ('ḥafiẓahu Allāh'), so his later posts are not covered by it; his death date and place come from the Islam Online biography."
+  "notes": "Birth, upbringing, teachers and posts to 1395 are from his own account, recorded on binbaz.org.sa, checked against al-Durar al-Saniyyah (16/484, written in his lifetime). His eyesight, his later offices and his death are from the Islam Online biography; the King Faisal Prize and al-Albānī's words are from his biographies on Marefa."
  },
  {
   "id": "harras",
