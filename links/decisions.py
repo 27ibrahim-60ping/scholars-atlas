@@ -7,6 +7,12 @@ V = [6,8,12,13,16,17,19,21,23,27,28,32,33,34,35,36,42,43,45,47,48,49,51,52,55,57
 FLIP = [(264,'ibn-baz','rabi')]
 # Added by reading the entry (teacher, student, found_in, regex that locates the evidence)
 ADD = [
+ # round 12b: later Hanbalis and al-Sindi
+ ('buhuti','abd-al-baqi-bali','abd-al-baqi-bali', r'وأخذ الفقه عن الشيخ منصور'),
+ ('abd-al-baqi-bali','abu-al-mawahib','abd-al-baqi-bali', r'ومنهم ولده العالم العلم الدين الخير أبو المواهب'),
+ ('abd-al-baqi-bali','taghlibi','taghlibi', r'ولزم الشيخ عبد الباقي الحنبلي الدمشقي'),
+ ('abu-al-mawahib','taghlibi','taghlibi', r'وولده الشيخ أبا المواهب'),
+ ('hayat-sindi','miaw','miaw', r'وفي المدينة عن الشيخ العالم محمد حياة السندي'),
  # round 12: al-Andalus
  ('ibn-al-arabi','ibn-bashkuwal','ibn-bashkuwal', r'والقاضي أبا بكر ابن العربي'),
  ('tawus','ata','tawus', r'روى عنه: عطاء'),

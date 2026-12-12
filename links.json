@@ -24,6 +24,22 @@
   "note": null
  },
  {
+  "teacher": "abd-al-baqi-bali",
+  "student": "abu-al-mawahib",
+  "found_in": "abd-al-baqi-bali",
+  "cite": "Khulāṣat al-Athar fī Aʿyān al-Qarn al-Ḥādī ʿAshar, 2/283",
+  "evidence_ar": "كثير أجلهم الأستاذ الكبير واحد الدنيا في المعارف إبراهيم الكوراني نزيل المدينة والسيد العالم محمد بن عبد الرسول البرزنجي ومنهم ولده العالم العلم الدين الخير أبو المواهب مفتي الحنابلة الآن أبقى الله وجوده ونفع به وشيخنا المرحوم عبد",
+  "note": null
+ },
+ {
+  "teacher": "abd-al-baqi-bali",
+  "student": "taghlibi",
+  "found_in": "taghlibi",
+  "cite": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar, 3/58",
+  "evidence_ar": "الشيخ الامام العالم الفقيه الفرضي الصالح العابد لناسك أبو التقي ولد في دمشق سنة اثنين وخمسين وألف وقرأ القرآن العظيم في صغره ولزم الشيخ عبد الباقي الحنبلي الدمشقي وولده الشيخ أبا المواهب وقرأ عليهما كتبا كثيرة في عدة فنون وأعاد",
+  "note": null
+ },
+ {
   "teacher": "abd-al-ghani",
   "student": "diya",
   "found_in": "abd-al-ghani",
@@ -181,6 +197,14 @@
   "found_in": "abd-allah-miaw",
   "cite": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah, 16/376",
   "evidence_ar": "والنصوص طريقهم على مذهب الحبر الإمام ابن حنبل ... عقائدهم سنية أجمع الملا أخذ عنه العلم الخلق الكثير، والجم الغفير، الجهابذة النبلاء، منهم بنوه: الشيخ سليمان",
+  "note": null
+ },
+ {
+  "teacher": "abu-al-mawahib",
+  "student": "taghlibi",
+  "found_in": "taghlibi",
+  "cite": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar, 3/58",
+  "evidence_ar": "العابد لناسك أبو التقي ولد في دمشق سنة اثنين وخمسين وألف وقرأ القرآن العظيم في صغره ولزم الشيخ عبد الباقي الحنبلي الدمشقي وولده الشيخ أبا المواهب وقرأ عليهما كتبا كثيرة في عدة فنون وأعاد للثاني درسه بين العشائين",
   "note": null
  },
  {
@@ -496,6 +520,14 @@
   "note": null
  },
  {
+  "teacher": "buhuti",
+  "student": "abd-al-baqi-bali",
+  "found_in": "abd-al-baqi-bali",
+  "cite": "Khulāṣat al-Athar fī Aʿyān al-Qarn al-Ḥādī ʿAshar, 2/283",
+  "evidence_ar": "ولقنه الذكر وأجازه الشيخ العلمي المذكور في القدس بالبداءة في الأوراد والأذكار والمحيا ورحل إلى مصر في سنة تسع وعشرين وألف وأخذ الفقه عن الشيخ منصور والشيخ مرعي البهوتيين والشيخ عبد القادر الدنوشري والشيخ يوسف",
+  "note": null
+ },
+ {
   "teacher": "bukhari",
   "student": "ibn-khuzaymah",
   "found_in": "bukhari",
@@ -717,6 +749,14 @@
   "found_in": "hasan-basri",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 4/563 (entry no. 223)",
   "evidence_ar": "الصحابة. وقرأ القرآن على: حطان بن عبد الله الرقاشي. وروى عن: خلق من التابعين. وعنه: أيوب",
+  "note": null
+ },
+ {
+  "teacher": "hayat-sindi",
+  "student": "miaw",
+  "found_in": "miaw",
+  "cite": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah, 16/315",
+  "evidence_ar": "واستفاد، وساعدته الأقدار الربانية بالتوفيق والإمداد. أخذ العلم عن عدة مشائخ أجلاء، وعلماء فضلاء؛ ففي نجد عن أبيه وغيره، وفي المدينة عن الشيخ العالم محمد حياة السندي المدني، وعن الشيخ إسماعيل العجلوني، وغيرهما. وأخذ عن الشيخ علي",
   "note": null
  },
  {

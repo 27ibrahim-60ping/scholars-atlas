@@ -5691,6 +5691,420 @@
   "notes": "Kunyah (Abū al-Faraj) not in this Durar entry; omitted."
  },
  {
+  "id": "hajjawi",
+  "name": {
+   "translit": "Mūsā al-Ḥajjāwī",
+   "arabic": "موسى بن أحمد الحجاوي الصالحي الحنبلي"
+  },
+  "kunyah": null,
+  "laqab": "Sharaf al-Dīn",
+  "death": {
+   "ah": 968,
+   "ce": "1560–61",
+   "note": "Died on the night of Friday, 17 Rabīʿ al-Awwal 968, and buried on the slope of Qāsiyūn."
+  },
+  "period": "later",
+  "places": [
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and muftī of the Ḥanbalīs, to whom the leadership of the Ḥanbalī scholars and the giving of fatwā passed. He taught the Ḥanbalīs at the school of Shaykh Abū ʿUmar and taught in the Umayyad Mosque; judges and later muftīs of the Ḥanbalīs studied with him. He wrote al-Iqnāʿ, gathering the school, which al-Ghazzī calls the mainstay of the Ḥanbalīs of Damascus in his day. His funeral was attended by the leading men of the city.",
+  "source": {
+   "key": "kawakib",
+   "work": "al-Kawākib al-Sāʾirah bi-Aʿyān al-Miʾah al-ʿĀshirah",
+   "work_ar": "الكواكب السائرة",
+   "author": "Najm al-Dīn al-Ghazzī (d. 1061)",
+   "edition": "Dār al-Kutub al-ʿIlmiyyah, Beirut, 1418/1997, ed. Khalīl al-Manṣūr",
+   "volume": 3,
+   "page": 192,
+   "entry": 1534,
+   "citation": "al-Kawākib al-Sāʾirah bi-Aʿyān al-Miʾah al-ʿĀshirah, 3/192 (entry no. 1534)",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "وكانت وفاته ليلة الجمعة عشر سابع عشر ربيع الأول سنة ثمان وستين وتسعمائة، ودفن بسفح قاسيون.",
+  "notes": null
+ },
+ {
+  "id": "buhuti",
+  "name": {
+   "translit": "Manṣūr al-Buhūtī",
+   "arabic": "منصور بن يونس بن صلاح الدين حسن بن أحمد بن علي بن إدريس البهوتي الحنبلي"
+  },
+  "kunyah": null,
+  "laqab": null,
+  "death": {
+   "ah": 1051,
+   "ce": "1641–42",
+   "note": "Died in the forenoon of Friday, 10 Rabīʿ al-Thānī 1051, in Miṣr, and buried in the cemetery of the Mujāwirīn."
+  },
+  "period": "later",
+  "places": [
+   {
+    "key": "qahirah",
+    "city": "al-Qāhirah",
+    "city_ar": "القاهرة",
+    "lat": 30.05,
+    "lon": 31.26,
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "qahirah",
+    "city": "al-Qāhirah",
+    "city_ar": "القاهرة",
+    "lat": 30.05,
+    "lon": 31.26,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Shaykh of the Ḥanbalīs in Egypt and the last of their great scholars there; people travelled to him from distant lands to take the school of Imam Aḥmad, for he stood alone in fiqh in his time. He studied with Yūsuf al-Buhūtī, ʿAbd al-Raḥmān al-Buhūtī and Muḥammad al-Shāmī. His works include commentaries on al-Iqnāʿ, on Muntahā al-Irādāt and on al-Ḥajjāwī's Zād al-Mustaqniʿ (al-Rawḍ al-Murbiʿ). Generous to his students, he distributed the charity brought to him among them and took none of it.",
+  "source": {
+   "key": "khulasa",
+   "work": "Khulāṣat al-Athar fī Aʿyān al-Qarn al-Ḥādī ʿAshar",
+   "work_ar": "خلاصة الأثر",
+   "author": "Muḥammad Amīn al-Muḥibbī (d. 1111)",
+   "edition": "Dār Ṣādir, Beirut",
+   "volume": 4,
+   "page": 426,
+   "entry": null,
+   "citation": "Khulāṣat al-Athar fī Aʿyān al-Qarn al-Ḥādī ʿAshar, 4/426",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "وكانت وفاته ضحى يوم الجمعة عاشر شهر ربيع الثانى سنة احدى وخمسين وألف بمصر ودفن فى تربة المجاورين رحمه الله تعالى",
+  "notes": "The source says Miṣr, meaning Cairo in his time; al-Qāhirah is marked."
+ },
+ {
+  "id": "abd-al-baqi-bali",
+  "name": {
+   "translit": "ʿAbd al-Bāqī al-Baʿlī",
+   "arabic": "عبد الباقي بن عبد الباقي بن عبد القادر البعلي الدمشقي الحنبلي"
+  },
+  "kunyah": null,
+  "laqab": null,
+  "death": {
+   "ah": 1071,
+   "ce": "1660–61",
+   "note": "Died on the night of Tuesday, 27 Dhū al-Ḥijjah 1071, and buried in the cemetery of al-Farādīs."
+  },
+  "period": "later",
+  "places": [
+   {
+    "key": "balabakk",
+    "city": "Baʿlabakk",
+    "city_ar": "بعلبك",
+    "lat": 34.01,
+    "lon": 36.21,
+    "role": "born",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qahirah",
+    "city": "al-Qāhirah",
+    "city_ar": "القاهرة",
+    "lat": 30.05,
+    "lon": 31.26,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "quds",
+    "city": "Bayt al-Maqdis",
+    "city_ar": "بيت المقدس",
+    "lat": 31.78,
+    "lon": 35.23,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Ḥanbalī muḥaddith and Qurʾān reciter of Damascus, described by al-Muḥibbī as al-atharī, known as Ibn al-Badr and Ibn Faqīh Fuṣṣah. Born at Baʿlabakk in 1005, he studied fiqh in Damascus, then in Egypt in 1029 with Manṣūr al-Buhūtī and Marʿī al-Karmī among others, and made the Ḥajj in 1036, receiving ijāzahs in Makkah and from the scholars of al-Madīnah and Jerusalem. From 1041 he taught in the Umayyad Mosque, reading Ṣaḥīḥ al-Bukhārī and Muslim in full; he was shaykh of the Qurʾān readers in Damascus, and his son Abū al-Mawāhib was among his students.",
+  "source": {
+   "key": "khulasa",
+   "work": "Khulāṣat al-Athar fī Aʿyān al-Qarn al-Ḥādī ʿAshar",
+   "work_ar": "خلاصة الأثر",
+   "author": "Muḥammad Amīn al-Muḥibbī (d. 1111)",
+   "edition": "Dār Ṣādir, Beirut",
+   "volume": 2,
+   "page": 283,
+   "entry": null,
+   "citation": "Khulāṣat al-Athar fī Aʿyān al-Qarn al-Ḥādī ʿAshar, 2/283",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "وتوفي ليلة الثلاثاء سابع عشري ذي الحجة سنة إحدى وسبعين وألف ودفن بتربة الغربا من مقبرة الفراديس رحمه الله تعالى",
+  "notes": "The source says Miṣr; al-Qāhirah is marked."
+ },
+ {
+  "id": "abu-al-mawahib",
+  "name": {
+   "translit": "Abū al-Mawāhib al-Baʿlī",
+   "arabic": "أبو المواهب بن عبد الباقي بن عبد الباقي البعلي الدمشقي الحنبلي"
+  },
+  "kunyah": "Abū al-Mawāhib",
+  "laqab": null,
+  "death": {
+   "ah": 1126,
+   "ce": "1714–15",
+   "note": "Died in the afternoon of Wednesday, 29 Shawwāl 1126, and buried in the cemetery of Marj al-Daḥdāḥ."
+  },
+  "period": "later",
+  "places": [
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "born",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "qahirah",
+    "city": "al-Qāhirah",
+    "city_ar": "القاهرة",
+    "lat": 30.05,
+    "lon": 31.26,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Muftī of the Ḥanbalīs in Damascus and shaykh of its Qurʾān readers and muḥaddiths. Born in Damascus in Rajab 1044, he learned the readings from his father ʿAbd al-Bāqī, studied with the scholars of Damascus and the Ḥaramayn, and travelled to Egypt in 1072. After his father's death he took his place teaching in the Umayyad Mosque, reading the two Ṣaḥīḥs, al-Suyūṭī's two Jāmiʿs, al-Shifāʾ and Riyāḍ al-Ṣāliḥīn; countless students took ḥadīth, readings, inheritance law and fiqh from him. In 1108 he led the prayer for rain in Damascus.",
+  "source": {
+   "key": "silk",
+   "work": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar",
+   "work_ar": "سلك الدرر",
+   "author": "Muḥammad Khalīl al-Murādī (d. 1206)",
+   "edition": "Dār al-Bashāʾir al-Islāmiyyah and Dār Ibn Ḥazm, 3rd ed., 1408/1988",
+   "volume": 1,
+   "page": 67,
+   "entry": null,
+   "citation": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar, 1/67",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "وكأنت وفاته في عصر يوم الأربعاء التاسع والعشرين من شوال سنة ست وعشرين ومائة وألف ودفن بتربة مرج الدحداح رضي الله عنه",
+  "notes": "Makkah is marked for his study with the scholars of the Ḥaramayn; the source says Miṣr, and al-Qāhirah is marked."
+ },
+ {
+  "id": "taghlibi",
+  "name": {
+   "translit": "ʿAbd al-Qādir al-Taghlibī",
+   "arabic": "عبد القادر بن عمر بن عبد القادر التغلبي الشيباني الدمشقي الحنبلي"
+  },
+  "kunyah": "Abū al-Tuqā",
+  "laqab": null,
+  "death": {
+   "ah": 1135,
+   "ce": "1722–23",
+   "note": "Died on the night of Tuesday, 18 Rabīʿ al-Ākhir 1135, and buried at his father's feet in the cemetery of Marj al-Daḥdāḥ."
+  },
+  "period": "later",
+  "places": [
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "born",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Ḥanbalī faqīh and specialist in inheritance law in Damascus. Born there in 1052, he kept the company of ʿAbd al-Bāqī al-Baʿlī and his son Abū al-Mawāhib, repeating the latter's lessons for decades, and studied fiqh with Muḥammad al-Balbānī. He earned his living binding books, made the Ḥajj four times, taught in the Umayyad Mosque and avoided the rulers. He wrote a commentary on Dalīl al-Ṭālib in the Ḥanbalī school.",
+  "source": {
+   "key": "silk",
+   "work": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar",
+   "work_ar": "سلك الدرر",
+   "author": "Muḥammad Khalīl al-Murādī (d. 1206)",
+   "edition": "Dār al-Bashāʾir al-Islāmiyyah and Dār Ibn Ḥazm, 3rd ed., 1408/1988",
+   "volume": 3,
+   "page": 58,
+   "entry": null,
+   "citation": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar, 3/58",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "وكانت وفاته في ليلة الثلاثاء الثامن عشر من ربيع الآخر سنة خمس وثلاثين ومائة وألف ودفن تحت رجلي والده بمقبرة مرج الدحداح رحمه الله تعالى",
+  "notes": null
+ },
+ {
+  "id": "hayat-sindi",
+  "name": {
+   "translit": "Muḥammad Ḥayāt al-Sindī",
+   "arabic": "محمد حياة بن إبراهيم السندي المدني"
+  },
+  "kunyah": null,
+  "laqab": null,
+  "death": {
+   "ah": 1163,
+   "ce": "1749–1750",
+   "note": "Died on the night of the last Wednesday of Ṣafar 1163 and buried in al-Baqīʿ."
+  },
+  "period": "later",
+  "places": [
+   {
+    "key": "tattah",
+    "city": "Tattah",
+    "city_ar": "تتة",
+    "lat": 24.75,
+    "lon": 67.92,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Muḥaddith of al-Madīnah, described by al-Murādī as the bearer of the banner of the Sunnah in the city of the Prophet. Born in a village of Sind, he studied in Tattah, then emigrated to the Ḥaramayn and settled in al-Madīnah, where he kept Abū al-Ḥasan al-Sindī and sat in his place for twenty-four years after his death. He prayed in the first row of the Prophet's Mosque, kept to himself outside his lessons, and wrote a two-volume commentary on al-Mundhirī's al-Targhīb wa-al-Tarhīb and a short commentary on al-Nawawī's Forty.",
+  "source": {
+   "key": "silk",
+   "work": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar",
+   "work_ar": "سلك الدرر",
+   "author": "Muḥammad Khalīl al-Murādī (d. 1206)",
+   "edition": "Dār al-Bashāʾir al-Islāmiyyah and Dār Ibn Ḥazm, 3rd ed., 1408/1988",
+   "volume": 4,
+   "page": 34,
+   "entry": null,
+   "citation": "Silk al-Durar fī Aʿyān al-Qarn al-Thānī ʿAshar, 4/34",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "وكانت وفاته ليلة آخر أربعاء من صفر سادس عشرية سنة ثلاث وسنين ومائة وألف ودفن بالبقيع رحمه الله تعالى.",
+  "notes": "The source calls him Ḥanafī. It writes the town as تستر and calls it the chief town of Sind; Tattah is marked as “lived” for his studies there."
+ },
+ {
   "id": "sanani",
   "name": {
    "translit": "Muḥammad ibn Ismāʿīl al-Amīr al-Ṣanʿānī",
