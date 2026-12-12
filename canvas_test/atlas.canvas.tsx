@@ -187,6 +187,7 @@ export default function Atlas() {
   const [q, setQ] = useState("");
   const [sel, setSel] = useState<string | null>(null);
   const [cityKey, setCityKey] = useState<string | null>(null);
+  const [placeFrom, setPlaceFrom] = useState<string | null>(null);
   const [openT, setOpenT] = useState(false);
   const [openS, setOpenS] = useState(false);
   const [openEv, setOpenEv] = useState<string | null>(null);
@@ -376,7 +377,12 @@ export default function Atlas() {
     if (asideRef.current) asideRef.current.scrollTop = 0;
     if (narrow && vpRef.current) vpRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
   };
+  const openPlace = (k: string, from: string | null) => {
+    setPlaceFrom(from); setSel(null); setCityKey(k);
+    if (asideRef.current) asideRef.current.scrollTop = 0;
+  };
   const chooseCity = (k: string) => {
+    setPlaceFrom(null);
     if (drag.current?.moved) return;
     const c = cities.find((x) => x.k === k); if (!c) return;
     setSel(null); setCityKey(k);
@@ -476,7 +482,7 @@ export default function Atlas() {
   };
 
   const groups = PKEYS.map((key) => ({ key, items: filtered.filter((s) => s.p === key) })).filter((g) => g.items.length > 0);
-  const cityObj = cityKey ? cities.find((c) => c.k === cityKey) ?? null : null;
+  const cityObj = cityKey ? cities.find((c) => c.k === cityKey) ?? ({ k: cityKey, list: [] } as unknown as (typeof cities)[number]) : null;
   const idx = selS ? filtered.findIndex((s) => s.i === selS.i) : -1;
   const smallBtn = (enabled: boolean): CSSProperties => ({ all: "unset", cursor: enabled ? "pointer" : "default", fontFamily: SC, fontSize: 15.3, letterSpacing: "0.1em", color: enabled ? INK2 : "rgba(106,88,67,.28)" });
   const kicker: CSSProperties = { fontFamily: SC, fontSize: 14.7, letterSpacing: "0.2em", color: INK2 };
@@ -505,7 +511,7 @@ export default function Atlas() {
         {selCities.map((k, i) => (
           <div key={k} style={{ display: "grid", gridTemplateColumns: "26px 1fr auto", alignItems: "baseline", gap: 8, padding: "5px 0", borderBottom: "1px solid rgba(106,88,67,.12)" }}>
             <span style={{ width: 19, height: 19, borderRadius: 19, background: pcol(selS.p), color: PARCH, fontFamily: SERIF, fontWeight: 700, fontSize: 13.6, display: "inline-flex", alignItems: "center", justifyContent: "center", transform: "translateY(3px)" }}>{i + 1}</span>
-            <span style={{ fontFamily: SERIF, fontSize: 20.3, color: INK }}>{city(k).name}</span>
+            <button onClick={() => openPlace(k, selS.i)} title={"Open " + city(k).name} style={{ all: "unset", cursor: "pointer", fontFamily: SERIF, fontSize: 20.3, color: INK, justifySelf: "start", borderBottom: "1px solid rgba(176,141,74,.45)", lineHeight: 1.25 }}>{city(k).name}</button>
             <span style={{ fontFamily: SC, fontSize: 14.1, letterSpacing: "0.1em", color: INK2, textAlign: "right" }}>{rolesAt(selS, k).map((r) => ROLE[r] ?? r).join(" · ")}</span>
           </div>
         ))}
@@ -570,7 +576,10 @@ export default function Atlas() {
     const groups: [string, string[]][] = [["Born here", ["born", "born (approximate)"]], ["Lived or taught here", ["lived", "taught"]], ["Died or buried here", ["died", "buried"]], ["Visited", ["travelled"]], ["Family origin", ["origin"]]];
     return (
     <div style={{ padding: narrow ? "18px 18px 22px" : "22px 26px 26px", animation: "fadeIn .4s ease" }}>
-      <button onClick={() => { setCityKey(null); }} style={smallBtn(true)}>← Directory</button>
+      <div style={{ display: "flex", gap: 18, flexWrap: "wrap" }}>
+        {placeFrom && D.S.some((s) => s.i === placeFrom) && <button onClick={() => { const f = placeFrom; setPlaceFrom(null); choose(f as string); }} style={smallBtn(true)}>{"← " + (D.S.find((s) => s.i === placeFrom) as Sch).n}</button>}
+        <button onClick={() => { setCityKey(null); setPlaceFrom(null); }} style={smallBtn(true)}>← Directory</button>
+      </div>
       <div style={{ ...kicker, color: "#80642f", marginTop: 22 }}>Place</div>
       <h2 style={{ fontFamily: SERIF, fontWeight: 600, fontSize: 40.7, lineHeight: 1.05, color: INK, margin: "4px 0 2px", letterSpacing: "-0.01em" }}>{city(ck).name}</h2>
       {info && <div dir="rtl" lang="ar" style={{ fontFamily: ARABIC, fontSize: 24, color: INK2, textAlign: "right", marginBottom: 6 }}>{info[0]}</div>}
