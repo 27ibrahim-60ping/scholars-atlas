@@ -1,0 +1,38 @@
+[
+ {
+  "id": "abu-ubayd",
+  "bio": "Abū ʿUbayd al-Qāsim ibn Sallām was a jurist, ḥadīth scholar and philologist, best known for his work on the rare words of ḥadīth. His father, Sallām, was a Byzantine slave who belonged to a man of Harāt, and Abū ʿUbayd was born in 157, at Harāt according to ʿAlī ibn ʿAbd al-ʿAzīz. He learned ḥadīth in his youth from Hushaym, Ibn ʿUyaynah, Wakīʿ, Yaḥyā al-Qaṭṭān, Ibn Mahdī and Yazīd ibn Hārūn among a great many others, read the Qurʾān with al-Kisāʾī, and took his philology from Abū ʿUbaydah and Abū Zayd. He earned his living as a teacher of children and then as tutor to the sons of Thābit ibn Naṣr al-Khuzāʿī, who, when he was given charge of Ṭarsūs, made him its judge; Ibn Saʿd says he then came to Baghdad, where he explained the rare words of ḥadīth, wrote books and taught. He went to Egypt with Ibn Maʿīn in 213, according to Ibn Yūnus. When Ṭāhir ibn al-Ḥusayn found him at Marw, a mere tutor, he said it was an injustice that such a man should be left in that town, and gave him a thousand dinars; ʿAbd Allāh ibn Ṭāhir later settled a monthly allowance on him after reading his Gharīb al-Ḥadīth.\n\nHe left more than twenty books, among them al-Amwāl (on the law of public revenue and property), Gharīb al-Ḥadīth, al-Gharīb al-Muṣannaf on the language, Faḍāʾil al-Qurʾān, al-Ṭahūr, and a work on abrogation. Al-Dhahabī counts him among the imams of independent legal judgement, and Ibn Durustawayh says that in jurisprudence he followed Mālik and al-Shāfiʿī for the most part and supported their positions with evidences. Isḥāq ibn Rāhawayh said he was wider in knowledge than himself and wider than Aḥmad and al-Shāfiʿī; Aḥmad said that Abū ʿUbayd grew better in his estimation every day and called him a master; Ibn Maʿīn declared him reliable. Among those who transmitted from him were Abū Bakr ibn Abī al-Dunyā, ʿAbbās al-Dūrī and ʿAbd Allāh al-Dārimī. He went on the Ḥajj and died at Makkah in 224.",
+  "death_note": "224 at Makkah (al-Bukhārī and others); al-Khaṭīb was told he reached sixty-seven. Ibn Saʿd also places his death at Makkah, after the Ḥajj.",
+  "travels": "Egypt with Ibn Maʿīn in 213 (Ibn Yūnus); Baghdad; Marw (where Ṭāhir ibn al-Ḥusayn met him); the Ḥajj, ending in Makkah, where he died",
+  "places_suggest": [
+   {
+    "city": "Ṭarsūs",
+    "role": "judge",
+    "quote_ar": "ولي قضاء طرسوس أيام الأمير ثابت بن نصر الخزاعي",
+    "source": "Siyar 10/490"
+   },
+   {
+    "city": "Baghdād",
+    "role": "taught",
+    "quote_ar": "وقدم بغداد، ففسر بها غريب الحديث، وصنف كتبا، وحدث",
+    "source": "Siyar 10/490"
+   },
+   {
+    "city": "Makkah",
+    "role": "died",
+    "quote_ar": "فتوفي بمكة، سنة أربع وعشرين",
+    "source": "Siyar 10/490"
+   },
+   {
+    "city": "Miṣr",
+    "role": "travelled",
+    "quote_ar": "قدم أبو عبيد مصر مع يحيى بن معين، سنة ثلاث عشرة ومائتين",
+    "source": "Siyar 10/490"
+   }
+  ],
+  "sources_used": [
+   "Siyar 10/490 (entry 164)"
+  ],
+  "checks": "Siyar's sentence on Thābit's governorship and the judgeship both give eighteen years in one report; I left the number out. Al-Dhahabī notes a slip about the date of Ibn Ṭāhir's death in one report (ذكر وفاة ابن طاهر هنا وهم)."
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ibn-faradi",
+  "bio": "Abū al-Walīd ʿAbd Allāh ibn Muḥammad ibn Yūsuf ibn Naṣr, known as Ibn al-Faraḍī, was a ḥāfiẓ (master of ḥadīth) and historian of Cordoba, and the author of the standard biographical history of the scholars of al-Andalus. He was born in 351. In Cordoba he studied with Aḥmad ibn ʿAwn Allāh, Ibn Mufarrij, ʿAbd Allāh ibn Qāsim, ʿAbbās ibn Aṣbagh and Khalaf ibn al-Qāsim, among a great many others. In 382 he made the pilgrimage and took ḥadīth in the East from Ibn al-Muhandis, Yūsuf ibn al-Dakhīl, al-Ḥasan ibn Ismāʿīl al-Ḍarrāb, Ibn Abī Zayd, Aḥmad ibn Raḥmūn and Aḥmad ibn Naṣr al-Dāwūdī. Ibn Ḥayyān says he gathered more books than any other scholar of the city, and that under the ʿĀmirid rulers he held the post of reader of books. Muḥammad al-Mahdī later made him judge of Valencia.\n\nHis History of the Scholars of al-Andalus is his best-known work. He also wrote on the poets of al-Andalus and on names that are written alike but differ in vowelling or in lineage (al-muʾtalif wa-l-mukhtalif and mushtabih al-nisbah). He wrote verse as well, and Ibn ʿAbd al-Barr, who took ḥadīth from him, preserved some of it. Ibn ʿAbd al-Barr described him as a jurist and ḥāfiẓ learned in every branch of knowledge, above all ḥadīth and the study of narrators, and an agreeable companion; with him he had studied under most of his own teachers. Ibn Ḥayyān wrote that Cordoba had seen no one like him for breadth of transmission, memory of ḥadīth and knowledge of narrators. He was killed by the Berbers when they took Cordoba in 403, in middle age. Al-Ḥumaydī records from Ibn Ḥazm that he had once clung to the curtains of the Kaʿbah and asked God for martyrdom, then shrank from the horror of being killed and thought of withdrawing his prayer, but was ashamed to do so.",
+  "death_note": "Killed by the Berbers in the sack of Cordoba in 403, in middle age. Ibn ʿAbd al-Barr says his body lay in his house for three days; Ibn Ḥayyān says he was buried, already decomposed, without washing, shroud or funeral prayer. Al-Ḥumaydī (from Ibn Ḥazm) relates that as he lay among the dead, someone close by heard him faintly repeating the ḥadīth of the one wounded in the cause of God, whose wound will bleed on the Day of Resurrection with the colour of blood and the scent of musk.",
+  "travels": "Pilgrimage in 382, with study of ḥadīth in the East.",
+  "places_suggest": [
+   {
+    "city": "Cordoba",
+    "role": "born",
+    "quote_ar": "القرطبي",
+    "source": "Siyar 17/177"
+   },
+   {
+    "city": "Valencia",
+    "role": "judge",
+    "quote_ar": "واستقضاه محمد المهدي ببلنسية",
+    "source": "Siyar 17/177"
+   },
+   {
+    "city": "Makkah",
+    "role": "travelled",
+    "quote_ar": "وحج سنة اثنتين وثمانين",
+    "source": "Siyar 17/177"
+   }
+  ],
+  "sources_used": [
+   "Siyar 17/177 (entry 101)"
+  ],
+  "checks": "Siyar says he held 'qirāʾat al-kutub' under the ʿĀmirids; rendered as 'reader of books' without further gloss. Siyar names no cities for the eastern teachers, so none is given. Death 403 agrees with the record."
+ }
+]
