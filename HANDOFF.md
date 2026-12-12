@@ -178,3 +178,9 @@ Top-level fields, all present on all 149:
 - Place roles fixed where the entry states them (died/buried/born added; al-Zuhrī Damascus → lived; al-Khushanī Qurṭubah → lived; al-Bayhaqī Bayhaq born → buried). Optional travel places from the audit flags NOT added yet.
 - Posters not regenerated for the new place roles.
 - Open: Ibn Abī Zayd — Siyar gives 389 first and 386 second without preferring; kept 386. al-Shawkānī's source file is al-Aʿlām though the citation names al-Badr al-Ṭāliʿ.
+
+## Round 16 — modern teacher links, travel notes, posters
+- Muqbil's teachers now from his own Tarjamah (excerpts saved in sources/ent_muqbil.txt, from midad.com/article/203725): al-Ṣūmālī, Ibn Bāz (some night lessons on Ṣaḥīḥ Muslim), al-Albānī (his sittings), Ibn Ḥumayd, Ḥammād al-Anṣārī. Source now ‡ partly verified.
+- Dropped (links/decisions.py DROP): hasan-banna→rabi and harras→hasan-banna (one forum post; Rabīʿ's own teacher list in al-Muʿjam al-Jāmiʿ omits al-Bannā), sadi→jami (the entry says he did not study with al-Saʿdī). afifi→hasan-banna re-sourced to al-Bannā's own Sīrah. No source found for al-Ṣūmālī teaching Rabīʿ.
+- Travels named in entries are shown as a text line in the profile (`travels` / `tv`), not as map markers (34 scholars).
+- Posters regenerated (0 forced labels).

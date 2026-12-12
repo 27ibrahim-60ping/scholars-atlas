@@ -1757,7 +1757,8 @@
   "refs": {
    "wafayat": "6/143",
    "shadharat": "3/160"
-  }
+  },
+  "travels": "Egypt, where he heard al-Layth, Ibn Wahb and Ibn al-Qāsim; and the Ḥajj"
  },
  {
   "id": "ibn-madini",
@@ -1929,7 +1930,8 @@
    "tarikh_baghdad": "11/259",
    "tahdhib": "16/34",
    "shadharat": "3/165"
-  }
+  },
+  "travels": "Baghdad, where he taught with his brothers"
  },
  {
   "id": "ahmad",
@@ -2013,7 +2015,8 @@
    "wafayat": "1/63",
    "tahdhib": "1/437",
    "shadharat": "3/185"
-  }
+  },
+  "travels": "Ṣanʿāʾ, with Yaḥyā ibn Maʿīn"
  },
  {
   "id": "ishaq",
@@ -2079,7 +2082,8 @@
    "wafayat": "1/199",
    "tahdhib": "2/373",
    "shadharat": "3/172"
-  }
+  },
+  "travels": "Iraq, in 184"
  },
  {
   "id": "sahnun",
@@ -2125,7 +2129,8 @@
   "refs": {
    "wafayat": "3/180",
    "shadharat": "3/182"
-  }
+  },
+  "travels": "Egypt and Makkah (his journey of 188; the Ḥajj with Ibn Wahb)"
  },
  {
   "id": "darimi",
@@ -2312,7 +2317,8 @@
    "wafayat": "5/194",
    "tahdhib": "27/499",
    "shadharat": "3/270"
-  }
+  },
+  "travels": "Makkah, al-Madīnah, al-Kūfah and Iraq, and Egypt"
  },
  {
   "id": "abu-zurah",
@@ -2359,7 +2365,8 @@
    "tarikh_baghdad": "12/33",
    "tahdhib": "19/89",
    "shadharat": "3/278"
-  }
+  },
+  "travels": "al-Kūfah, for ten months; on his second journey he was away from home for fourteen years"
  },
  {
   "id": "abu-dawud",
@@ -2434,7 +2441,8 @@
    "wafayat": "2/404",
    "tahdhib": "11/355",
    "shadharat": "3/313"
-  }
+  },
+  "travels": "Baghdad (often), Ḥimṣ, Damascus, Egypt and Balkh"
  },
  {
   "id": "abu-hatim",
@@ -2577,7 +2585,8 @@
   "notes": "The entry names regions (Iraq, Syria, Egypt) but no Andalusian city; only Miṣr is marked.",
   "refs": {
    "shadharat": "3/362"
-  }
+  },
+  "travels": "Iraq, al-Shām and Egypt"
  },
  {
   "id": "ibn-jabbab",
@@ -2676,7 +2685,8 @@
   "notes": null,
   "refs": {
    "shadharat": "4/139"
-  }
+  },
+  "travels": "Makkah, with his father in 255, and Egypt, for seven months"
  },
  {
   "id": "tirmidhi",
@@ -2731,7 +2741,8 @@
   "refs": {
    "wafayat": "4/278",
    "shadharat": "3/327"
-  }
+  },
+  "travels": "Khurāsān, Iraq, Makkah and al-Madīnah"
  },
  {
   "id": "ibn-majah",
@@ -2778,7 +2789,8 @@
    "wafayat": "4/279",
    "tahdhib": "27/40",
    "shadharat": "3/308"
-  }
+  },
+  "travels": "Iraq, Makkah, al-Shām, Egypt and al-Rayy"
  },
  {
   "id": "baqi",
@@ -2832,7 +2844,8 @@
   "notes": null,
   "refs": {
    "shadharat": "3/318"
-  }
+  },
+  "travels": "Makkah and al-Madīnah, Egypt, al-Shām, al-Baṣrah, al-Kūfah, Wāsiṭ and Baghdad"
  },
  {
   "id": "uthman-darimi",
@@ -2886,7 +2899,8 @@
   "notes": null,
   "refs": {
    "shadharat": "3/330"
-  }
+  },
+  "travels": "Makkah and al-Madīnah, al-Shām, Egypt, Iraq and al-Jazīrah"
  },
  {
   "id": "ibn-abi-asim",
@@ -3062,7 +3076,8 @@
    "wafayat": "1/77",
    "tahdhib": "1/328",
    "shadharat": "4/15"
-  }
+  },
+  "travels": "Baghlān, a year with Qutaybah in 230; Damascus, late in life"
  },
  {
   "id": "tabari",
@@ -3136,7 +3151,8 @@
    "tarikh_baghdad": "2/548",
    "wafayat": "4/191",
    "shadharat": "4/53"
-  }
+  },
+  "travels": "Egypt, where he wrote ḥadīth, and Beirut, where he read the Qurʾān"
  },
  {
   "id": "khallal",
@@ -3182,7 +3198,8 @@
   "refs": {
    "tarikh_baghdad": "6/300",
    "shadharat": "4/55"
-  }
+  },
+  "travels": "Fārs, al-Shām and al-Jazīrah"
  },
  {
   "id": "ibn-khuzaymah",
@@ -3338,7 +3355,8 @@
    "wafayat": "1/71",
    "bidayah": "15/71",
    "shadharat": "4/105"
-  }
+  },
+  "travels": "al-Shām, in 268"
  },
  {
   "id": "barbahari",
@@ -4002,7 +4020,8 @@
   "notes": null,
   "refs": {
    "shadharat": "4/504"
-  }
+  },
+  "travels": "Khurāsān, Transoxiana, Iraq, the Ḥijāz, Egypt and al-Shām"
  },
  {
   "id": "ibn-abi-zamanin",
@@ -4608,7 +4627,8 @@
   "refs": {
    "wafayat": "7/66",
    "shadharat": "5/266"
-  }
+  },
+  "travels": "Lisbon, as judge for a time (reported by several)"
  },
  {
   "id": "khatib",
@@ -4691,7 +4711,8 @@
    "wafayat": "1/92",
    "bidayah": "16/27",
    "shadharat": "5/262"
-  }
+  },
+  "travels": "al-Baṣrah at twenty, Naysābūr at twenty-three, and Iṣbahān; he lived at Ṣūr from 451 to 462"
  },
  {
   "id": "abd-al-rahman-ibn-mandah",
@@ -4736,7 +4757,8 @@
   "notes": null,
   "refs": {
    "shadharat": "5/303"
-  }
+  },
+  "travels": "Baghdad, Wāsiṭ, Makkah and Naysābūr"
  },
  {
   "id": "harawi",
@@ -4927,7 +4949,8 @@
   "notes": "Saraqusṭah is his nisbah (al-Saraqusṭī). Qutandah is marked as the place of the battle in which he was killed.",
   "refs": {
    "tarikh_islam": "35/367"
-  }
+  },
+  "travels": "Makkah, for the Ḥajj of 481, and al-Anbār"
  },
  {
   "id": "baghawi",
@@ -5029,7 +5052,8 @@
   "refs": {
    "bidayah": "16/328",
    "shadharat": "6/174"
-  }
+  },
+  "travels": "Baghdad"
  },
  {
   "id": "ibn-al-arabi",
@@ -5266,7 +5290,8 @@
    "wafayat": "1/105",
    "bidayah": "16/548",
    "shadharat": "6/420"
-  }
+  },
+  "travels": "Baghdad, al-Kūfah, Makkah, al-Madīnah, and Damascus, where he stayed two years from 509"
  },
  {
   "id": "ibn-bashkuwal",
@@ -5474,7 +5499,8 @@
   "notes": null,
   "refs": {
    "shadharat": "6/561"
-  }
+  },
+  "travels": "Jerusalem, Ḥarrān, al-Mawṣil and Hamadhān"
  },
  {
   "id": "ibn-qudamah",
@@ -5538,7 +5564,8 @@
   "refs": {
    "bidayah": "17/117",
    "shadharat": "7/155"
-  }
+  },
+  "travels": "Baghdad, in 561 with ʿAbd al-Ghanī; al-Mawṣil and Makkah"
  },
  {
   "id": "diya",
@@ -5583,7 +5610,8 @@
   "notes": "Death year corrected in round 3 from the editors' footnote to Siyar 23/126 (citing Tārīkh al-Islām) and Tadhkirat al-Ḥuffāẓ, entry no. 1129.",
   "refs": {
    "shadharat": "7/387"
-  }
+  },
+  "travels": "Egypt, Baghdad, Iṣbahān, Naysābūr, Harāt, Marw, Ḥalab, Ḥarrān, al-Mawṣil and Hamadhān"
  },
  {
   "id": "ibn-salah",
@@ -5656,7 +5684,8 @@
   "refs": {
    "wafayat": "3/243",
    "bidayah": "17/281"
-  }
+  },
+  "travels": "Jerusalem, where he taught at the Ṣalāḥiyyah"
  },
  {
   "id": "majd-ibn-taymiyyah",
@@ -5707,7 +5736,8 @@
   },
   "verification": "verified",
   "evidence_ar": "لدين والتقوى، وحسن الاتباع، وجلالة العلم. توفي: بحران، يوم الفطر، سنة اثنتين وخمسين وست مائة.",
-  "notes": null
+  "notes": null,
+  "travels": "Baghdad, for six years as a youth and again before 620"
  },
  {
   "id": "mundhiri",
@@ -5771,7 +5801,8 @@
   "refs": {
    "bidayah": "17/378",
    "shadharat": "7/479"
-  }
+  },
+  "travels": "al-Madīnah"
  },
  {
   "id": "ibn-taymiyyah",
@@ -7279,7 +7310,8 @@
    "wafayat": "3/216",
    "tahdhib": "18/52",
    "shadharat": "3/55"
-  }
+  },
+  "travels": "the Ḥijāz, al-Shām and Iraq"
  },
  {
   "id": "ibn-hazm",
@@ -7455,7 +7487,8 @@
    "wafayat": "3/483",
    "bidayah": "16/352",
    "shadharat": "6/226"
-  }
+  },
+  "travels": "al-Andalus, a little after 500"
  },
  {
   "id": "ibn-al-jawzi",
@@ -8435,7 +8468,8 @@
   },
   "verification": "verified-other",
   "evidence_ar": "فرقناها على حسب الترتيب. توفي رحمه الله وعفا عنه، في بلد الرياض، سنة ١٣١٩?، وبكته تلك ال",
-  "notes": null
+  "notes": null,
+  "travels": "India, studying in Dihlī with Nadhīr Ḥusayn, and Bhopal; Egypt"
  },
  {
   "id": "abd-allah-ibn-abd-al-latif",
@@ -9200,20 +9234,20 @@
     "approx": false
    }
   ],
-  "bio": "Muḥaddith of Yemen and founder of the Dār al-Ḥadīth at Dammāj.",
+  "bio": "Muḥaddith of Yemen and founder of the Dār al-Ḥadīth at Dammāj. In his own account he names among his teachers Muḥammad ibn ʿAbd Allāh al-Ṣūmālī at al-Masjid al-Ḥarām in Makkah and Ḥammād al-Anṣārī at the Islamic University of al-Madīnah, and says he attended some of Ibn Bāz's night lessons on Ṣaḥīḥ Muslim in al-Madīnah and al-Albānī's sittings for students.",
   "source": {
    "key": "tarjamat-muqbil",
    "work": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī",
    "work_ar": "ترجمة أبي عبد الرحمن مقبل بن هادي الوادعي",
    "author": "Muqbil ibn Hādī al-Wādiʿī (autobiography)",
-   "edition": "not accessed",
+   "edition": "excerpts as published at midad.com (article 203725)",
    "volume": null,
    "page": null,
    "entry": null,
-   "citation": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (not accessed)",
+   "citation": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
    "in_siyar": false
   },
-  "verification": "unverified",
+  "verification": "partial",
   "evidence_ar": null,
   "notes": "The named work could not be accessed, so every detail here is unverified. His autobiography was written in his lifetime, so it would not give his death date in any case."
  },

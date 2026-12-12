@@ -42,6 +42,7 @@ for a,b,f,rx in D.ADD:
     e0=min(len(t),m.end()+60); e1=t.find(' ',e0); e0=e1 if e1>0 else len(t)
     links[(a,b)]=dict(found_in=f,ar=clip(t[s0:e0]))
 assert not miss, miss
+for k in getattr(D,'DROP',set()): links.pop(k,None)
 out=[]
 for (a,b),v in sorted(links.items()):
     assert a in S and b in S and a not in FLAG and b not in FLAG and a!=b,(a,b)

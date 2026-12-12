@@ -298,9 +298,9 @@
  {
   "teacher": "afifi",
   "student": "hasan-banna",
-  "found_in": "muhammad-banna",
-  "cite": "Ḥasan al-Bannā, Sīrah (mimham.net); Arshīf Multaqā Ahl al-Ḥadīth 3, p. 47 (obituary, 12 Nov 2009)",
-  "evidence_ar": "الوهاب البنا - رحمه الله -] ـ [أبو العلاء الحنبلي]ــــــــ [12 - 11 - 09, 08: 17 م]ـ شقيق الشيخ الوالد حسن عبد الوهاب البنا هو تلميذ الأعلام محمدحامد الفقي، عبد الرزاق عفيفي، عبدالرحمن الوكيل، محمد خليل هراس، وغيرهم وهو شيخ الأعلام ربيع",
+  "found_in": "hasan-banna",
+  "cite": "Sīrat al-Shaykh Ḥasan ibn ʿAbd al-Wahhāb al-Bannā (his own account), mimham.net",
+  "evidence_ar": "الشيخ محمد حامد الفقي فى رئاسة الجماعة بعد وفاته رحمه الله الشيخ عبد الرازق عفيفي والذى كان رئيس لفرع الجماعة بالإسكندرية وكنت السافر إليها واحضر له العلم وأصحابه فى جولاته وزيارة الإخوة السلفيين بالإسكندرية وفيهم الشيخ",
   "note": null
  },
  {
@@ -366,6 +366,14 @@
   "cite": "Siyar Aʿlām al-Nubalāʾ, 16/560 (entry no. 412)",
   "evidence_ar": "الحجارة -، وأبا الطاهر الذهلي، وابن حيويه، وأبا إسحاق بن شعبان، وعدة بمصر. وكتب بمكة عن أبي زيد الفقيه (صحيح البخاري) ، ولحق أبا بكر الآجري، وأخذ ببغداد عن أبي بكر الشافعي، وابن الصواف، والقاضي الأبهري.",
   "note": "met him; the entry does not say what he heard"
+ },
+ {
+  "teacher": "albani",
+  "student": "muqbil",
+  "found_in": "muqbil",
+  "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
+  "evidence_ar": "منهم الشيخ (محمد بن عبد الله الصومالي). وكنت أحضر بعض الليالي درس الشيخ (عبد العزيز بن باز) في الحرم المدني في صحيح مسلم. وأحضر كذلك مع الشيخ (الألباني) في جلساته الخاصة بطلبة العلم للاستفادة. وأبرز من درسنا فيها",
+  "note": "attended his sittings for students"
  },
  {
   "teacher": "albani",
@@ -672,6 +680,14 @@
   "note": null
  },
  {
+  "teacher": "hammad-ansari",
+  "student": "muqbil",
+  "found_in": "muqbil",
+  "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
+  "evidence_ar": "(السيد محمد الحكيم) والشيخ (محمود عبد الوهاب فائد) المصريان. وكان أبرز من درسنا الشيخ (محمد الأمين المصري) - رحمه الله - وفي آخرها الشيخ (حماد بن محمد الأنصاري).",
+  "note": null
+ },
+ {
   "teacher": "hammad-salamah",
   "student": "ibn-mahdi",
   "found_in": "ibn-mahdi",
@@ -721,26 +737,10 @@
  },
  {
   "teacher": "harras",
-  "student": "hasan-banna",
-  "found_in": "muhammad-banna",
-  "cite": "Ḥasan al-Bannā, Sīrah (mimham.net); Arshīf Multaqā Ahl al-Ḥadīth 3, p. 47 (obituary, 12 Nov 2009)",
-  "evidence_ar": "09, 08: 17 م]ـ شقيق الشيخ الوالد حسن عبد الوهاب البنا هو تلميذ الأعلام محمدحامد الفقي، عبد الرزاق عفيفي، عبدالرحمن الوكيل، محمد خليل هراس، وغيرهم وهو شيخ الأعلام ربيع بن هادي المدخلي، صالح السحيمي، محمد عبدالوهاب",
-  "note": null
- },
- {
-  "teacher": "harras",
   "student": "jami",
   "found_in": "jami",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 275",
   "evidence_ar": "السعدي رحمه الله, حيث كانت بينهما مراسلات، علماً بأن المُتَرجم له لم يدرس على الشيخ السعدي. كما تعلم على فضيلة الشيخ العلاَّمة محمد خليل هراس رحمه الله, وكان متأثراً به أيضاً",
-  "note": null
- },
- {
-  "teacher": "hasan-banna",
-  "student": "rabi",
-  "found_in": "muhammad-banna",
-  "cite": "Ḥasan al-Bannā, Sīrah (mimham.net); Arshīf Multaqā Ahl al-Ḥadīth 3, p. 47 (obituary, 12 Nov 2009)",
-  "evidence_ar": "الوالد حسن عبد الوهاب البنا هو تلميذ الأعلام محمدحامد الفقي، عبد الرزاق عفيفي، عبدالرحمن الوكيل، محمد خليل هراس، وغيرهم وهو شيخ الأعلام ربيع بن هادي المدخلي، صالح السحيمي، محمد عبدالوهاب العقيل، وغيرهم خلق كثير",
   "note": null
  },
  {
@@ -913,6 +913,14 @@
  },
  {
   "teacher": "ibn-baz",
+  "student": "muqbil",
+  "found_in": "muqbil",
+  "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
+  "evidence_ar": "(محمد السبيل) - حفظه الله - شيئا من الفرائض. ومن مشايخي في الحرم المكي الذين استفدت منهم الشيخ (محمد بن عبد الله الصومالي). وكنت أحضر بعض الليالي درس الشيخ (عبد العزيز بن باز) في الحرم المدني في صحيح مسلم. وأحضر كذلك مع الشيخ (الألباني)",
+  "note": "attended some of his night lessons on Ṣaḥīḥ Muslim"
+ },
+ {
+  "teacher": "ibn-baz",
   "student": "najmi",
   "found_in": "najmi",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 29",
@@ -941,6 +949,14 @@
   "found_in": "ibn-mandah",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 17/28 (entry no. 13)",
   "evidence_ar": "له باعتناء أبيه وأهل بيته، ولم يعمر كثيرا، بل عاش أربعا وثمانين سنة. وأخذ عن أئمة الحفاظ: كأبي أحمد العسال، وأبي حاتم بن حبان",
+  "note": null
+ },
+ {
+  "teacher": "ibn-humayd",
+  "student": "muqbil",
+  "found_in": "muqbil",
+  "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
+  "evidence_ar": "موقع مداد (midad.com/article/203725). وكان من أبرز مشايخنا فيه الشيخ (عبد العزيز السبيل). ودرست مع مجموعة من طلبة المعهد عند الشيخ (عبد الله بن محمد بن حميد) - رحمه الله - في التحفة السنية. أحضر دروس الشيخ (يحيى بن عثمان",
   "note": null
  },
  {
@@ -1736,14 +1752,6 @@
   "note": null
  },
  {
-  "teacher": "sadi",
-  "student": "jami",
-  "found_in": "jami",
-  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 275",
-  "evidence_ar": "السعدي رحمه الله, حيث كانت بينهما مراسلات، علماً بأن المُتَرجم له لم يدرس على الشيخ السعدي",
-  "note": null
- },
- {
   "teacher": "sahnun",
   "student": "baqi",
   "found_in": "sahnun",
@@ -1890,9 +1898,9 @@
  {
   "teacher": "somali",
   "student": "muqbil",
-  "found_in": "somali",
-  "cite": "ʿUmar al-Subayyil and Ḥasan ʿA. al-Muʿallim, Tarjamat al-Shaykh Muḥammad al-Ṣūmālī (al-Majlis al-ʿIlmī, 2014)",
-  "evidence_ar": "بن عبد الله السبيل -رئيس شؤون الحرمين، وإمام وخطيب المسجد الحرام-، والشيخ يحيى بن عثمان المكي الهندي -من علماء الحجاز-، والشيخ مقبل بن هادي الوادعي -محدث ديار اليمن- الذي وصف شيخه في كتابه \"المقترح في علم المصطلح\"",
+  "found_in": "muqbil",
+  "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
+  "evidence_ar": "وعشاء الشيخ (عبد العزيز بن راشد النجدي). ودرست مع مجموعة من الطلاب عند الشيخ (محمد السبيل) - حفظه الله - شيئا من الفرائض. ومن مشايخي في الحرم المكي الذين استفدت منهم الشيخ (محمد بن عبد الله الصومالي). وكنت أحضر بعض الليالي درس",
   "note": null
  },
  {

@@ -96,12 +96,17 @@ ADD = [
  ('shinqiti','hammad-ansari','hammad-ansari', r'كان يحضر دروس الشيخ محمد الأمين'),
  ('somali','jami','jami', r'وفضيلة الشيخ محمد عبدلله الصومالي'),
  ('afifi','jami','jami', r'وتأثر المُتَرجم له بالشيخ عبد الرزاق عفيفي'),
- ('afifi','hasan-banna','muhammad-banna', r'هو تلميذ الأعلام محمدحامد الفقي، عبد الرزاق عفيفي'),
- ('harras','hasan-banna','muhammad-banna', r'محمد خليل هراس، وغيرهم'),
- ('hasan-banna','rabi','muhammad-banna', r'وهو شيخ الأعلام ربيع بن هادي'),
- ('somali','muqbil','somali', r'والشيخ مقبل بن هادي الوادعي'),
+ ('afifi','hasan-banna','hasan-banna', r'وكنت السافر إليها واحضر له العلم'),
+ # round 16: Muqbil's own account (excerpts in sources/ent_muqbil.txt)
+ ('somali','muqbil','muqbil', r'ومن مشايخي في الحرم المكي الذين استفدت منهم'),
+ ('ibn-baz','muqbil','muqbil', r'وكنت أحضر بعض الليالي درس الشيخ \(عبد العزيز بن باز\)'),
+ ('albani','muqbil','muqbil', r'وأحضر كذلك مع الشيخ \(الألباني\)'),
+ ('ibn-humayd','muqbil','muqbil', r'عند الشيخ \(عبد الله بن محمد بن حميد\)'),
+ ('hammad-ansari','muqbil','muqbil', r'وفي آخرها الشيخ \(حماد بن محمد الأنصاري\)'),
  ('zuhri','malik','zuhri', r'ومالك بن أنس، والليث بن سعد'),
 ]
-NOTE = {('ibn-sukkarah','ibn-bashkuwal'):'by ijāzah', ('ajurri','asili'):'met him; the entry does not say what he heard', ('shawkani','sulayman-ibn-abd-allah'):'by ijāzah', ('tuwayjiri','rabi'):'by ijāzah',
+# round 16: removed — sadi→jami (the entry says he did NOT study with al-Saʿdī); hasan-banna→rabi and harras→hasan-banna (forum post only; Rabīʿ's own teacher list omits al-Bannā)
+DROP = {('sadi','jami'),('hasan-banna','rabi'),('harras','hasan-banna')}
+NOTE = {('albani','muqbil'):'attended his sittings for students', ('ibn-baz','muqbil'):'attended some of his night lessons on Ṣaḥīḥ Muslim', ('ibn-sukkarah','ibn-bashkuwal'):'by ijāzah', ('ajurri','asili'):'met him; the entry does not say what he heard', ('shawkani','sulayman-ibn-abd-allah'):'by ijāzah', ('tuwayjiri','rabi'):'by ijāzah',
         ('ishaq','ibn-khuzaymah'):'heard from him but did not narrate from him', ('ibn-mubarak','ishaq'):'heard from him but did not narrate from him',
         ('ahmad','baqi'):'questions and benefits, not ḥadīth', ('ahmad','bukhari'):'one ḥadīth'}
