@@ -79,6 +79,7 @@ INFO={
 'nasa':"Nasā, in Khurāsān, near Ashgabat in present-day Turkmenistan; the home of al-Nasāʾī.",
 'nawa':"Nawā, in the Ḥawrān south of Damascus, Syria; the home of al-Nawawī.",
 'naysabur':"Nishapur, the chief city of Khurāsān and a leading centre of ḥadīth; in present-day north-eastern Iran.",
+'wollo':"Wollo, a highland region of northern Ethiopia; the nisbah al-Wallawī refers to it.",
 'ogaden':"The Ogaden, a region of the Somali lands in present-day eastern Ethiopia.",
 'pirjhando':"Pīr Jhandā (Pir Jhando), near Hyderabad in Sindh, Pakistan; seat of the Rāshidī family library.",
 'qahirah':"Cairo, founded by the Fāṭimids in 358 AH beside al-Fusṭāṭ; under the Mamlūks the leading centre of learning in the Islamic world.",

@@ -9583,12 +9583,30 @@
   "period": "later",
   "places": [
    {
+    "key": "wollo",
+    "city": "Wollo",
+    "city_ar": "ولو",
+    "lat": 11.3,
+    "lon": 39.6,
+    "role": "born (approximate)",
+    "approx": true
+   },
+   {
     "key": "makkah",
     "city": "Makkah",
     "city_ar": "مكة",
     "lat": 21.42,
     "lon": 39.83,
     "role": "taught",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "died",
     "approx": false
    }
   ],
@@ -9607,7 +9625,7 @@
   },
   "verification": "verified-other",
   "evidence_ar": "فأنا المدعو محمد ابن الشيخ العلامة علي بن آدم بن موسى الإتيوبي ولدت سنه (1366هجري) تقريباً ... ثم بدأت بقراءة الكتب الدينية حسب المناهج المقررة في أنظمة المدارس الريفية في بلدنا",
-  "notes": "His own account gives no birthplace beyond Ethiopia; the nisbah al-Wallawī refers to the Wollo region."
+  "notes": "His own account gives no birthplace beyond Ethiopia; his birthplace is placed in the Wollo region on the strength of his nisbah al-Wallawī."
  },
  {
   "id": "afifi",
