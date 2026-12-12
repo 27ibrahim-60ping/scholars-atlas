@@ -1,0 +1,715 @@
+[
+ {
+  "id": "yahya-laythi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Death note missing the variant year Siyar reports",
+    "current": "(death.note null)",
+    "arabic": "نقل غير واحد وفاة يحيى بن يحيى: في شهر رجب، سنة أربع وثلاثين ومائتين. وبعضهم، قال: في سنة ثلاث. والأول أصح.",
+    "fix": "Some give 233; al-Dhahabī prefers Rajab 234."
+   }
+  ],
+  "bio": "The great imam and faqīh of al-Andalus, a Maṣmūdī Berber of Qurṭubah. Born 152, he studied first in al-Andalus and then travelled east. He died in Rajab 234.",
+  "death_note": "Several report Rajab 234; some say 233. Al-Dhahabī: the first is sounder.",
+  "places_flags": [
+   "He also studied in Egypt (al-Layth ibn Saʿd, Ibn Wahb, Ibn al-Qāsim) and made the Ḥajj: 'وسمع من: الليث بن سعد... وعبد الله بن وهب... ثم حج، ورجع إلى المدينة'; optional extra 'travelled' entries."
+  ]
+ },
+ {
+  "id": "ibn-madini",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The Basrah death report is Ḥanbal ibn Isḥāq's; bio does not say whose, and al-Dhahabi lacks macron",
+    "current": "Al-Dhahabi corrects a report that he died in Basrah",
+    "arabic": "قال حنبل بن إسحاق: أقدم المتوكل عليا إلى ها هنا، ورجع إلى البصرة، فمات. قلت: إنما مات بسامراء.",
+    "fix": "Ḥanbal ibn Isḥāq said he returned to al-Baṣrah and died there; al-Dhahabī corrects this"
+   },
+   {
+    "what": "Birthplace (al-Baṣrah) and the reporter of the birth year omitted; 'a Basran' reads stiffly",
+    "current": "a Basran. Born 161.",
+    "arabic": "مولد علي: في سنة إحدى وستين ومائة. قاله: علي بن أحمد بن النضر. ولد: بالبصرة.",
+    "fix": "of al-Baṣrah, where he was born in 161"
+   },
+   {
+    "what": "Exact day given by al-Bukhārī omitted; plain spelling",
+    "current": "he died in Sāmarrāʾ in Dhū al-Qaʿdah 234",
+    "arabic": "وقال البخاري: مات ليومين بقيا من ذي القعدة، سنة أربع.",
+    "fix": "he died at Sāmarrāʾ two days before the end of Dhū al-Qaʿdah 234"
+   }
+  ],
+  "bio": "Shaykh, imam, proof and 'Commander of the Believers in ḥadīth', of al-Baṣrah, where he was born in 161. Ḥanbal ibn Isḥāq said he returned to al-Baṣrah and died there; al-Dhahabī corrects this: he died at Sāmarrāʾ, two days before the end of Dhū al-Qaʿdah 234 (al-Bukhārī).",
+  "death_note": "Al-Ḥārith ibn Muḥammad: Sāmarrāʾ, Dhū al-Qaʿdah 234; al-Bukhārī: two days before its end. Al-Fasawī's 235 is called an error by al-Dhahabī.",
+  "places_flags": [
+   "al-Baṣrah should also carry role 'born': 'ولد: بالبصرة'."
+  ]
+ },
+ {
+  "id": "ibn-main",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Title الجهبذ (the expert critic) dropped; 'of Baghdad' fine",
+    "current": "Imam, ḥāfiẓ, the shaykh of the muḥaddithūn, of Baghdad.",
+    "arabic": "الإمام، الحافظ، الجهبذ، شيخ المحدثين ... المري مولاهم، البغدادي",
+    "fix": "Imam, ḥāfiẓ, the expert critic and shaykh of the muḥaddithūn, a client (mawlā) of the tribe of Murrah, of Baghdad."
+   },
+   {
+    "what": "Death day and circumstance (on the way to Ḥajj, buried in al-Baqīʿ) are in the entry but missing; 'Madinah' should be al-Madīnah",
+    "current": "he fell ill and died at Madinah in Dhū al-Qaʿdah 233.",
+    "arabic": "مات يحيى لسبع بقين من ذي القعدة، سنة ثلاث وثلاثين، وقد استوفى خمسا وسبعين سنة... ودفن بالبقيع",
+    "fix": "he fell ill on his way to the Ḥajj and died at al-Madīnah seven days before the end of Dhū al-Qaʿdah 233, aged seventy-five, and was buried in al-Baqīʿ."
+   },
+   {
+    "what": "Birth: he himself said late in 158",
+    "current": "Born 158",
+    "arabic": "ولدت في خلافة أبي جعفر، سنة ثمان وخمسين ومائة، في آخرها",
+    "fix": "Born late in 158"
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ, the expert critic and shaykh of the muḥaddithūn, a client (mawlā) of the tribe of Murrah, of Baghdad. Born late in 158, he fell ill on his way to the Ḥajj and died at al-Madīnah seven days before the end of Dhū al-Qaʿdah 233, aged seventy-five, and was buried in al-Baqīʿ.",
+  "death_note": "Aḥmad ibn Abī Khaythamah: seven days before the end of Dhū al-Qaʿdah 233. Al-Khaṭīb: he died on the way out, before performing the Ḥajj.",
+  "places_flags": [
+   "al-Madīnah could also carry 'buried' (al-Baqīʿ): 'ودفن بالبقيع'."
+  ]
+ },
+ {
+  "id": "ibn-abi-shaybah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'a Kufan' is stiff and drops his status as a client (mawlā) of ʿAbs",
+    "current": "a Kufan, brother of",
+    "arabic": "أبو بكر العبسي مولاهم، الكوفي. أخو: الحافظ عثمان بن أبي شيبة",
+    "fix": "a client (mawlā) of the tribe of ʿAbs, of al-Kūfah, and brother of"
+   },
+   {
+    "what": "Death date is reported by al-Bukhārī and Muṭayyan; attribution missing",
+    "current": "He died in Muḥarram 235.",
+    "arabic": "قال البخاري، ومطين: مات أبو بكر في المحرم، سنة خمسين وثلاثين ومائتين.",
+    "fix": "He died in Muḥarram 235, according to al-Bukhārī and Muṭayyan."
+   }
+  ],
+  "bio": "Imam and master of the ḥuffāẓ, author of the great works al-Musnad, al-Muṣannaf and al-Tafsīr; a client (mawlā) of the tribe of ʿAbs, of al-Kūfah, and brother of the ḥāfiẓ ʿUthmān ibn Abī Shaybah. He died in Muḥarram 235, according to al-Bukhārī and Muṭayyan.",
+  "death_note": null,
+  "places_flags": [
+   "He also taught in Baghdad: 'وحدث ببغداد هو وأخواه'; optional 'taught' entry."
+  ]
+ },
+ {
+  "id": "ahmad",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The gloss on what the 'million' counted is al-Dhahabī's explanation, not part of Abū Zurʿah's statement",
+    "current": "Abū Zurʿah said he knew a million ḥadīths by heart, counting variant chains and reports;",
+    "arabic": "قال لي أبو زرعة: أبوك يحفظ ألف ألف حديث... وكانوا يعدون في ذلك المكرر، والأثر، وفتوى التابعي، وما فسر",
+    "fix": "Abū Zurʿah said he knew a million ḥadīths by heart (al-Dhahabī explains that repeated chains, reports and Successors' rulings were counted in such figures);"
+   },
+   {
+    "what": "The Musnad figure and the advice to ʿAbd Allāh are quoted from Ibn al-Jawzī; attribution dropped",
+    "current": "His Musnad of some thirty thousand ḥadīths he told his son ʿAbd Allāh to preserve, 'for it will be an imam for the people'.",
+    "arabic": "قال ابن الجوزي: ... وصنف (المسند) ؛ وهو ثلاثون ألف حديث، وكان يقول لابنه عبد الله: احتفظ بهذا (المسند) ، فإنه سيكون للناس إماما",
+    "fix": "Ibn al-Jawzī says his Musnad holds some thirty thousand ḥadīths and that he told his son ʿAbd Allāh to preserve it, 'for it will be an imam for the people'."
+   },
+   {
+    "what": "Under al-Wāthiq he was told to leave and went into hiding for the rest of the reign; 'lived under restriction' is vague",
+    "current": "lived under restriction under al-Wāthiq",
+    "arabic": "فاختفى أبو عبد الله بقية حياة الواثق... ولم يزل أبو عبد الله مختفيا في البيت لا يخرج إلى صلاة ولا إلى غيرها حتى هلك الواثق",
+    "fix": "spent the rest of al-Wāthiq's reign in hiding"
+   },
+   {
+    "what": "The police chief was Muḥammad ibn Ibrāhīm ibn Muṣʿab, deputy for his brother Isḥāq; wording loosely fine but 'firmer heart' is qualified",
+    "current": "the head of al-Muʿtaṣim's police said he had never seen a firmer heart",
+    "arabic": "محمد بن إبراهيم بن مصعب، وهو يومئذ صاحب شرطة المعتصم... ما رأيت أحدا لم يداخل السلطان، ولا خالط الملوك، كان أثبت قلبا من أحمد يومئذ",
+    "fix": "the head of al-Muʿtaṣim's police said he had never seen a man who had no dealings with rulers stand firmer"
+   },
+   {
+    "what": "The reason for blocking the door (Ṣāliḥ's acceptance of al-Mutawakkil's gift) is al-Dhahabī's explanation",
+    "current": "even having the door between himself and his son Ṣāliḥ blocked up because Ṣāliḥ had accepted one",
+    "arabic": "وأمر بسد باب بينه وبين صالح. قلت: لكونه أخذ جائزة المتوكل.",
+    "fix": "even having the door between himself and his son Ṣāliḥ blocked up, because, al-Dhahabī explains, Ṣāliḥ had accepted al-Mutawakkil's gift"
+   },
+   {
+    "what": "Exact death date given in the entry is missing; 'Baghdād' should be plain Baghdad",
+    "current": "He fell ill in early Rabīʿ al-Awwal 241 and died in Baghdād.",
+    "arabic": "وقال عبد الله بن أحمد، ومطين، وغيرهما: مات لاثنتي عشرة خلت من ربيع الأول، يوم الجمعة. وقال ذلك: البخاري، وعباس الدوري.",
+    "fix": "He fell ill at the start of Rabīʿ al-Awwal 241 and died in Baghdad on Friday 12 Rabīʿ al-Awwal."
+   },
+   {
+    "what": "Birth month is his own statement; others give Rabīʿ al-Ākhir",
+    "current": "Born in Rabīʿ al-Awwal 164",
+    "arabic": "قال لي أبي: ولدت في ربيع الأول، سنة أربع وستين ومائة... وقال عبد الله بن أحمد، وأحمد بن أبي خيثمة: ولد في ربيع الآخر.",
+    "fix": "Born, by his own account, in Rabīʿ al-Awwal 164 (some say Rabīʿ al-Ākhir)"
+   }
+  ],
+  "bio": "'The imam in truth and Shaykh al-Islām in sincerity', in al-Dhahabī's words. Born, by his own account, in Rabīʿ al-Awwal 164 (some say Rabīʿ al-Ākhir), his mother having come from Marw while carrying him, he grew up an orphan, began seeking ḥadīth at fifteen and travelled to al-Kūfah, al-Baṣrah, Makkah and Ṣanʿāʾ, hearing Hushaym, Ibn ʿUyaynah, Ibn Mahdī, al-Qaṭṭān, ʿAbd al-Razzāq and al-Shāfiʿī. Abū Zurʿah said he knew a million ḥadīths by heart (al-Dhahabī explains that repeated chains, reports and Successors' rulings were counted in such figures); his books, twelve loads at his death, had no names of teachers written in them, for he knew them all by memory. Ibn al-Jawzī says his Musnad holds some thirty thousand ḥadīths and that he told his son ʿAbd Allāh to preserve it, 'for it will be an imam for the people'. When al-Maʾmūn forced the doctrine of the created Qurʾān on the scholars, Aḥmad refused; he was imprisoned and flogged under al-Muʿtaṣim and spent the rest of al-Wāthiq's reign in hiding, and the head of al-Muʿtaṣim's police said he had never seen a man who had no dealings with rulers stand firmer. Under al-Mutawakkil the ordeal ended; he kept away from the caliph's gifts, even having the door between himself and his son Ṣāliḥ blocked up, because, al-Dhahabī explains, Ṣāliḥ had accepted al-Mutawakkil's gift. Yaḥyā ibn Maʿīn said they had kept his company for fifty years and he never boasted of anything. He fell ill at the start of Rabīʿ al-Awwal 241 and died in Baghdad on Friday 12 Rabīʿ al-Awwal.",
+  "death_note": "Friday 12 Rabīʿ al-Awwal 241 (ʿAbd Allāh ibn Aḥmad, Muṭayyan, al-Bukhārī, ʿAbbās al-Dūrī); al-Dhahabī calls Ibn Qāniʿ's 'Rabīʿ al-Ākhir' an error.",
+  "places_flags": [
+   "Ṣanʿāʾ is named in the bio but not in places (travelled): 'قدمت صنعاء، أنا ويحيى بن معين'.",
+   "Origin Marw not listed: 'المروزي، ثم البغدادي' / 'أن أمه تحولت من مرو وهي حامل به'. Born in Baghdad is implied but not stated outright in the parts checked."
+  ]
+ },
+ {
+  "id": "ishaq",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth years presented as equal options; al-Dhahabī states 161 himself, 163 is his son's report and 166 is Mūsā ibn Hārūn's, which al-Dhahabī rejects",
+    "current": "Siyar gives several birth dates (161, 163, 166).",
+    "arabic": "قلت: مولده في سنة إحدى وستين ومائة... قال محمد بن إسحاق بن راهويه: ولد أبي في سنة ثلاث وستين... كان مولد إسحاق سنة ست وستين... فموسى لم يحرر ذلك",
+    "fix": "Al-Dhahabī puts his birth in 161; his son Muḥammad said 163, and al-Dhahabī rejects Mūsā ibn Hārūn's 166."
+   },
+   {
+    "what": "Origin and residence missing; place of death (Naysābūr) and age not stated",
+    "current": "He died on the night of mid-Shaʿbān 238.",
+    "arabic": "المروزي، نزيل نيسابور... سكن نيسابور، ومات بها... وقال أبو عبد الله البخاري: توفي ليلة نصف شعبان، وله سبع وسبعون سنة",
+    "fix": "He died at Naysābūr on the night of mid-Shaʿbān 238, aged seventy-seven according to al-Bukhārī."
+   }
+  ],
+  "bio": "The great imam, shaykh of the East and master of the ḥuffāẓ, of Marw, who settled in Naysābūr. Al-Dhahabī puts his birth in 161; his son Muḥammad said 163, and al-Dhahabī rejects Mūsā ibn Hārūn's 166. He died at Naysābūr on the night of mid-Shaʿbān 238, aged seventy-seven according to al-Bukhārī.",
+  "death_note": null,
+  "places_flags": [
+   "Naysābūr should also carry role 'died': 'سكن نيسابور، ومات بها'.",
+   "He travelled to Iraq in 184: 'خرج إلى العراق في سنة أربع وثمانين'; optional."
+  ]
+ },
+ {
+  "id": "sahnun",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'ʿallāmah' left untranslated; 'settled at' blurs that his father brought him with the Ḥimṣ troops; key facts (qāḍī of al-Qayrawān, author of al-Mudawwanah) omitted",
+    "current": "Imam, ʿallāmah and faqīh of the Maghrib, of Ḥimṣī origin, settled at al-Qayrawān.",
+    "arabic": "الإمام، العلامة، فقيه المغرب... الحمصي الأصل، المغربي، القيرواني، المالكي، قاضي القيروان، وصاحب (المدونة)... قدم به أبوه مع جند الحمصيين",
+    "fix": "The imam, the great scholar and faqīh of the Maghrib, of a family from Ḥimṣ whom his father brought west with the Ḥimṣ troops; qāḍī of al-Qayrawān and author of al-Mudawwanah. He travelled east in 188 and made the Ḥajj."
+   }
+  ],
+  "bio": "The imam, the great scholar and faqīh of the Maghrib, of a family from Ḥimṣ whom his father brought west with the Ḥimṣ troops; qāḍī of al-Qayrawān and author of al-Mudawwanah. He travelled east in 188 and made the Ḥajj. He died in Rajab 240, aged eighty.",
+  "death_note": null,
+  "places_flags": [
+   "Travel (188) and Ḥajj not in places: 'وكان ارتحاله في سنة ثمان وثمانين ومائة' / 'حججت زميل ابن وهب'; optional 'travelled' entries (Makkah, Egypt)."
+  ]
+ },
+ {
+  "id": "darimi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The four ḥuffāẓ list is incomplete (al-Bukhārī in Bukhārā dropped), and the 'contemporary' is Muḥammad ibn Bashshār (Bundār)",
+    "current": "A contemporary named him one of the four ḥuffāẓ of the world, with Abū Zurʿah in al-Rayy and Muslim in Naysābūr.",
+    "arabic": "وقال محمد بن بشار: حفاظ الدنيا أربعة: أبو زرعة بالري، ومسلم بنيسابور، وعبد الله بن عبد الرحمن بسمرقند، ومحمد بن إسماعيل ببخارى.",
+    "fix": "Muḥammad ibn Bashshār named him one of the four ḥuffāẓ of the world, with Abū Zurʿah in al-Rayy, Muslim in Naysābūr and al-Bukhārī in Bukhārā."
+   },
+   {
+    "what": "Birth and death dates given in the entry are missing from a very short bio",
+    "current": "(none)",
+    "arabic": "ولدت في سنة مات ابن المبارك، سنة إحدى وثمانين ومائة... مات: في سنة خمس وخمسين ومائتين، يوم التروية بعد العصر، ودفن يوم عرفة، يوم الجمعة، وهو ابن خمس وسبعين سنة",
+    "fix": "Born in 181, he died on the afternoon of 8 Dhū al-Ḥijjah 255 and was buried the next day, Friday, the Day of ʿArafah, aged seventy-five."
+   },
+   {
+    "what": "'of Tamīm, from Samarqand' slightly stiff; he also travelled widely and wrote the Musnad",
+    "current": "one of the eminent scholars, of Tamīm, from Samarqand.",
+    "arabic": "أحد الأعلام، أبو محمد التميمي، ثم الدارمي، السمرقندي... طوف أبو محمد الأقاليم، وصنف التصانيف",
+    "fix": "one of the eminent scholars, of the tribe of Tamīm (clan of Dārim), from Samarqand. He travelled widely and wrote the Musnad, al-Tafsīr and al-Jāmiʿ."
+   }
+  ],
+  "bio": "Ḥāfiẓ, imam and one of the eminent scholars, of the tribe of Tamīm (clan of Dārim), from Samarqand. He travelled widely and wrote the Musnad, al-Tafsīr and al-Jāmiʿ. Muḥammad ibn Bashshār named him one of the four ḥuffāẓ of the world, with Abū Zurʿah in al-Rayy, Muslim in Naysābūr and al-Bukhārī in Bukhārā. Born in 181, he died on the afternoon of 8 Dhū al-Ḥijjah 255 and was buried the next day, Friday, the Day of ʿArafah, aged seventy-five.",
+  "death_note": "Al-Dhahabī says those who gave 250 are mistaken; a group, including his student Makkī ibn Muḥammad, give 255.",
+  "places_flags": [
+   "Place of death not stated in the entry; Samarqand role 'lived' is fine. No mismatch."
+  ]
+ },
+ {
+  "id": "bukhari",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Ancestor unnamed; he was a Zoroastrian (Majūsī) and al-Yamān was governor of Bukhārā",
+    "current": "Of a Bukhāran family whose ancestor accepted Islam at the hands of the governor al-Yamān al-Juʿfī.",
+    "arabic": "أسلم المغيرة على يدي اليمان الجعفي والي بخارى، وكان مجوسيا",
+    "fix": "Of a Bukhāran family whose ancestor al-Mughīrah, a Zoroastrian, accepted Islam at the hands of al-Yamān al-Juʿfī, governor of Bukhārā."
+   },
+   {
+    "what": "'washed' understates ghusl (a full ritual bath)",
+    "current": "He said he washed and prayed two rakʿahs",
+    "arabic": "ما وضعت في كتابي (الصحيح) حديثا إلا اغتسلت قبل ذلك، وصليت ركعتين",
+    "fix": "He said he took a ritual bath and prayed two rakʿahs"
+   },
+   {
+    "what": "Al-Dhahabī says it is the highest of the six books in its chains for many ḥadīths, not across the board",
+    "current": "it is, in al-Dhahabī's words, the highest of the six books in its chains to the Prophet ﷺ.",
+    "arabic": "وهو أعلى الكتب الستة سندا إلى النبي -صلى الله عليه وسلم- في شيء كثير من الأحاديث",
+    "fix": "for many ḥadīths, al-Dhahabī says, it has the shortest chains to the Prophet ﷺ of the six books."
+   },
+   {
+    "what": "Expulsion: Siyar gives two accounts (al-Dhuhlī's letter to the governor; and his refusal to teach the governor's sons privately); bio gives only one, and 'a dispute raised by' is vague",
+    "current": "After a dispute raised by Muḥammad ibn Yaḥyā al-Dhuhlī, the governor Khālid ibn Aḥmad expelled him from Bukhārā.",
+    "arabic": "فكتب بعد ذلك محمد بن يحيى الذهلي إلى خالد بن أحمد أمير بخارى: إن هذا الرجل قد أظهر خلاف السنة... سأل أن يحضر منزله، فيقرأ (الجامع) و (التاريخ) على أولاده، فامتنع",
+    "fix": "The governor of Bukhārā, Khālid ibn Aḥmad, expelled him after Muḥammad ibn Yaḥyā al-Dhuhlī wrote accusing him of departing from the Sunnah; another report says the cause was his refusal to teach the governor's sons privately."
+   },
+   {
+    "what": "He died on the eve (night) of ʿĪd al-Fiṭr and was buried on the day itself; bio conflates both",
+    "current": "where he died and was buried on the day of ʿĪd al-Fiṭr 256, aged sixty-two.",
+    "arabic": "توفي البخاري ليلة السبت، ليلة الفطر، عند صلاة العشاء، ودفن يوم الفطر بعد صلاة الظهر، سنة ست وخمسين ومائتين، وعاش اثنتين وستين سنة إلا ثلاثة عشر يوما",
+    "fix": "where he died on the night before ʿĪd al-Fiṭr 256 and was buried on the day of the ʿĪd, thirteen days short of sixty-two."
+   }
+  ],
+  "bio": "Of a Bukhāran family whose ancestor al-Mughīrah, a Zoroastrian, accepted Islam at the hands of al-Yamān al-Juʿfī, governor of Bukhārā. Born in Shawwāl 194, he heard in Marw, Naysābūr, al-Rayy, Baghdad, al-Baṣrah, al-Kūfah, Makkah, al-Madīnah, Egypt and al-Shām, entering Iraq at the end of 210. He said he took a ritual bath and prayed two rakʿahs before placing each ḥadīth in his Ṣaḥīḥ. He said he drew al-Jāmiʿ al-Ṣaḥīḥ from some six hundred thousand ḥadīths; for many ḥadīths, al-Dhahabī says, it has the shortest chains to the Prophet ﷺ of the six books. At Samarqand four hundred students tried for seven days to confuse him by switching chains and texts, and could not catch a single slip. The governor of Bukhārā, Khālid ibn Aḥmad, expelled him after Muḥammad ibn Yaḥyā al-Dhuhlī wrote accusing him of departing from the Sunnah; another report says the cause was his refusal to teach the governor's sons privately. He went to Khartank, the village of his relatives near Samarqand, where he died on the night before ʿĪd al-Fiṭr 256 and was buried on the day of the ʿĪd, thirteen days short of sixty-two. Al-Tirmidhī, Abū Ḥātim and many others narrated from him.",
+  "death_note": null,
+  "places_flags": [
+   "Khartank should also carry 'buried': 'وقبره بخرتنك'. Birth in Bukhārā is implied by family but 'born' role not stated explicitly in the parts checked; no clear mismatch."
+  ]
+ },
+ {
+  "id": "muslim",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth year is reported with 'it is said' (qīla); bio states it as fact",
+    "current": "Born in 204,",
+    "arabic": "قيل: إنه ولد: سنة أربع ومائتين.",
+    "fix": "Born, it is said, in 204,"
+   },
+   {
+    "what": "Itinerary muddled: al-Kūfah belongs to the first trip; the later journey (before 230) was to Iraq, the two Holy Cities and Egypt; 'al-Kūfah, Iraq' is redundant",
+    "current": "he later heard in al-Kūfah, Iraq, Makkah, al-Madīnah and Egypt.",
+    "arabic": "وسمع بالكوفة من: أحمد بن يونس، وجماعة. وأسرع إلى وطنه، ثم ارتحل بعد أعوام قبل الثلاثين... وسمع: بالعراق، والحرمين، ومصر.",
+    "fix": "he heard Aḥmad ibn Yūnus in al-Kūfah, returned home, and travelled again before 230, hearing in Iraq, Makkah, al-Madīnah and Egypt."
+   },
+   {
+    "what": "Al-Dhahabī suggests his Qushayrī tie was probably as a client; minor, and the stiff epithet string",
+    "current": "the meticulous and truthful proof, Muslim ibn al-Ḥajjāj al-Qushayrī of Naysābūr.",
+    "arabic": "الحافظ، المجود، الحجة، الصادق... القشيري، النيسابوري... فلعله من موالي قشير",
+    "fix": "exacting, a proof and truthful, of Naysābūr; al-Dhahabī thinks his link to the tribe of Qushayr was probably as a client."
+   },
+   {
+    "what": "Death sentence: the date is run into the anecdote; place (Naysābūr) and age (fifty-odd) omitted; the cause is an addition reported by al-Ḥākim from 'a trustworthy companion'",
+    "current": "His death came in Rajab 261: searching through a night for a ḥadīth he had been asked about, he ate a basket of dates one by one without noticing until they were finished and he had found the ḥadīth, and it was said that this was the cause of his death.",
+    "arabic": "فكان يطلب الحديث، ويأخذ تمرة تمرة، فأصبح وقد فني التمر، ووجد الحديث... زادني الثقة من أصحابنا أنه منها مات... توفي مسلم: في شهر رجب، سنة إحدى وستين ومائتين، بنيسابور، عن بضع وخمسين سنة",
+    "fix": "Once, searching through the night for a ḥadīth he had failed to recognise at a gathering, he ate a basket of dates one by one until by morning the dates were gone and he had found the ḥadīth; al-Ḥākim was told that this was what killed him. He died at Naysābūr in Rajab 261, in his fifties."
+   }
+  ],
+  "bio": "The great imam and ḥāfiẓ, exacting, a proof and truthful, of Naysābūr; al-Dhahabī thinks his link to the tribe of Qushayr was probably as a client. Born, it is said, in 204, he first heard Yaḥyā ibn Yaḥyā al-Tamīmī in 218 and made the Ḥajj in 220 while still beardless, hearing al-Qaʿnabī, his oldest shaykh, in Makkah; he heard Aḥmad ibn Yūnus in al-Kūfah, returned home, and travelled again before 230, hearing in Iraq, Makkah, al-Madīnah and Egypt. He said he compiled his Ṣaḥīḥ from three hundred thousand ḥadīths he had heard. Abū Zurʿah and Abū Ḥātim placed him above the shaykhs of their time in knowledge of the authentic, and Isḥāq ibn Rāhawayh, speaking of him, asked, 'What kind of man will this be?' Once, searching through the night for a ḥadīth he had failed to recognise at a gathering, he ate a basket of dates one by one until by morning the dates were gone and he had found the ḥadīth; al-Ḥākim was told that this was what killed him. He died at Naysābūr in Rajab 261, in his fifties.",
+  "death_note": null,
+  "places_flags": [
+   "Travel (Makkah, al-Kūfah, Iraq, Egypt) not in places list; optional 'travelled' entries: 'فسمع بمكة... وسمع بالكوفة... وسمع: بالعراق، والحرمين، ومصر'."
+  ]
+ },
+ {
+  "id": "abu-zurah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth: the opening says 'some years after 200', but the dated reports (Ibn al-Munādī, Ibn Yūnus) give 200 and al-Dhahabī concludes 200 is most likely; 'a little after 200' misstates his final view",
+    "current": "Born a little after 200,",
+    "arabic": "توفي أبو زرعة الرازي في آخر يوم من سنة أربع وستين ومائتين، ومولده كان في سنة مائتين... والظاهر أنه ولد سنة مائتين",
+    "fix": "Born in 200 according to Ibn al-Munādī and Ibn Yūnus, which al-Dhahabī thinks most likely,"
+   },
+   {
+    "what": "Death date attribution missing",
+    "current": "he died on the last day of 264.",
+    "arabic": "قال أبو الحسين بن المنادي، وأبو سعيد بن يونس: توفي أبو زرعة الرازي في آخر يوم من سنة أربع وستين ومائتين",
+    "fix": "he died on the last day of 264, as both report."
+   }
+  ],
+  "bio": "Imam, master of the ḥuffāẓ and the muḥaddith of al-Rayy. Born in 200 according to Ibn al-Munādī and Ibn Yūnus, which al-Dhahabī thinks most likely, he died on the last day of 264, as both report.",
+  "death_note": "Aḥmad ibn Muḥammad ibn Sulaymān al-Rāzī gave 260 (aged sixty-four); al-Dhahabī calls this an error.",
+  "places_flags": [
+   "He stayed ten months in al-Kūfah and was away from home fourteen years on his second journey: 'وأقام بالكوفة عشرة أشهر... وغاب عن وطنه أربع عشرة سنة'; optional 'travelled'. Place of death not stated."
+  ]
+ },
+ {
+  "id": "abu-dawud",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The hundred-thousand claim is Muḥammad ibn Makhlad's report; presented as plain fact",
+    "current": "He could recall a hundred thousand ḥadīths in discussion.",
+    "arabic": "سمعت محمد بن مخلد، يقول: كان أبو داود يفي بمذاكرة مائة ألف",
+    "fix": "Muḥammad ibn Makhlad said he could hold his own in recalling a hundred thousand ḥadīths."
+   },
+   {
+    "what": "Death date is al-Ājurrī's report; plain spelling of Baghdad",
+    "current": "He died on 16 Shawwāl 275.",
+    "arabic": "قال أبو عبيد الآجري: توفي أبو داود: في سادس عشر شوال، سنة خمس وسبعين ومائتين.",
+    "fix": "He died on 16 Shawwāl 275, according to his student al-Ājurrī."
+   },
+   {
+    "what": "He settled in al-Baṣrah only late, after the Zanj revolt, at the request of al-Muwaffaq; 'muḥaddith of al-Baṣrah' is right but the bio lacks the settling",
+    "current": "from Aḥmad ibn Ḥanbal in Baghdād,",
+    "arabic": "وسكن البصرة بعد هلاك الخبيث طاغية الزنج، فنشر بها العلم، وكان يتردد إلى بغداد",
+    "fix": "from Aḥmad ibn Ḥanbal in Baghdad,"
+   }
+  ],
+  "bio": "Imam, Shaykh al-Sunnah, foremost of the ḥuffāẓ and muḥaddith of al-Baṣrah, Sulaymān ibn al-Ashʿath of Sijistān. Born in 202, he travelled widely: he heard in Ḥimṣ and Damascus, from Isḥāq ibn Rāhawayh in Khurāsān, from Aḥmad ibn Ḥanbal in Baghdad, from Qutaybah in Balkh and from Aḥmad ibn Ṣāliḥ in Egypt. He said he wrote down five hundred thousand ḥadīths and chose from them the 4,800 of his Sunan, 'the authentic, what resembles it and what comes close to it', and that four of them suffice a man for his religion, the first being 'Actions are by intentions'. Al-Ṣāghānī and Ibrāhīm al-Ḥarbī said that when he wrote the Sunan, ḥadīth was made pliant for him as iron was for Dāwūd. Muḥammad ibn Makhlad said he could hold his own in recalling a hundred thousand ḥadīths. After the Zanj revolt he settled in al-Baṣrah and taught there. He died on 16 Shawwāl 275, according to his student al-Ājurrī.",
+  "death_note": null,
+  "places_flags": [
+   "Sijistān should carry 'born': al-Ḥākim 'مولده بسجستان'.",
+   "Baghdad (travelled; 'وكان يتردد إلى بغداد'), Ḥimṣ, Damascus, Egypt, Balkh not listed; optional.",
+   "Place of death not stated in the entry; do not add 'died' at al-Baṣrah unless from another source."
+  ]
+ },
+ {
+  "id": "abu-hatim",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "khushani",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Epithets المتقن (meticulous) and العلامة (great scholar) dropped; 'an author of many works' slightly stiff",
+    "current": "Imam, ḥāfiẓ and philologist of al-Andalus, an author of many works.",
+    "arabic": "الإمام، الحافظ، المتقن، اللغوي، العلامة... الأندلسي القرطبي، صاحب التصانيف",
+    "fix": "Imam, meticulous ḥāfiẓ, philologist and great scholar of Qurṭubah in al-Andalus, author of many works."
+   },
+   {
+    "what": "'Offered' understates أريد على (he was pressed to take) the post of chief qāḍī",
+    "current": "Offered the chief judgeship, he refused",
+    "arabic": "وأريد على قضاء الجماعة، فامتنع",
+    "fix": "Pressed to become chief qāḍī, he refused"
+   }
+  ],
+  "bio": "Imam, meticulous ḥāfiẓ, philologist and great scholar of Qurṭubah in al-Andalus, author of many works. He heard Yaḥyā ibn Yaḥyā al-Laythī, made the Ḥajj and carried ḥadīth from Muḥammad ibn Abī ʿUmar al-ʿAdanī, Bundār and Salamah ibn Shabīb. Pressed to become chief qāḍī, he refused and sat to spread ḥadīth; al-Dhahabī counts him among the trustworthy masters. He died in 286, in his eighties.",
+  "death_note": null,
+  "places_flags": [
+   "Qurṭubah role 'origin' should be 'lived': he is 'الأندلسي القرطبي' and taught there (his students are Andalusians); nothing marks it as ancestral origin only."
+  ]
+ },
+ {
+  "id": "ibn-waddah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Death date (in the entry) missing from the bio",
+    "current": "Ibn al-Jabbāb, Qāsim ibn Aṣbagh and Ibn Ayman narrated from him.",
+    "arabic": "توفي ابن وضاح في المحرم سنة سبع وثمانين ومائتين",
+    "fix": "Ibn al-Jabbāb, Qāsim ibn Aṣbagh and Ibn Ayman narrated from him. He died in Muḥarram 287."
+   },
+   {
+    "what": "Patron identified only by the epithet; Siyar calls him ruler of al-Andalus",
+    "current": "a client of ʿAbd al-Raḥmān al-Dākhil",
+    "arabic": "مولى صاحب الأندلس عبد الرحمن بن معاوية الداخل",
+    "fix": "a client (mawlā) of ʿAbd al-Raḥmān ibn Muʿāwiyah al-Dākhil, ruler of al-Andalus"
+   },
+   {
+    "what": "Ibn al-Faraḍī's criticism is wider than 'many errors': he misread words and knew no Arabic grammar or fiqh",
+    "current": "and Ibn al-Faraḍī adds that many errors are recorded from him.",
+    "arabic": "وله خطأ كثير محفوظ عنه، ويغلط ويصحف، ولا علم له بالعربية، ولا بالفقه",
+    "fix": "and Ibn al-Faraḍī adds that many errors and misreadings are recorded from him and that he knew neither Arabic nor fiqh."
+   }
+  ],
+  "bio": "Imam and ḥāfiẓ, the muḥaddith of al-Andalus alongside Baqī ibn Makhlad; a client (mawlā) of ʿAbd al-Raḥmān ibn Muʿāwiyah al-Dākhil, ruler of al-Andalus. Born in 199, he heard Yaḥyā ibn Maʿīn, Ismāʿīl ibn Abī Uways, Aṣbagh ibn al-Faraj and their generation, travelling to Iraq, Syria and Egypt. Ibn al-Faraḍī describes him as learned in ḥadīth, its routes and defects, scrupulous, ascetic and patient in spreading knowledge; Ibn al-Jabbāb revered him but objected to his rejecting much ḥadīth, and Ibn al-Faraḍī adds that many errors and misreadings are recorded from him and that he knew neither Arabic nor fiqh. Ibn al-Jabbāb, Qāsim ibn Aṣbagh and Ibn Ayman narrated from him. He died in Muḥarram 287.",
+  "death_note": "Siyar: Muḥarram 287. (The Shadharāt variant 286 is not in the Siyar entry; keep only if sourced from Shadharāt.)",
+  "places_flags": [
+   "Only Egypt listed; entry also has Iraq and al-Shām: 'وقد ارتحل إلى العراق والشام ومصر'. No home city named in the entry (Qurṭubah not stated)."
+  ]
+ },
+ {
+  "id": "ibn-jabbab",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Death date (in the entry) missing from the bio; 'robes' should name the jubbah",
+    "current": "It was said that al-Andalus produced no ḥāfiẓ like Ibn al-Jabbāb and Ibn ʿAbd al-Barr.",
+    "arabic": "وتوفي في جمادى الآخرة سنة اثنتين وعشرين وثلاث مائة. وقال بعضهم: ما أخرجت الأندلس حافظا مثل ابن الجباب، وابن عبد البر.",
+    "fix": "He died in Jumādā al-Ākhirah 322. Someone later said that al-Andalus produced no ḥāfiẓ like Ibn al-Jabbāb and Ibn ʿAbd al-Barr."
+   },
+   {
+    "what": "Nisbah explanation: جباب are jubbahs (long outer robes)",
+    "current": "from the trade in robes",
+    "arabic": "وهي نسبة إلى بيع الجباب",
+    "fix": "from the trade in jubbahs (long robes)"
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and critic, the muḥaddith of al-Andalus, known as Ibn al-Jabbāb from the trade in jubbahs (long robes). Born in 246, he heard Baqī ibn Makhlad, Muḥammad ibn Waḍḍāḥ, al-Dabarī and ʿAlī ibn ʿAbd al-ʿAzīz al-Baghawī, and the people of Qurṭubah heard from him. Qāḍī ʿIyāḍ calls him an imam in Mālik's fiqh and unrivalled in ḥadīth. He wrote a Musnad of Mālik, Kitāb al-Ṣalāh, Kitāb al-Īmān and a book of the stories of the prophets. He died in Jumādā al-Ākhirah 322. Someone later said that al-Andalus produced no ḥāfiẓ like Ibn al-Jabbāb and Ibn ʿAbd al-Barr.",
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "ibn-abi-hatim",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'ʿAllāmah' left untranslated; age at death (in the entry) omitted",
+    "current": "ʿAllāmah and ḥāfiẓ, son of Abū Ḥātim. Born 240 or 241, he died at al-Rayy in Muḥarram 327.",
+    "arabic": "العلامة، الحافظ... توفي ابن أبي حاتم: في المحرم، سنة سبع وعشرين وثلاث مائة بالري، وله بضع وثمانون سنة",
+    "fix": "The great scholar and ḥāfiẓ, son of Abū Ḥātim. Born in 240 or 241, he died at al-Rayy in Muḥarram 327, in his eighties."
+   }
+  ],
+  "bio": "The great scholar and ḥāfiẓ, son of Abū Ḥātim. Born in 240 or 241, he died at al-Rayy in Muḥarram 327, in his eighties.",
+  "death_note": null,
+  "places_flags": [
+   "Travel not listed (Makkah/Ḥajj 255; Egypt seven months): 'رحل بي أبي سنة خمس وخمسين ومائتين' / 'كنا بمصر سبعة أشهر'; optional."
+  ]
+ },
+ {
+  "id": "tirmidhi",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Optional: travelled in Khurāsān, Iraq and the Ḥijāz ('فسمع بخراسان والعراق والحرمين'); not listed."
+  ]
+ },
+ {
+  "id": "ibn-majah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Epithet الحجة (the proof) dropped",
+    "current": "The great ḥāfiẓ and exegete,",
+    "arabic": "الحافظ، الكبير، الحجة، المفسر",
+    "fix": "The great ḥāfiẓ, a proof and exegete,"
+   },
+   {
+    "what": "Terse note-style dates; burial day and age (both in the entry) omitted",
+    "current": "Born 209; died Ramaḍān 273.",
+    "arabic": "مات أبو عبد الله يوم الاثنين، ودفن يوم الثلاثاء لثمان بقين من رمضان... قلت: مات في رمضان سنة ثلاث وسبعين ومائتين... وعاش أربعا وستين سنة",
+    "fix": "Born in 209, he died on a Monday in Ramaḍān 273 and was buried the next day, eight days before the end of the month, aged sixty-four."
+   }
+  ],
+  "bio": "The great ḥāfiẓ, a proof and exegete, author of al-Sunan, al-Tārīkh and al-Tafsīr, and the ḥāfiẓ of Qazwīn in his time. He travelled to Iraq, Makkah, al-Shām, Egypt and al-Rayy to write ḥadīth. Born in 209, he died on a Monday in Ramaḍān 273 and was buried the next day, eight days before the end of the month, aged sixty-four.",
+  "death_note": "Some say 275; al-Dhahabī: 273 is sounder.",
+  "places_flags": [
+   "Travels not listed: 'ارتحل إلى العراقين، ومكة والشام، ومصر والري'; optional. Qazwīn could also carry 'died'/'buried' only by inference; entry doesn't name the place explicitly."
+  ]
+ },
+ {
+  "id": "baqi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth range misstated: al-Dhahabī says around 200 or a little before; 201 (Ramaḍān) is Ibn al-Faraḍī's report",
+    "current": "Born about 200–201,",
+    "arabic": "ولد: في حدود سنة مائتين، أو قبلها بقليل... [ابن الفرضي:] ولد: في شهر رمضان سنة إحدى ومائتين",
+    "fix": "Born around 200 or a little before (Ibn al-Faraḍī: Ramaḍān 201),"
+   },
+   {
+    "what": "Exact death day and its reporter omitted",
+    "current": "he died in Jumādā al-Ākhirah 276.",
+    "arabic": "بل الصواب أنه توفي: لليلتين بقيتا من جمادى الآخرة، سنة ست وسبعين ومائتين. ورخه: عبد الله بن يونس، وغيره.",
+    "fix": "he died two nights before the end of Jumādā al-Ākhirah 276, as ʿAbd Allāh ibn Yūnus and others record."
+   },
+   {
+    "what": "'which have no equal' is al-Dhahabī's description; quote marks fine but home city missing",
+    "current": "Imam, exemplar and Shaykh al-Islām of al-Andalus,",
+    "arabic": "الإمام، القدوة، شيخ الإسلام، أبو عبد الرحمن الأندلسي، القرطبي، الحافظ",
+    "fix": "Imam, exemplar, Shaykh al-Islām and ḥāfiẓ, of Qurṭubah in al-Andalus,"
+   }
+  ],
+  "bio": "Imam, exemplar, Shaykh al-Islām and ḥāfiẓ, of Qurṭubah in al-Andalus, author of the Tafsīr and the Musnad, 'which have no equal'. Born around 200 or a little before (Ibn al-Faraḍī: Ramaḍān 201), he died two nights before the end of Jumādā al-Ākhirah 276, as ʿAbd Allāh ibn Yūnus and others record.",
+  "death_note": "Al-Dhahabī calls the date 273, given by some, a mistake.",
+  "places_flags": [
+   "He travelled to the Ḥijāz, Egypt, al-Shām, al-Baṣrah, al-Kūfah, Wāsiṭ and Baghdad ('فحمل عن أهل الحرمين، ومصر، والشام... والبصرة، والكوفة، وواسط، وبغداد'); only Baghdad listed. Optional."
+  ]
+ },
+ {
+  "id": "uthman-darimi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Epithet العلامة dropped; origin (Sijistān) and residence (Harāt) not stated; his two refutations, highlighted in the entry, missing",
+    "current": "Imam, ḥāfiẓ, critic and 'shaykh of those lands', author of the great Musnad and other works.",
+    "arabic": "الإمام، العلامة، الحافظ، الناقد، شيخ تلك الديار... السجستاني، صاحب (المسند) الكبير... وصنف كتابا في (الرد على بشر المريسي) وكتابا في (الرد على الجهمية)... والدارمي سجزي، سكن هراة",
+    "fix": "Imam, great scholar, ḥāfiẓ, critic and 'shaykh of those lands', from Sijistān, who settled in Harāt; author of the great Musnad and of refutations of Bishr al-Marīsī and of the Jahmiyyah."
+   },
+   {
+    "what": "Death date attribution",
+    "current": "He died in Dhū al-Ḥijjah 280.",
+    "arabic": "قال أبو إسحاق أحمد بن محمد بن يونس: توفي عثمان الدارمي في ذي الحجة، سنة ثمانين ومائتين. وهكذا أرخه إسحاق القراب وغيره",
+    "fix": "He died in Dhū al-Ḥijjah 280, as Abū Isḥāq ibn Yūnus and Isḥāq al-Qarrāb record."
+   }
+  ],
+  "bio": "Imam, great scholar, ḥāfiẓ, critic and 'shaykh of those lands', from Sijistān, who settled in Harāt; author of the great Musnad and of refutations of Bishr al-Marīsī and of the Jahmiyyah. Born shortly before 200, he travelled widely; many of the people of Harāt and Naysābūr narrated from him. He died in Dhū al-Ḥijjah 280, as Abū Isḥāq ibn Yūnus and Isḥāq al-Qarrāb record.",
+  "death_note": "Al-Dhahabī calls the date 282, reported by al-Ḍabbī from his shaykhs, a clear error.",
+  "places_flags": [
+   "Travels (Ḥijāz, al-Shām, Egypt, Iraq, al-Jazīrah) not listed: 'بالحرمين والشام، ومصر والعراق، والجزيرة'; optional."
+  ]
+ },
+ {
+  "id": "ibn-abi-asim",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Home city (al-Baṣrah), birth date and length of judgeship are in the entry but missing; 'āthār' unexplained",
+    "current": "A great ḥāfiẓ and imam, a follower of the āthār and a prolific author. He came to Iṣbahān as its judge and spread his learning there.",
+    "arabic": "حافظ كبير، إمام، بارع، متبع للآثار، كثير التصانيف. قدم أصبهان على قضائها... من أهل البصرة... ولد أبي في شوال، سنة ست ومائتين... فبقي عليها ثلاث عشرة سنة",
+    "fix": "A great ḥāfiẓ, an accomplished imam who followed the reports of the early generations (āthār), and a prolific author, from al-Baṣrah. Born in Shawwāl 206 (per his daughter ʿĀtikah), he came to Iṣbahān, served as its qāḍī for thirteen years and spread his learning there."
+   },
+   {
+    "what": "Exact death date given in the entry omitted",
+    "current": "He died in 287.",
+    "arabic": "مات أحمد بن عمرو سنة سبع وثمانين، ليلة الثلاثاء، لخمس خلون من ربيع الآخر",
+    "fix": "He died on the night before Tuesday 5 Rabīʿ al-Ākhir 287."
+   }
+  ],
+  "bio": "A great ḥāfiẓ, an accomplished imam who followed the reports of the early generations (āthār), and a prolific author, from al-Baṣrah. Born in Shawwāl 206 (per his daughter ʿĀtikah), he came to Iṣbahān, served as its qāḍī for thirteen years and spread his learning there. He died on the night before Tuesday 5 Rabīʿ al-Ākhir 287.",
+  "death_note": null,
+  "places_flags": [
+   "al-Baṣrah missing (origin/lived): 'من أهل البصرة'; also 'ليس بالبصرة أفقه من أحمد بن عمرو'. Death place not stated explicitly, though he remained teaching in Iṣbahān until he died ('ثم بقي يحدث ويسمع منه إلى أن توفي')."
+  ]
+ },
+ {
+  "id": "marwazi",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Optional: settled in Naysābūr in 260 and moved to Samarqand in 275 ('ثم خرج سنة خمس وسبعين إلى سمرقند'); his father was from Marw ('كان أبوه مروزيا'). Roles are consistent."
+  ]
+ },
+ {
+  "id": "nasai",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Death date (Ibn Yūnus, preferred by al-Dhahabī) missing; the Makkah report is al-Dāraquṭnī's (and another's), not named; 'al-Dhahabi' lacks macron",
+    "current": "He died in 303 at al-Ramlah in Palestine, which al-Dhahabi gives as the correct place against a report that he was carried to Makkah.",
+    "arabic": "ثم حمل إلى مكة فتوفي بها. كذا قال، وصوابه: إلى الرملة... وتوفي بفلسطين في يوم الاثنين لثلاث عشرة خلت من صفر، سنة ثلاث. قلت: هذا أصح",
+    "fix": "After being beaten at Damascus for his answer about Muʿāwiyah, he was carried away and died at al-Ramlah in Palestine on Monday 13 Ṣafar 303, the date Ibn Yūnus gives and al-Dhahabī prefers; al-Dāraquṭnī's report that he was carried to Makkah and died there is corrected by al-Dhahabī."
+   },
+   {
+    "what": "Epithet الثبت (firm, reliable) dropped",
+    "current": "Imam, ḥāfiẓ, Shaykh al-Islām,",
+    "arabic": "الإمام، الحافظ، الثبت، شيخ الإسلام، ناقد الحديث",
+    "fix": "Imam, ḥāfiẓ, reliable, Shaykh al-Islām,"
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ, reliable, Shaykh al-Islām, critic of ḥadīth and author of al-Sunan. Born at Nasā in 215, he lived in Egypt. After being beaten at Damascus for his answer about Muʿāwiyah, he was carried away and died at al-Ramlah in Palestine on Monday 13 Ṣafar 303, the date Ibn Yūnus gives and al-Dhahabī prefers; al-Dāraquṭnī's report that he was carried to Makkah and died there is corrected by al-Dhahabī.",
+  "death_note": "Ibn Yūnus: Monday 13 Ṣafar 303, in Palestine (al-Dhahabī: sounder). Al-Dāraquṭnī: Shaʿbān 303, at Makkah.",
+  "places_flags": [
+   "Damascus (travelled, where he was attacked) missing: 'خرج من مصر في آخر عمره إلى دمشق'. Baghlān (a year with Qutaybah, 230) optional. Al-Ramlah as 'died' rests on al-Dhahabī's correction ('وصوابه: إلى الرملة'); Ibn Yūnus says only 'بفلسطين'."
+  ]
+ },
+ {
+  "id": "tabari",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Death day mis-converted: the entry says 'two days remaining of Shawwāl' (Sunday evening), not the 26th; reporter, place and burial omitted",
+    "current": "he died on the evening of 26 Shawwāl 310.",
+    "arabic": "قال أحمد بن كامل: توفي ابن جرير عشية الأحد ليومين بقيا من شوال سنة عشر وثلاث مائة، ودفن في داره برحبة يعقوب - يعني: ببغداد",
+    "fix": "he died on Sunday evening, two days before the end of Shawwāl 310, and was buried in his house in Baghdad (Aḥmad ibn Kāmil)."
+   },
+   {
+    "what": "'the ʿālim of the age' half-translated; 'mujtahid' could use a gloss",
+    "current": "Imam, mujtahid and the ʿālim of the age, author of remarkable works, from Āmul in Ṭabaristān.",
+    "arabic": "الإمام، العلم، المجتهد، عالم العصر... صاحب التصانيف البديعة، من أهل آمل طبرستان",
+    "fix": "Imam, a mujtahid (one who reaches rulings directly from the sources) and the scholar of his age, author of remarkable works, from Āmul in Ṭabaristān, where he was born."
+   }
+  ],
+  "bio": "Imam, a mujtahid (one who reaches rulings directly from the sources) and the scholar of his age, author of remarkable works, from Āmul in Ṭabaristān, where he was born. Born in 224, he travelled widely and settled in Baghdad, where he died on Sunday evening, two days before the end of Shawwāl 310, and was buried in his house (Aḥmad ibn Kāmil).",
+  "death_note": "Abū Bakr al-Dīnawarī's account of his last day speaks of a Monday.",
+  "places_flags": [
+   "Āmul should be 'born' (not only 'origin'): 'ذكر ... الفرغاني: أن مولده بآمل'.",
+   "Baghdad should also carry 'died'/'buried': 'ودفن في داره برحبة يعقوب - يعني: ببغداد'.",
+   "Egypt (wrote ḥadīth there) and Beirut (read Qurʾān) optional 'travelled': 'كتب بمصر' / 'قرأ القرآن ببيروت'."
+  ]
+ },
+ {
+  "id": "khallal",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'ʿallāmah' and 'ʿālim' left untranslated; the reason for his standing (first to gather Aḥmad's rulings into a school, al-Jāmiʿ) omitted",
+    "current": "Imam, ʿallāmah, ḥāfiẓ and faqīh; shaykh and ʿālim of the Ḥanbalīs.",
+    "arabic": "الإمام، العلامة، الحافظ الفقيه، شيخ الحنابلة وعالمهم... ولم يكن قبله للإمام مذهب مستقل، حتى تتبع هو نصوص أحمد، ودونها",
+    "fix": "Imam, great scholar, ḥāfiẓ and faqīh; shaykh and leading scholar of the Ḥanbalīs, of Baghdad. He travelled to Fārs, al-Shām and al-Jazīrah gathering Aḥmad's rulings, and compiled them in al-Jāmiʿ; al-Dhahabī says Aḥmad had no separately recorded school before him."
+   },
+   {
+    "what": "Age at death and burial place (in the entry) omitted",
+    "current": "he died in Rabīʿ al-Awwal 311.",
+    "arabic": "توفي في شهر ربيع الأول سنة إحدى عشرة وثلاث مائة، وله سبع وسبعون سنة، ويقال: بل نيف على الثمانين... دفن أبو بكر الخلال إلى جنب أبي بكر المروذي",
+    "fix": "he died in Rabīʿ al-Awwal 311, aged seventy-seven (some say over eighty), and was buried beside his teacher Abū Bakr al-Marrūdhī."
+   }
+  ],
+  "bio": "Imam, great scholar, ḥāfiẓ and faqīh; shaykh and leading scholar of the Ḥanbalīs, of Baghdad. He travelled to Fārs, al-Shām and al-Jazīrah gathering Aḥmad's rulings, and compiled them in al-Jāmiʿ; al-Dhahabī says Aḥmad had no separately recorded school before him. Born in 234 or 235, he died in Rabīʿ al-Awwal 311, aged seventy-seven (some say over eighty), and was buried beside his teacher Abū Bakr al-Marrūdhī.",
+  "death_note": null,
+  "places_flags": [
+   "Travels to Fārs, al-Shām, al-Jazīrah not listed: 'ورحل إلى فارس، وإلى الشام، والجزيرة'; optional."
+  ]
+ },
+ {
+  "id": "ibn-khuzaymah",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "ibn-al-mundhir",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The rejected 309/310 date is Abū Isḥāq al-Shīrāzī's, and the reason (Ibn ʿAmmār heard from him in 316) is missing from the bio; the place of death (Makkah) comes from the same report",
+    "current": "Al-Dhahabī rejects the date 309/310; Abū al-Ḥasan ibn al-Qaṭṭān al-Fāsī dates his death to 318.",
+    "arabic": "[أبو إسحاق:] مات بمكة، سنة تسع - أو عشر - وثلاث مائة... قلت: ... فهو على التوهم، وإلا فقد سمع منه ابن عمار في سنة ست عشرة وثلاث مائة، وأرخ الإمام أبو الحسن بن قطان الفاسي وفاته في سنة ثماني عشرة",
+    "fix": "Abū Isḥāq al-Shīrāzī says he died at Makkah in 309 or 310; al-Dhahabī rejects the year, since Ibn ʿAmmār heard from him in 316, and cites Abū al-Ḥasan ibn al-Qaṭṭān al-Fāsī's date of 318."
+   },
+   {
+    "what": "Epithet العلامة dropped; birth estimate and other key works omitted; 'a Naysābūrī' stiff",
+    "current": "Imam, ḥāfiẓ and Shaykh al-Islām, author of al-Ishrāf fī Ikhtilāf al-ʿUlamāʾ; a Naysābūrī who settled in Makkah.",
+    "arabic": "الإمام، الحافظ، العلامة، شيخ الإسلام... النيسابوري الفقيه، نزيل مكة، وصاحب التصانيف ك (الإشراف في اختلاف العلماء) ، وكتاب (الإجماع) ، وكتاب (المبسوط)... ولد: في حدود موت أحمد بن حنبل",
+    "fix": "Imam, ḥāfiẓ, great scholar and Shaykh al-Islām, a faqīh from Naysābūr who settled in Makkah; author of al-Ishrāf fī Ikhtilāf al-ʿUlamāʾ, al-Ijmāʿ and al-Mabsūṭ. He was born around the time Aḥmad ibn Ḥanbal died (241)."
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ, great scholar and Shaykh al-Islām, a faqīh from Naysābūr who settled in Makkah; author of al-Ishrāf fī Ikhtilāf al-ʿUlamāʾ, al-Ijmāʿ and al-Mabsūṭ. He was born around the time Aḥmad ibn Ḥanbal died (241). Abū Isḥāq al-Shīrāzī says he died at Makkah in 309 or 310; al-Dhahabī rejects the year, since Ibn ʿAmmār heard from him in 316, and cites Abū al-Ḥasan ibn al-Qaṭṭān al-Fāsī's date of 318.",
+  "death_note": "Abū Isḥāq al-Shīrāzī gives 309 or 310 (at Makkah); al-Dhahabī rejects it, since Ibn ʿAmmār heard from him in 316, and cites 318 from Ibn al-Qaṭṭān al-Fāsī.",
+  "places_flags": [
+   "Makkah 'died' rests only on Abū Isḥāq's report, whose date al-Dhahabī rejects; place itself not contradicted: 'مات بمكة'."
+  ]
+ },
+ {
+  "id": "tahawi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'ʿallāmah' untranslated; his village (Ṭaḥā), Ḥanafī school and works omitted",
+    "current": "Imam, ʿallāmah, great ḥāfiẓ, and the muḥaddith and faqīh of Egypt.",
+    "arabic": "الإمام، العلامة، الحافظ الكبير، محدث الديار المصرية وفقيهها... الحنفي، صاحب التصانيف من أهل قرية طحا من أعمال مصر",
+    "fix": "Imam, great scholar and great ḥāfiẓ, the muḥaddith and faqīh of Egypt, a Ḥanafī from the village of Ṭaḥā in Egypt and author of Maʿānī al-Āthār and other works."
+   },
+   {
+    "what": "The 238 variant is Abū Isḥāq al-Shīrāzī's; exact death date (Ibn Yūnus) omitted",
+    "current": "Born 239 (238 is also reported), he died in 321.",
+    "arabic": "مولده: في سنة تسع وثلاثين ومائتين... [أبو إسحاق:] ولد سنة ثمان وثلاثين ومائتين... قال ابن يونس: توفي في مستهل ذي القعدة، سنة إحدى وعشرين",
+    "fix": "Born in 239 (Abū Isḥāq al-Shīrāzī says 238), he died at the start of Dhū al-Qaʿdah 321, according to Ibn Yūnus."
+   }
+  ],
+  "bio": "Imam, great scholar and great ḥāfiẓ, the muḥaddith and faqīh of Egypt, a Ḥanafī from the village of Ṭaḥā in Egypt and author of Maʿānī al-Āthār and other works. Born in 239 (Abū Isḥāq al-Shīrāzī says 238), he died at the start of Dhū al-Qaʿdah 321, according to Ibn Yūnus.",
+  "death_note": null,
+  "places_flags": [
+   "Ṭaḥā (village in Egypt) as origin not listed: 'من أهل قرية طحا من أعمال مصر'.",
+   "Travelled to al-Shām in 268 not listed: 'وارتحل إلى الشام في سنة ثمان وستين ومائتين'."
+  ]
+ },
+ {
+  "id": "barbahari",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'their exemplar' adds a possessive not in the Arabic and drops 'imam' and 'faqīh'; 'athar' untranslated and missing macron",
+    "current": "Shaykh of the Ḥanbalīs and their exemplar: 'a speaker of the truth and a caller to the athar, who did not fear the blame of any blamer for Allah's sake'.",
+    "arabic": "شيخ الحنابلة، القدوة، الإمام... الفقيه. كان قوالا بالحق، داعية إلى الأثر، لا يخاف في الله لومة لائم",
+    "fix": "Shaykh of the Ḥanbalīs, the exemplar, imam and faqīh: 'he spoke the truth openly, called people to the narrations of the early generations (athar), and did not fear the blame of any blamer for Allah's sake'."
+   },
+   {
+    "what": "Context of the hiding, his teachers, burial and age (all in the entry) missing",
+    "current": "He died in hiding in Rajab 328.",
+    "arabic": "صحب المروذي، وصحب سهل بن عبد الله التستري... حتى نودي في بغداد: لا يجتمع اثنان من أصحاب البربهاري، فاختفى، وتوفي مستترا في رجب سنة ثمان وعشرين وثلاث مائة، فدفن بدار أخت توزون... وعاش سبعا وسبعين سنة",
+    "fix": "He kept company with al-Marrūdhī and Sahl ibn ʿAbd Allāh al-Tustarī. When it was proclaimed in Baghdad that no two of his followers might meet, he went into hiding, and he died in hiding in Rajab 328 and was buried in the house of Tūzūn's sister; Muḥammad ibn Mahdī's history says he lived seventy-seven years."
+   }
+  ],
+  "bio": "Shaykh of the Ḥanbalīs, the exemplar, imam and faqīh: 'he spoke the truth openly, called people to the narrations of the early generations (athar), and did not fear the blame of any blamer for Allah's sake'. He kept company with al-Marrūdhī and Sahl ibn ʿAbd Allāh al-Tustarī. When it was proclaimed in Baghdad that no two of his followers might meet, he went into hiding, and he died in hiding in Rajab 328 and was buried in the house of Tūzūn's sister; Muḥammad ibn Mahdī's history says he lived seventy-seven years.",
+  "death_note": null,
+  "places_flags": [
+   "Baghdad should also carry 'died' (he died in hiding there after the Baghdad proclamation): 'حتى نودي في بغداد... فاختفى، وتوفي مستترا'. Inference, as the entry does not name the city of death explicitly."
+  ]
+ }
+]

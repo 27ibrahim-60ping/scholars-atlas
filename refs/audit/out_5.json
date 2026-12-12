@@ -1,0 +1,588 @@
+[
+ {
+  "id": "shinqiti",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "City name style: brief asks for al-Madīnah, and Ḥajj with diacritic to match the rest of the atlas",
+    "current": "After making Hajj in 1367 he settled as a teacher in Madinah, then al-Riyāḍ, and finally at the Islamic University of Madinah.",
+    "arabic": "وحج (1367) واستقر مدرسا في المدينة المنورة ثم الرياض (71) وأخيرا في الجامعة الإسلامية بالمدينة (1381)",
+    "fix": "After making the Ḥajj in 1367 he settled as a teacher in al-Madīnah, then in al-Riyāḍ (1371), and finally at the Islamic University of al-Madīnah (1381)."
+   },
+   {
+    "what": "Source says he was 'one of the scholars of Shinqīṭ', not merely 'from' it; minor tightening",
+    "current": "Exegete and teacher from Shinqīṭ (Mauritania), where he was born and educated.",
+    "arabic": "مفسر مدرس من علماء شنقيط (موريتانيا) . ولد وتعلم بها",
+    "fix": "Exegete and teacher, one of the scholars of Shinqīṭ (Mauritania), where he was born and educated."
+   }
+  ],
+  "bio": "Exegete and teacher, one of the scholars of Shinqīṭ (Mauritania), where he was born and educated. After making the Ḥajj in 1367 he settled as a teacher in al-Madīnah, then in al-Riyāḍ (1371), and finally at the Islamic University of al-Madīnah (1381). He died in Makkah. Author of Aḍwāʾ al-Bayān.",
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "abd-al-razzaq",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Title mistranslated: Siyar calls him 'the great ḥāfiẓ, the scholar of Yemen', not 'ḥāfiẓ of Yemen'",
+    "current": "Ḥāfiẓ of Yemen and author of the Muṣannaf.",
+    "arabic": "الحافظ الكبير، عالم اليمن، أبو بكر الحميري مولاهم، الصنعاني",
+    "fix": "The great ḥāfiẓ, the scholar of Yemen, of Ṣanʿāʾ; author of the Muṣannaf."
+   },
+   {
+    "what": "Attribution: the eight years with Maʿmar is ʿAbd al-Razzāq's own statement, reported by Ibn Abī Khaythamah, not part of Aḥmad's report",
+    "current": "Aḥmad reports from him that he was born in 126; he kept company with Maʿmar for eight years.",
+    "arabic": "قال أحمد: حدثنا عبد الرزاق: أنه ولد سنة ست وعشرين ومائة. وقال أحمد بن أبي خيثمة: قال عبد الرزاق: لزمت معمرا ثماني سنين",
+    "fix": "Aḥmad reports from him that he was born in 126, and he himself said he stayed close to Maʿmar for eight years."
+   }
+  ],
+  "bio": "The great ḥāfiẓ, the scholar of Yemen, of Ṣanʿāʾ; author of the Muṣannaf. Aḥmad reports from him that he was born in 126, and he himself said he stayed close to Maʿmar for eight years. He died in Shawwāl 211.",
+  "death_note": null,
+  "places_flags": [
+   "Travels not listed: Siyar says ارتحل إلى الحجاز، والشام، والعراق (could add Ḥijāz/Shām/ʿIrāq as 'travelled')."
+  ]
+ },
+ {
+  "id": "ibn-hazm",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Attribution dropped: the Shāfiʿī-then-Ẓāhirī account is Abū Marwān ibn Ḥayyān's statement quoted in Siyar (al-Dhahabī himself only says 'it is said'), not plain fact; also 'followed the Shāfiʿīs' is loose for مال إلى النظر على رأي الشافعي",
+    "current": "he first followed the Shāfiʿīs and then the Ẓāhirī school, which he defended to the end.",
+    "arabic": "قال أبو مروان بن حيان: ... ومال أولا إلى النظر على رأي الشافعي ... ثم عدل إلى قول أصحاب الظاهر ... وثبت عليه إلى أن مات",
+    "fix": "According to Ibn Ḥayyān, he first inclined to al-Shāfiʿī's school and then turned to the Ẓāhirī school, which he defended until he died."
+   },
+   {
+    "what": "Birth date: Ibn Ḥazm's own note (via Ṣāʿid) gives the exact day; worth keeping since the death day is given",
+    "current": "Born at Qurṭubah in 384,",
+    "arabic": "ولدت بقرطبة ... قبل طلوع الشمس آخر ليلة الأربعاء، آخر يوم من رمضان سنة أربع وثمانين وثلاث مائة",
+    "fix": "Born at Qurṭubah on the last day of Ramaḍān 384 (by his own account),"
+   },
+   {
+    "what": "Precision: Ṣāʿid copied the death date from the handwriting of his son Abū Rāfiʿ",
+    "current": "His son recorded his death on the evening of Sunday, two nights before the end of Shaʿbān 456.",
+    "arabic": "ونقلت من خط ابنه أبي رافع، أن أباه توفي عشية يوم الأحد لليلتين بقيتا من شعبان، سنة ست وخمسين",
+    "fix": "His son Abū Rāfiʿ recorded that he died on the evening of Sunday, two nights before the end of Shaʿbān 456."
+   }
+  ],
+  "bio": "Born at Qurṭubah on the last day of Ramaḍān 384 (by his own account). According to Ibn Ḥayyān, he first inclined to al-Shāfiʿī's school and then turned to the Ẓāhirī school, which he defended until he died. Removed by the rulers and with some of his books burnt, he withdrew to a village in the countryside of Lablah. His son Abū Rāfiʿ recorded that he died on the evening of Sunday, two nights before the end of Shaʿbān 456.",
+  "death_note": null,
+  "places_flags": [
+   "Place of death not stated in Siyar; 'lived' at Lablah is right (تحول إلى بادية لبلة في قرية). No 'died' place should be added."
+  ]
+ },
+ {
+  "id": "bayhaqi",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Bayhaq listed as 'born', but Siyar gives only the birth date (ولد: في سنة أربع وثمانين وثلاث مائة في شعبان), not the place; Bayhaq is his origin (هي محتده) and burial place (فنقل ودفن ببيهق). Change 'born' to 'buried' (keep 'origin'). Death at Naysābūr is inferred from قدم قبل موته بسنة أو أكثر إلى نيسابور ... ولما سمعوا منه ... مرض ... فتوفي — acceptable."
+  ]
+ },
+ {
+  "id": "qadi-iyad",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Opening is garbled: Siyar says he was al-Andalusī then al-Sabtī, a Mālikī, because his forebear moved from al-Andalus to Fās and then settled in Sabtah",
+    "current": "A Mālikī of al-Andalus by descent, of Sabtah.",
+    "arabic": "اليحصبي، الأندلسي، ثم السبتي، المالكي ... تحول جدهم من الأندلس إلى فاس، ثم سكن سبتة",
+    "fix": "Mālikī qāḍī of Sabtah, called Shaykh al-Islām by al-Dhahabī; his forebear had moved from al-Andalus to Fās and then settled in Sabtah."
+   },
+   {
+    "what": "Death attributions merged: 'died away from his homeland' is Ibn Bashkuwāl (mid-544); the son gives the night of Friday, 9 Jumādā al-Ākhirah, and burial at Marrākush; Ibn Khallikān gives Ramaḍān 544 or Jumādā al-Ākhirah",
+    "current": "he died away from his homeland and was buried at Marrākush in 544 (his son gives the night of 9 Jumādā al-Ākhirah).",
+    "arabic": "قال ابن بشكوال: توفي القاضي مغربا عن وطنه، في وسط سنة أربع. وقال ولده القاضي محمد: توفي في ليلة الجمعة، نصف الليلة التاسعة من جمادى الآخرة، ودفن بمراكش",
+    "fix": "he died away from his homeland in 544, according to Ibn Bashkuwāl; his son Muḥammad gives the night before Friday, 9 Jumādā al-Ākhirah 544, and says he was buried at Marrākush."
+   }
+  ],
+  "bio": "Mālikī qāḍī of Sabtah, called Shaykh al-Islām by al-Dhahabī; his forebear had moved from al-Andalus to Fās and then settled in Sabtah. Born in 476, he died away from his homeland in 544, according to Ibn Bashkuwāl; his son Muḥammad gives the night before Friday, 9 Jumādā al-Ākhirah 544, and says he was buried at Marrākush.",
+  "death_note": "Ibn Khallikān: Ramaḍān 544, or Jumādā al-Ākhirah 544, at Marrākush; Ibn Bashkuwāl: mid-544; his son: night before Friday, 9 Jumādā al-Ākhirah 544. Al-Dhahabī heard he was killed with spears for denying Ibn Tūmart's infallibility.",
+  "places_flags": [
+   "Marrākush role 'died': supported by Ibn Khallikān (بمراكش) and the son (ودفن بمراكش); add 'buried'. Travel to al-Andalus missing: رحل إلى الأندلس سنة بضع وخمس مائة. al-Andalus could also be 'origin'."
+  ]
+ },
+ {
+  "id": "ibn-al-jawzi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth year: Siyar gives 509 or 510 as alternatives, not an approximation",
+    "current": "born around 509–10.",
+    "arabic": "ولد: سنة تسع -أو عشر- وخمس مائة",
+    "fix": "born in 509 or 510."
+   },
+   {
+    "what": "Attribution and detail: the death account is his grandson's (Sibṭ ibn al-Jawzī); 'night of 13 Ramaḍān' drops 'eve of Friday, between the sunset and night prayers' and the five-day illness",
+    "current": "He died in his house at Qaṭfatā (Baghdad) on the night of 13 Ramaḍān 597.",
+    "arabic": "قال سبطه ... فمرض خمسة أيام، وتوفي ليلة الجمعة، بين العشاءين، الثالث عشر من رمضان، سنة سبع وتسعين وخمس مائة، في داره بقطفتا",
+    "fix": "His grandson reports that he fell ill for five days and died in his house at Qaṭfatā (Baghdad) on the eve of Friday, 13 Ramaḍān 597, between the sunset and night prayers."
+   },
+   {
+    "what": "'regrets' is slightly off: al-Dhahabī says 'if only he had not...'; taʾwīl left unexplained; 'his imam' is Aḥmad",
+    "current": "Al-Dhahabī regrets that he went into taʾwīl and differed from his imam.",
+    "arabic": "فليته لم يخض في التأويل، ولا خالف إمامه",
+    "fix": "Al-Dhahabī wishes he had not gone into taʾwīl (figurative interpretation) or differed from his imam, Aḥmad."
+   }
+  ],
+  "bio": "Ḥanbalī preacher, exegete and ḥāfiẓ of Baghdad, author of Zād al-Masīr, born in 509 or 510. His grandson reports that he fell ill for five days and died in his house at Qaṭfatā (Baghdad) on the eve of Friday, 13 Ramaḍān 597, between the sunset and night prayers. Al-Dhahabī wishes he had not gone into taʾwīl (figurative interpretation) or differed from his imam, Aḥmad.",
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "nawawi",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Nawā 'born': Tadhkirat al-Ḥuffāẓ gives only the date (مولده في المحرم سنة إحدى وثلاثين وستمائة), not the place; Nawā is implied by the nisbah only. al-Madīnah 'travelled' is supported (ثم حج مع أبيه وأقام بالمدينة النبوية شهرا ونصفا); Makkah (Ḥajj) not listed."
+  ]
+ },
+ {
+  "id": "ibn-hajar",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Opening reads oddly; al-Sakhāwī calls him 'my shaykh, the master, imam of the imams'",
+    "current": "Shihāb al-Dīn, al-Sakhāwī's own teacher.",
+    "arabic": "شيخي الأستاذ إمام الأئمة الشهاب أبو الفضل الكناني العسقلاني المصري ثم القاهري الشافعي",
+    "fix": "Shāfiʿī ḥāfiẓ of Cairo, whom his student al-Sakhāwī calls 'my shaykh, the master, imam of the imams'."
+   },
+   {
+    "what": "Judgeship oversimplified: he held it with repeated dismissals and reappointments, the terms adding up to over 21 years, and gave it up for good after his dismissal in Jumādā al-Ākhirah 852",
+    "current": "he served as chief judge for over twenty-one years and left the office in Jumādā al-Ākhirah 852.",
+    "arabic": "ولم يلبث أن صرف ثم أعيد ... إلى أن أخلص في الإقلاع عنه عقب صرفه في جمادى الثانية سنة اثنتين وخمسين بعد زيادة مدد قضائه على إحدى وعشرين سنة",
+    "fix": "he was Shāfiʿī chief judge, dismissed and reappointed several times, for more than twenty-one years in all, and gave the office up for good after his dismissal in Jumādā al-Ākhirah 852."
+   },
+   {
+    "what": "Burial omitted (one short clause)",
+    "current": "He died at the end of Dhū al-Ḥijjah 852.",
+    "arabic": "توفي في أواخر ذي الحجة سنة اثنتين وخمسين ... ودفن تجاه تربة الديلمي بالقرافة",
+    "fix": "He died at the end of Dhū al-Ḥijjah 852 and was buried in the Qarāfah cemetery."
+   }
+  ],
+  "bio": "Shāfiʿī ḥāfiẓ of Cairo, whom his student al-Sakhāwī calls 'my shaykh, the master, imam of the imams'. Born on 22 Shaʿbān 773 in Old Cairo (Miṣr al-ʿAtīqah) and raised an orphan, he was Shāfiʿī chief judge, dismissed and reappointed several times, for more than twenty-one years in all, and gave the office up for good after his dismissal in Jumādā al-Ākhirah 852. He died at the end of Dhū al-Ḥijjah 852 and was buried in the Qarāfah cemetery.",
+  "death_note": null,
+  "places_flags": [
+   "al-Qāhirah 'died' is implied (al-Qāhirī; buried بالقرافة); could add 'buried' at al-Qāhirah."
+  ]
+ },
+ {
+  "id": "suyuti",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'author of the comprehensive works' is a stiff literal rendering; titles ḥāfiẓ / Shaykh al-Islām dropped",
+    "current": "Shāfiʿī author of the comprehensive works.",
+    "arabic": "المسند، الحافظ شيخ الإسلام جلال الدين ... الشافعي صاحب المؤلفات الجامعة، والمصنفات النافعة",
+    "fix": "Shāfiʿī ḥāfiẓ, called Shaykh al-Islām, author of many wide-ranging and useful works."
+   },
+   {
+    "what": "Birth: the eve was of Sunday, 1 Rajab; 'at five' is five years and seven months",
+    "current": "Born after sunset on the eve of 1 Rajab 849, he lost his father at five.",
+    "arabic": "ولد بعد المغرب ليلة الأحد مستهل رجب سنة تسع وأربعين وثمانمائة ... وتوفي والده وله من العمر خمس سنوات. وسبعة أشهر",
+    "fix": "Born after sunset on the eve of Sunday, 1 Rajab 849, he lost his father when he was five years and seven months old."
+   },
+   {
+    "what": "Death: illness was seven days with a severe swelling in his left arm; burial place omitted; Rawḍat al-Miqyās is where he had withdrawn from teaching and fatwas",
+    "current": "He died before dawn on Friday 19 Jumādā al-Ūlā 911 in his house at Rawḍat al-Miqyās, after a week's illness.",
+    "arabic": "في سحر ليلة الجمعة تاسع عشر جمادى الأولى سنة إحدى عشرة وتسعمائة في منزله بروضة المقياس بعد أن تمرض سبعة أيام ... ودفن في حوش قوصون خارج باب القرافة",
+    "fix": "He died before dawn on Friday 19 Jumādā al-Ūlā 911 in his house at Rawḍat al-Miqyās, where he had withdrawn from teaching and giving fatwas, after seven days' illness, and was buried in Ḥawsh Qawṣūn outside Bāb al-Qarāfah."
+   }
+  ],
+  "bio": "Shāfiʿī ḥāfiẓ, called Shaykh al-Islām, author of many wide-ranging and useful works. Born after sunset on the eve of Sunday, 1 Rajab 849, he lost his father when he was five years and seven months old. He died before dawn on Friday 19 Jumādā al-Ūlā 911 in his house at Rawḍat al-Miqyās, where he had withdrawn from teaching and giving fatwas, after seven days' illness, and was buried in Ḥawsh Qawṣūn outside Bāb al-Qarāfah.",
+  "death_note": null,
+  "places_flags": [
+   "Birthplace not given in the entry; places list rightly has none. al-Qāhirah 'died' fits Rawḍat al-Miqyās (Rawḍah island, Cairo); could add 'buried'."
+  ]
+ },
+ {
+  "id": "mubarakfuri",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Place of death not stated; entry says only that he returned to Mubārakpūr and stayed at home (عاد إلى وطنه مباركبور ولزم بيته) before ووافته المنية — 'lived' is right; no 'died' should be added without qualification."
+  ]
+ },
+ {
+  "id": "miaw",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'of Najd' is not part of the title; the entry calls him 'Shaykh al-Islām' and 'imam of the call'",
+    "current": "Shaykh al-Islām of Najd.",
+    "arabic": "أبو علي، شيخ الإسلام، قدوة الأنام الشيخ: محمد بن عبد الوهاب",
+    "fix": "Shaykh al-Islām and imam of the Najdī call."
+   },
+   {
+    "what": "City name style",
+    "current": "stayed two months in Madinah, and travelled for knowledge to Basrah",
+    "arabic": "ثم قصد المدينة ... وأقام بها شهرين ... ورحل إلى البصرة والحجاز مرارا",
+    "fix": "stayed two months in al-Madīnah, and travelled for knowledge to al-Baṣrah"
+   },
+   {
+    "what": "Death date in the entry (Monday, end of Shawwāl 1206) and place (prayed over in al-Dirʿiyyah) omitted",
+    "current": "He died in 1206.",
+    "arabic": "توفي رحمه الله ... سنة ١٢٠٦، يوم الاثنين آخر شهر شوال ... وصلوا عليه في بلده الدرعية",
+    "fix": "He died at al-Dirʿiyyah on Monday, the last day of Shawwāl 1206."
+   }
+  ],
+  "bio": "Shaykh al-Islām and imam of the Najdī call. Born in 1115 at al-ʿUyaynah, where he learned the Qurʾān before ten, he made the Ḥajj, stayed two months in al-Madīnah, and travelled for knowledge to al-Baṣrah and the Ḥijāz several times and to al-Aḥsāʾ. Back in Najd he joined his father at Ḥuraymilāʾ, moved to al-ʿUyaynah under its emir ʿUthmān ibn Muʿammar, then migrated to al-Dirʿiyyah, where Muḥammad ibn Saʿūd supported the call to tawḥīd. He died at al-Dirʿiyyah on Monday, the last day of Shawwāl 1206.",
+  "death_note": null,
+  "places_flags": [
+   "Makkah (Ḥajj, ثم حج فقضى فريضة الإسلام) not listed as 'travelled'; minor."
+  ]
+ },
+ {
+  "id": "abd-allah-miaw",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "al-Qāhirah 'died': entry says only نقل إلى مصر ... وتوفي فيها (Egypt); Cairo is an inference, mark approx."
+  ]
+ },
+ {
+  "id": "husayn-miaw",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Key fact missing: he succeeded his father as judge of al-Dirʿiyyah and was Friday imam of its great mosque",
+    "current": "Taught by his father; versed in uṣūl, furūʿ and tafsīr, with gatherings full of jurists and muḥaddiths.",
+    "arabic": "وكان هو القاضي في بلد الدرعية بعد والده، والإمام في الجمعة في مسجد الجامع، مسجد الطريف الكبير",
+    "fix": "Taught by his father; versed in uṣūl, furūʿ and tafsīr, with gatherings full of jurists and muḥaddiths. He succeeded his father as judge of al-Dirʿiyyah and led the Friday prayer at its great mosque in al-Ṭurayf."
+   }
+  ],
+  "bio": "Taught by his father; versed in uṣūl, furūʿ and tafsīr, with gatherings full of jurists and muḥaddiths. He succeeded his father as judge of al-Dirʿiyyah and led the Friday prayer at its great mosque in al-Ṭurayf. He died at al-Dirʿiyyah in Rabīʿ al-Ākhir 1224.",
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "ali-miaw",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Place is 'died' in al-Qāhirah but source says only توفي ... بمصر (Egypt); Cairo is an inference, mark approx."
+  ]
+ },
+ {
+  "id": "hamad-ibn-muammar",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'of the Dirʿiyyah school' is not in the entry; it calls him a mujtahid and ḥāfiẓ, a faqīh and muḥaddith, student of Muḥammad ibn ʿAbd al-Wahhāb",
+    "current": "A mujtahid and ḥāfiẓ of the Dirʿiyyah school, judge at al-Dirʿiyyah and elsewhere.",
+    "arabic": "المحقق المجتهد، الحافظ المتقن ... كان فقيها محدثا ... آخذ العلم عن الشيخ محمد بن عبد الوهاب",
+    "fix": "Faqīh and muḥaddith, described as a mujtahid and ḥāfiẓ, who studied with Muḥammad ibn ʿAbd al-Wahhāb. He was judge at al-Dirʿiyyah and elsewhere."
+   },
+   {
+    "what": "'beneath the Kaʿbah' is a literal rendering of تحت; it means at/before the Kaʿbah. Burial in Makkah omitted",
+    "current": "was prayed over beneath the Kaʿbah.",
+    "arabic": "وصلى عليه المسلمون تحت الكعبة المشرفة ... ودفن بمكة",
+    "fix": "the people prayed over him at the Kaʿbah, and he was buried in Makkah."
+   }
+  ],
+  "bio": "Faqīh and muḥaddith, described as a mujtahid and ḥāfiẓ, who studied with Muḥammad ibn ʿAbd al-Wahhāb. He was judge at al-Dirʿiyyah and elsewhere. Imam Saʿūd sent him to Makkah as judge and teacher; he died there in the last ten days of Dhū al-Ḥijjah 1225, the people prayed over him at the Kaʿbah, and he was buried in Makkah.",
+  "death_note": null,
+  "places_flags": [
+   "al-Dirʿiyyah role 'taught': entry says قاضيا في الدرعية (judge); teaching there is not stated. Makkah could also carry 'buried' (ودفن بمكة)."
+  ]
+ },
+ {
+  "id": "sulayman-ibn-abd-allah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Attribution softened in source: the saying is reported of him (يروى عنه), and 'men of al-Dirʿiyyah' should be 'people'",
+    "current": "a ḥāfiẓ of ḥadīth who said he knew the ḥadīth narrators better than the men of al-Dirʿiyyah.",
+    "arabic": "يروى عنه أنه كان يقول: أنا برجال الحديث أعرف مني برجال الدرعية",
+    "fix": "a ḥāfiẓ of ḥadīth who is reported to have said that he knew the ḥadīth narrators better than the people of al-Dirʿiyyah."
+   },
+   {
+    "what": "Title Taysīr al-ʿAzīz al-Ḥamīd is not named in the entry, which says only that he wrote a commentary on his grandfather's Kitāb al-Tawḥīd and did not finish it. (The identification is standard; keep only if the owner accepts an outside fact.)",
+    "current": "He began Taysīr al-ʿAzīz al-Ḥamīd, a commentary on Kitāb al-Tawḥīd.",
+    "arabic": "صنف شرح كتاب التوحيد لجده ... ولكنه لم يكمله",
+    "fix": "He wrote a commentary on his grandfather's Kitāb al-Tawḥīd but did not finish it."
+   },
+   {
+    "what": "Missing context: he was denounced to Ibrāhīm Pasha, who had him killed, while still young",
+    "current": "He was killed by Ibrāhīm Pasha in 1233.",
+    "arabic": "اخترته المنية في عنفوان شبابه ... نمي به رحمه الله عند إبراهيم باشا فقتله ... سنة ١٢٣٣",
+    "fix": "Still young, he was denounced to Ibrāhīm Pasha, who had him killed in 1233."
+   }
+  ],
+  "bio": "Grandson of Muḥammad ibn ʿAbd al-Wahhāb, born in 1200, a ḥāfiẓ of ḥadīth who is reported to have said that he knew the ḥadīth narrators better than the people of al-Dirʿiyyah. He wrote a commentary on his grandfather's Kitāb al-Tawḥīd but did not finish it. Still young, he was denounced to Ibrāhīm Pasha, who had him killed in 1233.",
+  "death_note": null,
+  "places_flags": [
+   "Entry gives no birth or death place; al-Dirʿiyyah 'lived' is supported (أخذ عنه العلم عدد كثير من أهل الدرعية)."
+  ]
+ },
+ {
+  "id": "abd-al-aziz-husayn",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "al-Washm role 'taught': entry says ولي القضاء في الوشم (judge); teaching location not specified."
+  ]
+ },
+ {
+  "id": "abd-al-rahman-ibn-hasan",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'the Shaykh' is unclear for a general reader; the entry also calls him Shaykh al-Islām",
+    "current": "Grandson of the Shaykh, called 'the second renewer'.",
+    "arabic": "العالم الرباني والمجدد الثاني ... شيخ الإسلام، الشيخ: عبد الرحمن بن حسن بن الشيخ محمد بن عبد الوهاب",
+    "fix": "Grandson of Muḥammad ibn ʿAbd al-Wahhāb, called Shaykh al-Islām and 'the second renewer'."
+   }
+  ],
+  "bio": "Grandson of Muḥammad ibn ʿAbd al-Wahhāb, called Shaykh al-Islām and 'the second renewer'. Born at al-Dirʿiyyah in 1196 and taught by his grandfather and uncles, he also studied with the scholars of Egypt while there with his uncles. He died on 8 Dhū al-Ḥijjah 1285. Author of Fatḥ al-Majīd.",
+  "death_note": null,
+  "places_flags": [
+   "'Miṣr (al-Fusṭāṭ)' lived: entry says only علماء مصر (Egypt), not al-Fusṭāṭ; mark approx. Death place not stated in the entry (prayed over في مسجد العيد, town unnamed) — rightly none listed."
+  ]
+ },
+ {
+  "id": "abd-al-latif",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "'Miṣr (al-Fusṭāṭ)' lived: entry says لمصر (Egypt); mark approx. Data: record has kunyah null but the entry gives أبو عبد الله الشيخ عبد اللطيف (kunyah Abū ʿAbd Allāh)."
+  ]
+ },
+ {
+  "id": "aba-butayn",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'Muftī of the Najdī lands' is not in the entry; the entry calls him Shaykh al-Islām",
+    "current": "'Muftī of the Najdī lands' (Shaykh al-Islām in the source's phrase).",
+    "arabic": "مفيد الطالبين وقامع المشبهين، شيخ الإسلام: عبد الله بن عبد الرحمن ... أبا بطين العائذي",
+    "fix": "Ḥanbalī faqīh, called Shaykh al-Islām in the source."
+   },
+   {
+    "what": "'(Sudayr)' is not in the entry, which says only بلد الروضة; 'ʿAbd Allāh son of the Shaykh' unclear",
+    "current": "Born in al-Rawḍah (Sudayr) in 1194 and raised there, he studied with ʿAbd Allāh son of the Shaykh and others,",
+    "arabic": "ولد في بلد الروضة سنة ١١٩٤ ... أخذ العلم عن الشيخ عبد الله بن الشيخ محمد ... ثم ارتحل إلى شقراء",
+    "fix": "Born in al-Rawḍah in 1194 and raised there, he studied with ʿAbd Allāh, son of Muḥammad ibn ʿAbd al-Wahhāb, and then at Shaqrāʾ and elsewhere."
+   },
+   {
+    "what": "Key fact missing: his judgeships",
+    "current": "(none)",
+    "arabic": "ولي القضاء زمن الإمام سعود في بلد الطائف ... ثم رجع إلى بلده قاضيا عليها وبلدان الوشم ... وصار قاضيا أيام الإمام تركي، في عنيزة وبلدان القصيم",
+    "fix": "He was judge at al-Ṭāʾif under Imam Saʿūd, then of his home town and al-Washm, and under Imam Turkī of ʿUnayzah and al-Qaṣīm."
+   }
+  ],
+  "bio": "Ḥanbalī faqīh, called Shaykh al-Islām in the source. Born in al-Rawḍah in 1194 and raised there, he studied with ʿAbd Allāh, son of Muḥammad ibn ʿAbd al-Wahhāb, and then at Shaqrāʾ and elsewhere. He was judge at al-Ṭāʾif under Imam Saʿūd, then of his home town and al-Washm, and under Imam Turkī of ʿUnayzah and al-Qaṣīm. He died at Shaqrāʾ in 1282.",
+  "death_note": null,
+  "places_flags": [
+   "Missing places: al-Ṭāʾif (judge and taught: ولي القضاء ... في بلد الطائف، ودرس فيه), ʿUnayzah (قاضيا ... في عنيزة), Shaqrāʾ also 'studied' (ثم ارتحل إلى شقراء). al-Rawḍah 'born' marked approx — fine. Note: this entry names his Shaqrāʾ teacher as عبد الله بن عبد العزيز الحصين, while the abd-al-aziz-husayn record is ʿAbd al-ʿAzīz ibn ʿAbd Allāh; likely a transposition in one text — check."
+  ]
+ },
+ {
+  "id": "hamad-ibn-atiq",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The al-Zulfī variant comes from a footnote by a descendant, Ismāʿīl ibn Saʿd ibn ʿAtīq, who also doubted that he studied with ʿAbd al-Laṭīf; the bio keeps the first half and drops the second",
+    "current": "Born in al-Aflāj (a family note records al-Zulfī instead) and taught by ʿAbd al-Raḥmān ibn Ḥasan and his son ʿAbd al-Laṭīf.",
+    "arabic": "وذكر الشيخ إسماعيل بن سعد بن إسماعيل بن حمد بن عتيق أنه ولد في الزلفى ولم يظهر له أيضا أنه أخذ العلم عن الشيخ عبد اللطيف",
+    "fix": "Born in al-Aflāj (his descendant Ismāʿīl ibn Saʿd ibn ʿAtīq says al-Zulfī), he was taught by ʿAbd al-Raḥmān ibn Ḥasan and others; the source adds his son ʿAbd al-Laṭīf, which the same descendant doubted."
+   }
+  ],
+  "bio": "Born in al-Aflāj (his descendant Ismāʿīl ibn Saʿd ibn ʿAtīq says al-Zulfī), he was taught by ʿAbd al-Raḥmān ibn Ḥasan and others; the source adds his son ʿAbd al-Laṭīf, which the same descendant doubted. A scholar of courage and resolve, with many epistles and refutations. He died in 1301.",
+  "death_note": null,
+  "places_flags": [
+   "al-Aflāj 'born' is the main text; consider a note or approx given the al-Zulfī variant (ولد في الزلفى)."
+  ]
+ },
+ {
+  "id": "ishaq-ibn-abd-al-rahman",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Teachers: the entry begins with his father (ʿAbd al-Raḥmān ibn Ḥasan) before ʿAbd al-Laṭīf, who was his brother; the bio drops the father",
+    "current": "he studied with ʿAbd al-Laṭīf, ʿAbd Allāh ibn ʿAbd al-Laṭīf, Ḥamad ibn ʿAtīq and others.",
+    "arabic": "وأخذ العلم عن أبيه الشيخ عبد اللطيف، والشيخ عبد الله بن عبد اللطيف، والشيخ حمد بن عتيق",
+    "fix": "he studied with his father, his brother ʿAbd al-Laṭīf, ʿAbd Allāh ibn ʿAbd al-Laṭīf, Ḥamad ibn ʿAtīq and others."
+   },
+   {
+    "what": "Key fact missing: his journey to India in 1309, where he studied with Nadhīr Ḥusayn and, at Bhopal, with Ḥusayn ibn Muḥsin al-Anṣārī",
+    "current": "(none)",
+    "arabic": "وارتحل إلى الهند سنة ١٣٠٩، وأخذ عن الشيخ نذير حسين ... ثم ارتحل إلى بهوبال، فقرأ فيها على الشيخ حسين بن محسن الأنصاري",
+    "fix": "In 1309 he travelled to India, where he studied with Nadhīr Ḥusayn and, at Bhopal, with Ḥusayn ibn Muḥsin al-Anṣārī."
+   }
+  ],
+  "bio": "Muḥaddith and faqīh, born in al-Riyāḍ in 1276, he studied with his father, his brother ʿAbd al-Laṭīf, ʿAbd Allāh ibn ʿAbd al-Laṭīf, Ḥamad ibn ʿAtīq and others. In 1309 he travelled to India, where he studied with Nadhīr Ḥusayn and, at Bhopal, with Ḥusayn ibn Muḥsin al-Anṣārī. He wrote a refutation of Ibn Ḥanash and died in al-Riyāḍ in 1319.",
+  "death_note": null,
+  "places_flags": [
+   "Missing 'travelled': India / Dihlī (نذير حسين) and Bhopal (ارتحل إلى بهوبال); Egypt also mentioned (وأخذ عن علماء مصر)."
+  ]
+ },
+ {
+  "id": "abd-allah-ibn-abd-al-latif",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Entry gives no death place; none listed — fine."
+  ]
+ },
+ {
+  "id": "ibn-sahman",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'Poet and polemicist' undersells: the entry presents him first as a scholar (uṣūlī, mujtahid) who refuted opponents in both verse and prose",
+    "current": "Poet and polemicist of the Najdī call, author of many refutations.",
+    "arabic": "أصوليا مجتهدا، متبحرا، كثير التصانيف، كشف جميع شبه المشبهين نظما ونثرا",
+    "fix": "Scholar and poet of the Najdī call who answered its opponents in many works of verse and prose."
+   },
+   {
+    "what": "'raised there' is until adolescence; his move to al-Riyāḍ and his teachers are missing",
+    "current": "Born in 1268 at al-Saqā near Abhā and raised there, he died in al-Riyāḍ in 1349.",
+    "arabic": "ونشأ بها حتى راهق البلوغ ... ثم انتقل منها إلى الرياض، وأخذ العلم عن الشيخ عبد الرحمن بن حسن، وابنه عبد اللطيف ... والشيخ حمد بن عتيق",
+    "fix": "Born in 1268 at al-Saqā, a village near Abhā, he grew up there and in his teens moved to al-Riyāḍ, where he studied with ʿAbd al-Raḥmān ibn Ḥasan, his son ʿAbd al-Laṭīf, Ḥamad ibn ʿAtīq and others. He died in al-Riyāḍ in 1349."
+   }
+  ],
+  "bio": "Scholar and poet of the Najdī call who answered its opponents in many works of verse and prose. Born in 1268 at al-Saqā, a village near Abhā, he grew up there and in his teens moved to al-Riyāḍ, where he studied with ʿAbd al-Raḥmān ibn Ḥasan, his son ʿAbd al-Laṭīf, Ḥamad ibn ʿAtīq and others. He died in al-Riyāḍ in 1349.",
+  "death_note": null,
+  "places_flags": [
+   "al-Riyāḍ should also be 'lived'/'studied' (ثم انتقل منها إلى الرياض، وأخذ العلم), not only 'died'."
+  ]
+ },
+ {
+  "id": "ibn-humayd",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Key fact missing: his offices, which are the main content of the entry after his studies",
+    "current": "(none)",
+    "arabic": "تولى مناصب عدة منها: القضاء، ورئاسة المجلس الأعلى للقضاء، ورئاسة الحرم المكي، والمجمع الفقهي لرابطة العالم الإسلامي",
+    "fix": "He served as a judge and later headed the Supreme Judicial Council, the affairs of the Sacred Mosque in Makkah, and the Fiqh Council of the Muslim World League."
+   }
+  ],
+  "bio": "Born in al-Riyāḍ in 1329, he lost his sight in childhood, memorised the Qurʾān and studied with Ḥamad ibn Fāris, Saʿd ibn ʿAtīq and others. He served as a judge and later headed the Supreme Judicial Council, the affairs of the Sacred Mosque in Makkah, and the Fiqh Council of the Muslim World League. He died on 20 Dhū al-Qaʿdah 1402.",
+  "death_note": null,
+  "places_flags": [
+   "Makkah could be added as 'lived'/'taught' (رئاسة الحرم المكي; مع قيامه بالتعليم في كل مدينة يسكنها). Death place not given."
+  ]
+ },
+ {
+  "id": "ibn-baz",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "harras",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Doctorate subject incomplete: it was in tawḥīd and logic",
+    "current": "with a doctorate in tawḥīd.",
+    "arabic": "وحاز على الشهادة العالمية العالية (الدكتوراه) في التوحيد والمنطق",
+    "fix": "with a doctorate in tawḥīd and logic."
+   },
+   {
+    "what": "Key career facts missing: taught at Imam Muḥammad ibn Saʿūd University in al-Riyāḍ, headed the creed section of graduate studies in Makkah, and led Anṣār al-Sunnah in Cairo",
+    "current": "(none)",
+    "arabic": "ودرَّس في جامعة الإمام محمد ابن سعود الإسلامية بالرياض ... رئيسًا لشعبة العقيدة ... بمكة المكرمة ... ثم الرئيس العام لها [أنصار السنة] بالقاهرة",
+    "fix": "Seconded to Saudi Arabia, he taught at Imam Muḥammad ibn Saʿūd University in al-Riyāḍ and later headed graduate studies in creed at the College of Sharīʿah in Makkah; back in Egypt he became president of Jamāʿat Anṣār al-Sunnah al-Muḥammadiyyah."
+   },
+   {
+    "what": "He was the first president of the group he co-founded; age at death given",
+    "current": "In 1973 CE he co-founded Jamāʿat al-Daʿwah al-Islāmiyyah in al-Gharbiyyah. He died in 1975 CE.",
+    "arabic": "اشترك مع الدكتور عبد الفتاح سلامة في تأسيس جماعة الدعوة الإسلامية ... وكان أول رئيس لها. توفي ... عام (١٩٧٥م) عن عُمر يناهز الستين",
+    "fix": "In 1973 CE he co-founded Jamāʿat al-Daʿwah al-Islāmiyyah in al-Gharbiyyah and was its first president. He died in 1975 CE, aged nearly sixty."
+   }
+  ],
+  "bio": "Egyptian scholar of creed and author of a commentary on al-ʿAqīdah al-Wāsiṭiyyah. Born at Ṭanṭā in 1916 CE, he graduated from al-Azhar's faculty of Uṣūl al-Dīn with a doctorate in tawḥīd and logic. Seconded to Saudi Arabia, he taught at Imam Muḥammad ibn Saʿūd University in al-Riyāḍ and later headed graduate studies in creed at the College of Sharīʿah in Makkah; back in Egypt he became president of Jamāʿat Anṣār al-Sunnah al-Muḥammadiyyah. In 1973 CE he co-founded Jamāʿat al-Daʿwah al-Islāmiyyah in al-Gharbiyyah and was its first president. He died in 1975 CE, aged nearly sixty.",
+  "death_note": "The tarjamah gives only 1975 CE (aged nearly sixty). 1975 CE overlaps 1394 and 1395 AH, so 1395 AH is a best match, not certain; the ce field '1975–76' should read 1975.",
+  "places_flags": [
+   "al-Riyāḍ missing as 'taught' (ودرَّس في جامعة الإمام محمد ابن سعود الإسلامية بالرياض). Place of death not given."
+  ]
+ },
+ {
+  "id": "hammad-ansari",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "City name style (al-Madīnah); 'attended' is weak for لازمه (stayed close to him)",
+    "current": "Muḥaddith of Madinah. ... moved to al-Riyāḍ in 1373 where he attended Muḥammad ibn Ibrāhīm, and in 1385 settled in Madinah",
+    "arabic": "ولما سافر إلى الرياض سنة ١٣٧٣هـ‍ التقى بالشيخ محمد بن إبراهيم آل الشيخ ... فلازمَه",
+    "fix": "Muḥaddith of al-Madīnah. ... moved to al-Riyāḍ in 1373, where he stayed close to Muḥammad ibn Ibrāhīm, and in 1385 settled in al-Madīnah"
+   },
+   {
+    "what": "Makkah stay was as a teacher at al-Madrasah al-Ṣawlatiyyah",
+    "current": "he came to Makkah,",
+    "arabic": "مدرسًا في المدرسة الصولتية بمكة المكرمة، ثم انتقل مدرّسًا إلى المعهد العلمي بالرياض",
+    "fix": "he emigrated at sixteen to Makkah, where he taught at al-Madrasah al-Ṣawlatiyyah, then"
+   },
+   {
+    "what": "Death day given in the source (newspaper notice in the volume): prayed over in the Prophet's Mosque on Wednesday 21 Jumādā al-Ākhirah 1418",
+    "current": "remaining there until his death in 1418.",
+    "arabic": "وقد صلي عليه في المسجد النبوي يوم الأربعاء ٢١ من جمادى الآخرة ١٤١٨هـ",
+    "fix": "remaining there until he died in Jumādā al-Ākhirah 1418; he was prayed over in the Prophet's Mosque on Wednesday the 21st."
+   }
+  ],
+  "bio": "Muḥaddith of al-Madīnah. Born in 1344 at Tādmakkah in Mali, he emigrated at sixteen to Makkah, where he taught at al-Madrasah al-Ṣawlatiyyah, then moved to al-Riyāḍ in 1373, where he stayed close to Muḥammad ibn Ibrāhīm, and in 1385 settled in al-Madīnah to teach at the Islamic University, remaining there until he died in Jumādā al-Ākhirah 1418; he was prayed over in the Prophet's Mosque on Wednesday the 21st.",
+  "death_note": null,
+  "places_flags": [
+   "Makkah role 'lived' could be 'taught' (مدرسًا في المدرسة الصولتية بمكة); al-Riyāḍ also 'taught' (مدرّسًا إلى المعهد العلمي بالرياض سنة ١٣٧٤). Unsure on 'emigrated at sixteen': the son's note says he resolved to emigrate at sixteen (وكان عمرُه عندها ستة عشر عامًا ـ عزم على الهجرة); drop 'at sixteen' if the owner wants only the arrival."
+  ]
+ },
+ {
+  "id": "jami",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Death date and burial are in the source but missing from the bio (and the death note says 'not checked')",
+    "current": "and Ibn Bāz chose him to teach creed at the Islamic University of Madinah.",
+    "arabic": "وفي صبيحة يوم الأربعاء السادس والعشرين من شهر شعبان سنة ١٤١٦هـ أسلمَ روحه ... ودُفن في بقيع الغرقد بالمدينة النبوية",
+    "fix": "and Ibn Bāz chose him to teach creed at the Islamic University of al-Madīnah. He died on the morning of Wednesday 26 Shaʿbān 1416 and was buried in al-Baqīʿ in al-Madīnah."
+   },
+   {
+    "what": "Shāfiʿī fiqh and Arabic were studied after finishing the Qurʾān, in the village; minor tightening",
+    "current": "where he learned the Qurʾān and Shāfiʿī fiqh.",
+    "arabic": "وفيها تعلم القرآن الكريم، وبعدما ختمه شرع في دراسة كتب الفقه على مذهب الإمام الشافعي ... ودرس العربية",
+    "fix": "where he learned the Qurʾān and then studied Shāfiʿī fiqh and Arabic."
+   }
+  ],
+  "bio": "Born, according to his official papers, in 1349 at Ṭaghā Ṭāb in the Harar region of Ethiopia, where he learned the Qurʾān and then studied Shāfiʿī fiqh and Arabic. In Saudi Arabia he studied with Muḥammad ibn Ibrāhīm and others, and Ibn Bāz chose him to teach creed at the Islamic University of al-Madīnah. He died on the morning of Wednesday 26 Shaʿbān 1416 and was buried in al-Baqīʿ in al-Madīnah.",
+  "death_note": "The source gives the morning of Wednesday 26 Shaʿbān 1416, after about a year bedridden; buried in al-Baqīʿ, al-Madīnah.",
+  "places_flags": [
+   "al-Madīnah should add 'died'/'buried' (ودُفن في بقيع الغرقد بالمدينة النبوية). Harar 'born' approx is fine (منطقة هرر، قرية طغا طاب)."
+  ]
+ },
+ {
+  "id": "najmi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Key fact missing: his long teaching career at the Ṣāmiṭah institute (the 'taught' place in the record has no support in the bio)",
+    "current": "(none)",
+    "arabic": "عندما فتح المعهد العلمي في (صامطة) عين مدرساً به حتى عام ١٣٨٤هـ ... عام ١٣٨٩هـ عاد إلى التدريس بمعهد (صامطة) وبقي به مدرساً حتى أحيل على التقاعد في ١/٧/١٤١٠هـ",
+    "fix": "He taught at the Ṣāmiṭah institute from its opening in 1374 to 1384, and again from 1389 until he retired in 1410."
+   },
+   {
+    "what": "Where he studied under al-Qarʿāwī: at the Salafī school in Ṣāmiṭah, which he joined in Ṣafar 1360",
+    "current": "and then studied under ʿAbd Allāh al-Qarʿāwī and Ḥāfiẓ al-Ḥakamī.",
+    "arabic": "وفي عام (١٣٦٠) وفي صفر بالتحديد التحق شيخنا بالمدرسة السلفية ... الشيخ عبد الله القرعاوي ... وبه تخرج الشيخ أحمد",
+    "fix": "and then studied at ʿAbd Allāh al-Qarʿāwī's school in Ṣāmiṭah, under al-Qarʿāwī and Ḥāfiẓ al-Ḥakamī."
+   }
+  ],
+  "bio": "Muḥaddith and muftī of the Jāzān region. Born at al-Najāmiyyah on 22 Shawwāl 1346, he read the Qurʾān in the village schools and then studied at ʿAbd Allāh al-Qarʿāwī's school in Ṣāmiṭah, under al-Qarʿāwī and Ḥāfiẓ al-Ḥakamī. He taught at the Ṣāmiṭah institute from its opening in 1374 to 1384, and again from 1389 until he retired in 1410.",
+  "death_note": null,
+  "places_flags": [
+   "Ṣāmiṭah could also be 'studied' (المدرسة السلفية بصامطة). Jāzān city 'taught' 1387 missing (مدرساً بالمعهد العلمي بمدينة (جازان)). Source written in his lifetime; death unconfirmed."
+  ]
+ }
+]

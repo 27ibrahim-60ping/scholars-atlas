@@ -66,7 +66,7 @@ INFO={
 'madinah':"The city of the Prophet ﷺ, to which he emigrated; the first capital of Islam and home of the Companions, the seven fuqahāʾ and Imam Mālik.",
 'mahd':"Mahd al-Dhahab, a town in the Ḥijāz, Saudi Arabia, known for its ancient gold mine.",
 'majmaah':"Al-Majmaʿah, the chief town of Sudayr in Najd, Saudi Arabia.",
-'makkah':"The Sacred City, site of the Kaʿbah and the Ḥajj; scholars from every land met there, and many settled near the Sacred Mosque.",
+'makkah':"The city of the Kaʿbah and the Ḥajj; scholars from every land met there, and many settled near al-Masjid al-Ḥarām.",
 'marrakush':"Marrakesh, founded by the Almoravids in southern Morocco.",
 'marw':"Merv, one of the great cities of Khurāsān, near Mary in present-day Turkmenistan; now ruins.",
 'marwrudh':"Marw al-Rūdh, on the Murghāb river in Khurāsān, in present-day north-western Afghanistan.",

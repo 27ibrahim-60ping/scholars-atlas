@@ -171,3 +171,10 @@ Top-level fields, all present on all 149:
 - 297 refs for 115 scholars. Each was located by name at the head of an entry and checked against the death year; same-name entries were rejected by hand (e.g. Wafayāt "Ibn Mandah" = the grandfather, "al-Ḥāfiẓ ʿAbd al-Ghanī" = al-Azdī, "al-Ḥumaydī" = the Andalusian; Shadharāt 8/279 = Ibn ʿAdlān). Tooling and the list are in refs/.
 - Coverage gaps: Tārīkh al-Islām (17 found) and al-Bidāyah (34) are thin because entries sit inside year/decade sections; Tahdhīb and Tārīkh Baghdād only include men who qualify (Six Books narrators / entered Baghdad). Absence ≠ no entry.
 - Bio fixes from the number audit: Ibn al-Mundhir (318 is Ibn al-Qaṭṭān al-Fāsī's date, not al-Dhahabī's), Ibn Ḥazm (two nights before the end of Shaʿbān 456, not "28"), ʿAṭāʾ note (Siyar calls 117 an error), al-Barbahārī and Ibn Waḍḍāḥ notes (Shadharāt's year).
+
+## Round 15 — line-by-line bio audit
+- All 177 bios re-read against their source entries (refs/audit/BRIEF.md, results in refs/audit/out_1..6.json, each fix with the Arabic that settles it). 141 bios/death notes corrected: wrong attributions (e.g. al-Ḥasan al-Baṣrī's clientage is his father Yasār's; Ibn al-ʿArabī's "slipped in difficult places" was about Ibn Ḥazm; Mālik's "only rose in standing" is al-Wāqidī's), mistranslations, missing death dates/variants, jargon ("Sacred Mosque" → al-Masjid al-Ḥarām).
+- Death notes now also cite other works where they disagree (Wafayāt, Ibn Saʿd, Tahdhīb, al-Bidāyah, Shadharāt).
+- Place roles fixed where the entry states them (died/buried/born added; al-Zuhrī Damascus → lived; al-Khushanī Qurṭubah → lived; al-Bayhaqī Bayhaq born → buried). Optional travel places from the audit flags NOT added yet.
+- Posters not regenerated for the new place roles.
+- Open: Ibn Abī Zayd — Siyar gives 389 first and 386 second without preferring; kept 386. al-Shawkānī's source file is al-Aʿlām though the citation names al-Badr al-Ṭāliʿ.

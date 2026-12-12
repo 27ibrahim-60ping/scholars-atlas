@@ -1,0 +1,543 @@
+[
+ {
+  "id": "ibn-bashkuwal",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Deputy judgeship was on behalf of Ibn al-ʿArabī, and he also drew up legal deeds; 'an historian' reads oddly",
+    "current": "a proof, an historian of al-Andalus who narrated more than four hundred books from his teachers and wrote fifty works. He served as deputy judge in districts of Ishbīliyah, then devoted himself to teaching.",
+    "arabic": "وولي بإشبيلية قضاء بعض جهاتها، نيابة عن ابن العربي، وعقد الشروط، ثم اقتصر على إسماع العلم",
+    "fix": "a proof, a historian of al-Andalus who narrated more than four hundred books from his teachers and wrote fifty works. He served as judge over some districts of Ishbīliyah as deputy to Ibn al-ʿArabī and drew up legal deeds, then gave himself only to teaching."
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and critic, muḥaddith of al-Andalus, author of the history of al-Andalus (al-Ṣilah). Born in 494, he heard Ibn ʿAttāb, Ibn Rushd the elder and Qāḍī Abū Bakr ibn al-ʿArabī, and had ijāzah from Ibn Sukkarah; he never left al-Andalus. Ibn al-Abbār describes him as broad in narration, a proof, a historian of al-Andalus who narrated more than four hundred books from his teachers and wrote fifty works. He served as judge over some districts of Ishbīliyah as deputy to Ibn al-ʿArabī and drew up legal deeds, then gave himself only to teaching.",
+  "death_note": null,
+  "places_flags": [
+   "Qurṭubah appears only as 'buried', but his nisbah is al-Qurṭubī (الأندلسي، القرطبي); consider adding qurtubah as origin/lived. 'Ishbīliyah lived' rests on his judgeship there (وولي بإشبيلية قضاء بعض جهاتها) — 'worked/served' rather than settled."
+  ]
+ },
+ {
+  "id": "abd-al-haqq",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "abd-al-ghani",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Awkward quoted epithet and missing macron; 'atharī' should be rendered/explained, and the titles come from Siyar's heading so the 'in al-Dhahabi's word' tag is unnecessary",
+    "current": "Imam, great ḥāfiẓ, exemplar and 'Atharī', in al-Dhahabi's word.",
+    "arabic": "الإمام، العالم، الحافظ الكبير، الصادق، القدوة، العابد، الأثري، المتبع",
+    "fix": "Imam, great ḥāfiẓ, exemplar and worshipper; al-Dhahabī calls him 'atharī' (a follower of the transmitted reports). Author of al-Aḥkām al-Kubrā and al-Ṣughrā."
+   },
+   {
+    "what": "Siyar says he heard much in these places (Damascus first) rather than simply 'travelled'; birth month given tentatively by al-Ḍiyāʾ",
+    "current": "Born at Jammāʿīl in 541, he travelled to Alexandria, Jerusalem, Egypt, Baghdad, Ḥarrān, Mosul, Iṣbahān and Hamadhān.",
+    "arabic": "ولد سنة إحدى وأربعين وخمس مائة بجماعيل، أظنه في ربيع الآخر... سمع الكثير بدمشق، والإسكندرية، وبيت المقدس، ومصر، وبغداد، وحران، والموصل، وأصبهان، وهمذان",
+    "fix": "Born at Jammāʿīl in 541 (al-Ḍiyāʾ thought in Rabīʿ al-Ākhir) and raised in Damascus, he heard a great deal in Damascus, Alexandria, Jerusalem, Egypt, Baghdad, Ḥarrān, Mosul, Iṣbahān and Hamadhān."
+   },
+   {
+    "what": "Death: day of week and burial place omitted",
+    "current": "He died in Egypt on 23 Rabīʿ al-Awwal 600.",
+    "arabic": "وذلك يوم الاثنين، الثالث والعشرين من ربيع الأول، سنة ست مائة... فدفناه بالقرافة",
+    "fix": "He died in Egypt on Monday 23 Rabīʿ al-Awwal 600 and was buried in al-Qarāfah."
+   }
+  ],
+  "bio": "Imam, great ḥāfiẓ, exemplar and worshipper; al-Dhahabī calls him 'atharī' (a follower of the transmitted reports). Author of al-Aḥkām al-Kubrā and al-Ṣughrā. Born at Jammāʿīl in 541 (al-Ḍiyāʾ thought in Rabīʿ al-Ākhir) and raised in Damascus, he heard a great deal in Damascus, Alexandria, Jerusalem, Egypt, Baghdad, Ḥarrān, Mosul, Iṣbahān and Hamadhān. He died in Egypt on Monday 23 Rabīʿ al-Awwal 600 and was buried in al-Qarāfah.",
+  "death_note": "Died Monday 23 Rabīʿ al-Awwal 600 after sixteen days' illness (his son Abū Mūsā, via al-Ḍiyāʾ); buried in al-Qarāfah.",
+  "places_flags": [
+   "Travel list omits places Siyar names: بيت المقدس، حران، الموصل، همذان (only Alexandria, Baghdad, Iṣbahān listed)."
+  ]
+ },
+ {
+  "id": "ibn-qudamah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth month (Shaʿbān), his emigration to Damascus and his best-known work are missing; the bio is only a title list and dates. 'Jammāʿīl near Nābulus' should be 'in the district of Nābulus'",
+    "current": "Born at Jammāʿīl near Nābulus in 541, he died at his home in Damascus on ʿĪd al-Fiṭr 620.",
+    "arabic": "مولده: بجماعيل، من عمل نابلس، سنة إحدى وأربعين وخمس مائة، في شعبان. وهاجر مع أهل بيته وأقاربه، وله عشر سنين",
+    "fix": "Author of al-Mughnī. Born at Jammāʿīl in the district of Nābulus in Shaʿbān 541, he moved to Damascus with his family at the age of ten, and in 561 travelled to Baghdad with his cousin al-Ḥāfiẓ ʿAbd al-Ghanī to study. He died at his home in Damascus on Saturday, ʿĪd al-Fiṭr 620, and was buried the next day."
+   }
+  ],
+  "bio": "Shaykh, imam, exemplar, ʿallāmah, mujtahid and Shaykh al-Islām, author of al-Mughnī. Born at Jammāʿīl in the district of Nābulus in Shaʿbān 541, he moved to Damascus with his family at the age of ten, and in 561 travelled to Baghdad with his cousin al-Ḥāfiẓ ʿAbd al-Ghanī to study. He died at his home in Damascus on Saturday, ʿĪd al-Fiṭr 620, and was buried the next day.",
+  "death_note": null,
+  "places_flags": [
+   "Baghdad (travelled, 561), Mosul and Makkah (heard ḥadīth) are missing from places: ورحل هو وابن خاله الحافظ عبد الغني في أول سنة إحدى وستين في طلب العلم إلى بغداد ... وبالموصل ... وبمكة من: المبارك بن الطباخ"
+  ]
+ },
+ {
+  "id": "diya",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Key fact missing: Siyar heads the entry with his wide travels and his training under ʿAbd al-Ghanī; a one-sentence addition keeps the bio short",
+    "current": "Born in 569 at the Blessed Monastery on Qāsiyūn, he devoted himself",
+    "arabic": "صاحب التصانيف والرحلة الواسعة ... وبقي في الرحلة المشرقية مدة سنين ... وتخرج بالحافظ عبد الغني",
+    "fix": "Born in 569 at the Blessed Monastery (al-Dayr al-Mubārak) on Qāsiyūn, he heard ḥadīth in Damascus, Egypt, Baghdad, Iṣbahān, Naysābūr, Harāt and Marw, spending years on his journey east, and was trained by al-Ḥāfiẓ ʿAbd al-Ghanī. He devoted himself"
+   }
+  ],
+  "bio": "Shaykh, imam, ḥāfiẓ, exemplar and 'the remnant of the Salaf'. Born in 569 at the Blessed Monastery (al-Dayr al-Mubārak) on Qāsiyūn, he heard ḥadīth in Damascus, Egypt, Baghdad, Iṣbahān, Naysābūr, Harāt and Marw, spending years on his journey east, and was trained by al-Ḥāfiẓ ʿAbd al-Ghanī. He devoted himself to knowledge, narration and writing until his death; he built a school beside the Muẓaffarī mosque and 'strove to spread the Sunnah'.",
+  "death_note": null,
+  "places_flags": [
+   "Only 'dimashq lived' is listed. He was born on Qāsiyūn outside Damascus (بالدير المبارك، بقاسيون) — add dimashq as born; travels to Miṣr, Baghdad, Iṣbahān, Naysābūr, Harāt, Marw, Ḥalab, Ḥarrān, Mosul, Hamadhān are not listed."
+  ]
+ },
+ {
+  "id": "ibn-salah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Studies compressed to 'Mosul and Damascus', omitting Shahrazūr (with his father), Baghdad, Naysābūr, Marw, Ḥalab; his teaching posts in Jerusalem and Damascus and his famous work are missing",
+    "current": "Born 577, he studied in Mosul and Damascus",
+    "arabic": "وتفقه على والده بشهرزور، ثم اشتغل بالموصل مدة ... ببغداد ... بهمذان ... بنيسابور ... بمرو ... بحلب ... بدمشق",
+    "fix": "Author of ʿUlūm al-Ḥadīth. Born in 577, he learned fiqh from his father at Shahrazūr, then studied in Mosul and heard ḥadīth in Baghdad, Hamadhān, Naysābūr, Marw, Aleppo, Damascus and Ḥarrān. He taught at the Ṣalāḥiyyah school in Jerusalem, then moved to Damascus, where he taught at the Rawāḥiyyah and became head of the Dār al-Ḥadīth al-Ashrafiyyah"
+   },
+   {
+    "what": "'died there' is ambiguous; add weekday and burial as Siyar gives them",
+    "current": "and died there before dawn on 25 Rabīʿ al-Ākhir 643.",
+    "arabic": "في سحر يوم الأربعاء، الخامس والعشرين من شهر ربيع الآخر، سنة ثلاث وأربعين وست مائة ... ودفنوه بمقابر الصوفية",
+    "fix": ". He died in Damascus before dawn on Wednesday 25 Rabīʿ al-Ākhir 643, while the city was besieged by the Khwārazmians, and was buried in the Ṣūfī cemetery."
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ, ʿallāmah and Shaykh al-Islām, author of ʿUlūm al-Ḥadīth. Born in 577, he learned fiqh from his father at Shahrazūr, then studied in Mosul and heard ḥadīth in Baghdad, Hamadhān, Naysābūr, Marw, Aleppo, Damascus and Ḥarrān. He taught at the Ṣalāḥiyyah school in Jerusalem, then moved to Damascus, where he taught at the Rawāḥiyyah and became head of the Dār al-Ḥadīth al-Ashrafiyyah. He died in Damascus before dawn on Wednesday 25 Rabīʿ al-Ākhir 643, while the city was besieged by the Khwārazmians, and was buried in the Ṣūfī cemetery.",
+  "death_note": null,
+  "places_flags": [
+   "No died/buried role for Damascus though he died and was buried there (ودفنوه بمقابر الصوفية). Shahrazūr: he studied there with his father (وتفقه على والده بشهرزور) — 'origin' acceptable. Jerusalem (taught: درس بالمدرسة الصلاحية ببيت المقدس) and travels to Baghdad, Naysābūr, Marw, Ḥalab, Ḥarrān missing."
+  ]
+ },
+ {
+  "id": "majd-ibn-taymiyyah",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "Baghdad missing as 'travelled': he went there as a youth and stayed six years, and returned before 620 (سار إلى بغداد وهو مراهق ... وقد أقام ببغداد ستة أعوام ... ثم ارتحل إلى بغداد قبل العشرين وست مائة). He also made the Ḥajj in 651 (حج في سنة إحدى وخمسين)."
+  ]
+ },
+ {
+  "id": "mundhiri",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'the Two Sanctuaries' is jargon for a general reader (brief: avoid 'Ḥaramayn'); al-Shām should be plain",
+    "current": "he studied in the Two Sanctuaries, Egypt, al-Shām and al-Jazīrah, and compiled a Muʿjam.",
+    "arabic": "وخلق كثير لقيهم بالحرمين ومصر والشام والجزيرة. وعمل (المعجم) في مجلد ... واختصر (صحيح مسلم) و (سنن أبي داود)",
+    "fix": "he heard from many scholars in Makkah and al-Madīnah, Egypt, Syria and al-Jazīrah (Upper Mesopotamia), compiled a Muʿjam of his teachers, and abridged Ṣaḥīḥ Muslim and Sunan Abī Dāwūd."
+   },
+   {
+    "what": "Death date is reported by his student al-Dimyāṭī; attribution can be kept briefly",
+    "current": "He died on 4 Dhū al-Qaʿdah 656.",
+    "arabic": "قال شيخنا الدمياطي ... ثم قال: توفي في رابع ذي القعدة، سنة ست وخمسين وست مائة",
+    "fix": "He died on 4 Dhū al-Qaʿdah 656, according to his student al-Dimyāṭī."
+   }
+  ],
+  "bio": "Imam, ʿallāmah, ḥāfiẓ and Shaykh al-Islām; of Syrian origin, Egyptian, Shāfiʿī. Born at the start of Shaʿbān 581, he heard from many scholars in Makkah and al-Madīnah, Egypt, Syria and al-Jazīrah (Upper Mesopotamia), compiled a Muʿjam of his teachers, and abridged Ṣaḥīḥ Muslim and Sunan Abī Dāwūd. He died on 4 Dhū al-Qaʿdah 656, according to his student al-Dimyāṭī.",
+  "death_note": null,
+  "places_flags": [
+   "al-Madīnah missing as 'travelled' (جعفر بن محمد بن آموسان، أملى عليه بالمدينة). 'dimashq travelled' is not stated explicitly; Siyar says only al-Shām (الشام), though he heard al-Kindī and the Ibn Qudāmahs, who taught in Damascus."
+  ]
+ },
+ {
+  "id": "ibn-taymiyyah",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'copied Sunan Abī Dāwūd himself' merges two separate actions: he read ḥadīth to the shaykhs himself, and copied Sunan Abī Dāwūd",
+    "current": "copied Sunan Abī Dāwūd himself",
+    "arabic": "وقرأ بنفسه ونسخ سنن أبي داود وحصل الأجزاء ونظر في الرجال والعلل",
+    "fix": "read ḥadīth to his teachers himself, copied Sunan Abī Dāwūd"
+   },
+   {
+    "what": "The weekday of his death and the exact release date are given in the entry",
+    "current": "released in Muḥarram 721",
+    "arabic": "ثم أخرج في عاشوراء سنة 721",
+    "fix": "released on ʿĀshūrāʾ (10 Muḥarram) 721"
+   },
+   {
+    "what": "Weekday of his death omitted",
+    "current": "until he died on the night of 20 Dhū al-Qaʿdah 728",
+    "arabic": "إلى أن مات في ليلة الإثنين العشرين من ذي القعدة سنة 728",
+    "fix": "until he died on the night before Monday 20 Dhū al-Qaʿdah 728"
+   },
+   {
+    "what": "Al-Dhahabī says he recalled the texts and their sources, not only the texts",
+    "current": "or more able to recall the texts",
+    "arabic": "ولا أشد استحضارا للمتون وعزوها منه كأن السنة نصب عينيه",
+    "fix": "or more able to recall the texts and their sources"
+   }
+  ],
+  "bio": "Taqī al-Dīn Abū al-ʿAbbās, of the Ḥanbalī house of Taymiyyah. Born at Ḥarrān on 10 Rabīʿ al-Awwal 661, he was brought to Damascus by his father in 667, heard Ibn ʿAbd al-Dāʾim and others, read ḥadīth to his teachers himself, copied Sunan Abī Dāwūd, studied narrators and defects, and was teaching and giving fatwā while young, outstripping his peers. Opposition began in 698 over his al-Fatwā al-Ḥamawiyyah. When Ghāzān came into al-Shām with the Tatar armies he went out to him and spoke to him forcefully. In 705 his creed was examined in Damascus, where al-ʿAqīdah al-Wāsiṭiyyah was read and debated; he was then summoned to Egypt, imprisoned, moved to Alexandria in 709, and freed by al-Nāṣir, returning to Damascus at the end of 712. Al-Dhahabī says he had never seen anyone quicker to bring the verses bearing on a question or more able to recall the texts and their sources, as if the Sunnah were before his eyes; that he met the conditions of ijtihād; and that his fatwās might reach three hundred volumes or more. He was held in the citadel in 720 over his fatwā on divorce and released on ʿĀshūrāʾ (10 Muḥarram) 721. Imprisoned in the citadel again in Shaʿbān 726 over the question of visiting graves (masʾalat al-ziyārah), he remained there until he died on the night before Monday 20 Dhū al-Qaʿdah 728. The prayer over him was held in the Umayyad Mosque, and the smallest estimate of those at his funeral was fifty thousand.",
+  "death_note": null,
+  "places_flags": [
+   "Damascus 'died' is right, but he died in the citadel there (واعتقل بالقلعة فلم يزل بها إلى أن مات). Cairo: he was held and later lived there (وسكن القاهرة) — 'lived' fine."
+  ]
+ },
+ {
+  "id": "mizzi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'the Two Sanctuaries' is jargon; 'al-Shām' should be plain for a general reader",
+    "current": "he heard ḥadīth in al-Shām, the Two Sanctuaries, Egypt, Aleppo and Alexandria.",
+    "arabic": "وسمع بالشام والحرمين ومصر وحلب والإسكندرية وغيرها",
+    "fix": "he heard ḥadīth in Syria, Makkah and al-Madīnah, Egypt, Aleppo and Alexandria, and later headed the Dār al-Ḥadīth al-Ashrafiyyah in Damascus. Al-Dhahabī said he had seen no one with a better memory in this field."
+   },
+   {
+    "what": "The death account is Ibn Kathīr's (his son-in-law); time of day and burial are omitted",
+    "current": "He died on Saturday 12 Ṣafar 742 while reciting Āyat al-Kursī.",
+    "arabic": "قاله صهره ابن كثير ... مات بين الظهر والعصر من يوم السبت 12 صفر سنة 742 وهو يقرأ آية الكرسي ... دفن بمقابر الصوفية بالقرب من ابن تيمية",
+    "fix": "According to his son-in-law Ibn Kathīr, he died of plague between the noon and afternoon prayers on Saturday 12 Ṣafar 742 while reciting Āyat al-Kursī, and was buried in the Ṣūfī cemetery near Ibn Taymiyyah."
+   }
+  ],
+  "bio": "The ḥāfiẓ, of Aleppan origin. Born in Rabīʿ al-Ākhir 654 at al-Maʿqiliyyah outside Aleppo, he heard ḥadīth in Syria, Makkah and al-Madīnah, Egypt, Aleppo and Alexandria, and later headed the Dār al-Ḥadīth al-Ashrafiyyah in Damascus. Al-Dhahabī said he had seen no one with a better memory in this field. According to his son-in-law Ibn Kathīr, he died of plague between the noon and afternoon prayers on Saturday 12 Ṣafar 742 while reciting Āyat al-Kursī, and was buried in the Ṣūfī cemetery near Ibn Taymiyyah.",
+  "death_note": null,
+  "places_flags": [
+   "Damascus has no died/buried role though he died and was buried there (دفن بمقابر الصوفية). al-Madīnah missing: Siyar/Durar says الحرمين, not only Makkah."
+  ]
+ },
+ {
+  "id": "ibn-abd-al-hadi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Birth variants are 'before it' and 'after it', not other dates; wording vague",
+    "current": "Born in Rajab 705 (other dates also given)",
+    "arabic": "ولد في رجب سنة 705 وقيل قبلها وقيل بعدها",
+    "fix": "Born in Rajab 705 (some say a little before, some after)"
+   },
+   {
+    "what": "Key facts missing for a bio that is only dates: his study with Ibn Taymiyyah, his main work, and al-Dhahabī's/al-Mizzī's praise",
+    "current": "he died on 10 Jumādā al-Ūlā 744 and a vast crowd attended his funeral.",
+    "arabic": "وتردد إلى ابن تيمية ومهر في الحديث والأصول والعربية ... المحرر في الحديث ... قال الذهبي ما اجتمعت به قط إلا واستفدت منه",
+    "fix": "he studied with Ibn Taymiyyah and excelled in ḥadīth, legal theory and Arabic; his works include al-Muḥarrar in ḥadīth. Al-Dhahabī said he never met him without learning something. He died on 10 Jumādā al-Ūlā 744 and a vast crowd attended his funeral."
+   }
+  ],
+  "bio": "Shams al-Dīn, a Ḥanbalī of the Maqdisī house of Ibn Qudāmah, 'one of the brilliant minds'. Born in Rajab 705 (some say a little before, some after), he studied with Ibn Taymiyyah and excelled in ḥadīth, legal theory and Arabic; his works include al-Muḥarrar in ḥadīth. Al-Dhahabī said he never met him without learning something. He died on 10 Jumādā al-Ūlā 744 and a vast crowd attended his funeral.",
+  "death_note": null,
+  "places_flags": [
+   "The entry names no place at all; 'dimashq lived' is inferred (he taught at the Ṣadriyyah and Ḍiyāʾiyyah, both Damascus schools: درس بالصدرية والضيائية)."
+  ]
+ },
+ {
+  "id": "dhahabi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "His main work and his blindness, both stated in the entry, are missing; Siyar is described there as an abridgement of Tārīkh al-Islām",
+    "current": "he studied in Damascus and then travelled to Cairo. He died on the night of 3 Dhū al-Qaʿdah 748.",
+    "arabic": "وجمع تاريخ الإسلام ... واختصر منه مختصرات كثيرة منها العبر وسير النبلاء ... وله الميزان في نقد الرجال ... وكان قد أضر قبل موته بسنوات",
+    "fix": "he studied in Damascus and then travelled to Cairo. He wrote Tārīkh al-Islām, from which he abridged Siyar and other works, and Mīzān al-Iʿtidāl on criticism of narrators. He went blind some years before his death, and died on the night of 3 Dhū al-Qaʿdah 748."
+   }
+  ],
+  "bio": "The ḥāfiẓ and author of Siyar Aʿlām al-Nubalāʾ, of Turkmen origin. Born on 3 Rabīʿ al-Ākhir 673, he studied in Damascus and then travelled to Cairo. He wrote Tārīkh al-Islām, from which he abridged Siyar and other works, and Mīzān al-Iʿtidāl on criticism of narrators. He went blind some years before his death, and died on the night of 3 Dhū al-Qaʿdah 748.",
+  "death_note": null,
+  "places_flags": [
+   "'qahirah travelled' is right (ثم رحل إلى القاهرة). Origin nisbah al-Fāriqī (Mayyāfāriqīn) is not in places (التركماني الأصل الفارقي ثم الدمشقي) — optional."
+  ]
+ },
+ {
+  "id": "ibn-qayyim",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "ibn-muflih",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Missing macron; his chief work al-Furūʿ and his deputy judgeship, both stated, are missing",
+    "current": "Born around 710 (al-Dhahabi said 'some years after 700'; 712 is also given), he heard from ʿĪsā al-Muṭʿim and others. He died in Rajab 763.",
+    "arabic": "وصاهر القاضي جمال الدين المرداوي وناب عنه في الحكم وصنف الفروع في مجلدين أجاد فيه إلى الغاية",
+    "fix": "Born around 710 (al-Dhahabī said 'some years after 700'; 712 is also given), he heard from ʿĪsā al-Muṭʿim and others. He married into the family of the judge Jamāl al-Dīn al-Mardāwī and served as his deputy, and wrote al-Furūʿ in two volumes, whose rare cases impressed the scholars. He died in Rajab 763."
+   }
+  ],
+  "bio": "A Ḥanbalī faqīh who 'excelled in fiqh to the utmost'. Born around 710 (al-Dhahabī said 'some years after 700'; 712 is also given), he heard from ʿĪsā al-Muṭʿim and others. He married into the family of the judge Jamāl al-Dīn al-Mardāwī and served as his deputy, and wrote al-Furūʿ in two volumes, whose rare cases impressed the scholars. He died in Rajab 763.",
+  "death_note": null,
+  "places_flags": [
+   "The entry names no place except the nisbah al-Qāqūnī; 'dimashq lived' is inferred, not stated."
+  ]
+ },
+ {
+  "id": "ibn-kathir",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Bio omits what the entry says he is known for: his Tafsīr and al-Bidāyah wa-al-Nihāyah, his close tie to al-Mizzī (son-in-law) and to Ibn Taymiyyah",
+    "current": "where he heard from al-Mizzī and others.",
+    "arabic": "فجمع التفسير ... وجمع التاريخ الذي سماه البداية والنهاية ... ولازم المزي وقرأ عليه تهذيب الكمال وصاهره على ابنته وأخذ عن ابن تيمية ففتن بحبه وامتحن لسببه",
+    "fix": "where he heard from al-Mizzī and others. He kept close to al-Mizzī, read Tahdhīb al-Kamāl with him and married his daughter, and studied with Ibn Taymiyyah, whom he loved deeply and suffered for. He wrote a Tafsīr and the history al-Bidāyah wa-al-Nihāyah."
+   }
+  ],
+  "bio": "Born in or shortly after 700; his father died in 703 and he was raised in Damascus, where he heard from al-Mizzī and others. He kept close to al-Mizzī, read Tahdhīb al-Kamāl with him and married his daughter, and studied with Ibn Taymiyyah, whom he loved deeply and suffered for. He wrote a Tafsīr and the history al-Bidāyah wa-al-Nihāyah. He lost his sight late in life and died in Shaʿbān 774.",
+  "death_note": null,
+  "places_flags": [
+   "Busrā 'origin' rests on the nisbah al-Baṣrawī (البصروي) — fine."
+  ]
+ },
+ {
+  "id": "shatibi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'chapter of sales' should be the Book of Sales (kitāb al-buyūʿ)",
+    "current": "al-Majālis on the chapter of sales in Ṣaḥīḥ al-Bukhārī",
+    "arabic": "و (المجالس) شرح به كتاب البيوع من صحيح البخاري",
+    "fix": "al-Majālis, a commentary on the Book of Sales in Ṣaḥīḥ al-Bukhārī"
+   },
+   {
+    "what": "Al-Tunbuktī's praise is hedged ('as far as I know') and is about research and verification; title of the commentary omitted",
+    "current": "and a long commentary on the Alfiyyah, of which al-Tunbuktī said nothing equal to it had been written.",
+    "arabic": "و (شرح الألفية) سماه (المقاصد الشافية في شرح خلاصة الكافية) خمسة مجلدات ضخام ... قال التنبكتي: لم يؤلف عليها ... مثله، بحثا وتحقيقا، فيما أعلم",
+    "fix": "and al-Maqāṣid al-Shāfiyah, a five-volume commentary on Ibn Mālik's Alfiyyah, of which al-Tunbuktī said that, as far as he knew, nothing equal to it in research and precision had been written on it. He died in 790."
+   }
+  ],
+  "bio": "Uṣūlī and ḥāfiẓ of Gharnāṭah and one of the Mālikī imams. His works include al-Muwāfaqāt in the principles of fiqh, al-Iʿtiṣām, al-Majālis, a commentary on the Book of Sales in Ṣaḥīḥ al-Bukhārī, and al-Maqāṣid al-Shāfiyah, a five-volume commentary on Ibn Mālik's Alfiyyah, of which al-Tunbuktī said that, as far as he knew, nothing equal to it in research and precision had been written on it. He died in 790.",
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "ibn-rajab",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Bio omits his works, which the entry lists; one sentence added",
+    "current": "he came to Damascus with his father and heard ḥadīth there and in Egypt. He died in Rajab 795.",
+    "arabic": "وصنف شرح الترمذى وقطعة من البخارى وذيل الطبقات للحنابلة واللطائف فى وظائف الأيام ... والقواعد الفقهية أجاد فيه",
+    "fix": "he came to Damascus with his father and heard ḥadīth there and in Egypt. He wrote a commentary on al-Tirmidhī and part of one on al-Bukhārī, a continuation of the biographies of the Ḥanbalīs, Laṭāʾif al-Maʿārif and al-Qawāʿid in fiqh. He died in Rajab 795."
+   }
+  ],
+  "bio": "Shaykh, muḥaddith and ḥāfiẓ, a Ḥanbalī. Born in Baghdad in Rabīʿ al-Awwal 706, he came to Damascus with his father and heard ḥadīth there and in Egypt. He wrote a commentary on al-Tirmidhī and part of one on al-Bukhārī, a continuation of the biographies of the Ḥanbalīs, Laṭāʾif al-Maʿārif and al-Qawāʿid in fiqh. He died in Rajab 795.",
+  "death_note": "Al-Durar says he died in Rajab 795, and reports ('it is said') that days before, he had a gravedigger dig him a grave, lay down in it, approved it, and was buried in it.",
+  "places_flags": [
+   "No died/buried place is named in the entry; Damascus is implied only."
+  ]
+ },
+ {
+  "id": "hajjawi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Attribution dropped: the statements about the leadership of the Ḥanbalīs and his teaching posts are quoted by al-Ghazzī from his teacher's father, not stated as plain fact",
+    "current": "Imam and muftī of the Ḥanbalīs, to whom the leadership of the Ḥanbalī scholars and the giving of fatwā passed. He taught the Ḥanbalīs at the school of Shaykh Abū ʿUmar and taught in the Umayyad Mosque;",
+    "arabic": "قال والد شيخنا: كان رجلا عالما عاملا متقشفا. انتهت إليه مشيخة السادة الحنابلة والفتوى، وكان بيده تدريس الحنابلة بمدرسة ... الشيخ أبي عمر، وتدريس في الجامع الأموي",
+    "fix": "Imam and muftī of the Ḥanbalīs. The father of al-Ghazzī's teacher described him as a scholar who practised what he knew and lived austerely, to whom the leadership of the Ḥanbalī scholars and the giving of fatwā passed, and who held the Ḥanbalī teaching post at the school of Shaykh Abū ʿUmar and a lesson in the Umayyad Mosque;"
+   }
+  ],
+  "bio": "Imam and muftī of the Ḥanbalīs. The father of al-Ghazzī's teacher described him as a scholar who practised what he knew and lived austerely, to whom the leadership of the Ḥanbalī scholars and the giving of fatwā passed, and who held the Ḥanbalī teaching post at the school of Shaykh Abū ʿUmar and a lesson in the Umayyad Mosque; judges and later muftīs of the Ḥanbalīs studied with him. He wrote al-Iqnāʿ, gathering the school, which al-Ghazzī calls the mainstay of the Ḥanbalīs of Damascus in his day. His funeral was attended by the leading men of the city.",
+  "death_note": null,
+  "places_flags": [
+   "Burial is on the slope of Qāsiyūn (ودفن بسفح قاسيون), just outside Damascus — 'dimashq buried' acceptable. Place of death is not stated."
+  ]
+ },
+ {
+  "id": "buhuti",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The title al-Rawḍ al-Murbiʿ is not in the entry (it says only 'a commentary on Zād al-Mustaqniʿ'); the entry also lists a commentary on Ibn ʿAbd al-Hādī's al-Mufradāt. Also: the entry says he took most from al-Shāmī",
+    "current": "He studied with Yūsuf al-Buhūtī, ʿAbd al-Raḥmān al-Buhūtī and Muḥammad al-Shāmī. His works include commentaries on al-Iqnāʿ, on Muntahā al-Irādāt and on al-Ḥajjāwī's Zād al-Mustaqniʿ (al-Rawḍ al-Murbiʿ).",
+    "arabic": "والشيخ محمد الشامى المردارى وأكثر أخذه عنه ... وشرح زاد المستنقع للحجاوى وشرح المفردات",
+    "fix": "He studied with Yūsuf al-Buhūtī, ʿAbd al-Raḥmān al-Buhūtī and, above all, Muḥammad al-Shāmī al-Mardāwī. His works include commentaries on al-Iqnāʿ, on Muntahā al-Irādāt, on al-Ḥajjāwī's Zād al-Mustaqniʿ and on Ibn ʿAbd al-Hādī's al-Mufradāt."
+   }
+  ],
+  "bio": "Shaykh of the Ḥanbalīs in Egypt and the last of their great scholars there; people travelled to him from distant lands to take the school of Imam Aḥmad, for he stood alone in fiqh in his time. He studied with Yūsuf al-Buhūtī, ʿAbd al-Raḥmān al-Buhūtī and, above all, Muḥammad al-Shāmī al-Mardāwī. His works include commentaries on al-Iqnāʿ, on Muntahā al-Irādāt, on al-Ḥajjāwī's Zād al-Mustaqniʿ and on Ibn ʿAbd al-Hādī's al-Mufradāt. Generous to his students, he distributed the charity brought to him among them and took none of it.",
+  "death_note": "Died in the forenoon of Friday, 10 Rabīʿ al-Thānī 1051, in Egypt (Miṣr, i.e. Cairo), and buried in the cemetery of the Mujāwirīn.",
+  "places_flags": []
+ },
+ {
+  "id": "abd-al-baqi-bali",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'al-atharī' left untranslated",
+    "current": "described by al-Muḥibbī as al-atharī,",
+    "arabic": "المحدث المقري الأثري",
+    "fix": "described by al-Muḥibbī as an atharī (a follower of the transmitted reports),"
+   },
+   {
+    "what": "Only the Makkan scholars are said to have given ijāzah; from the scholars of al-Madīnah and Jerusalem he 'took' (learned)",
+    "current": "receiving ijāzahs in Makkah and from the scholars of al-Madīnah and Jerusalem",
+    "arabic": "وأجازه علماء مكة ... وأخذ عن أهل المدينة ... وكذلك عن علماء بيت المقدس",
+    "fix": "receiving ijāzahs from scholars of Makkah and learning from those of al-Madīnah and Jerusalem"
+   },
+   {
+    "what": "'in full' applies only to al-Bukhārī in the entry",
+    "current": "reading Ṣaḥīḥ al-Bukhārī and Muslim in full",
+    "arabic": "وقرأ صحيح البخاري بتمامه ومسلم",
+    "fix": "reading the whole of Ṣaḥīḥ al-Bukhārī, and Ṣaḥīḥ Muslim"
+   },
+   {
+    "what": "Unsure: the entry says 'Manṣūr and Marʿī al-Buhūtīs' (الشيخ منصور والشيخ مرعي البهوتيين); 'al-Karmī' is the scholar's known nisbah but is not in the text. Left as is.",
+    "current": "Marʿī al-Karmī",
+    "arabic": "وأخذ الفقه عن الشيخ منصور والشيخ مرعي البهوتيين",
+    "fix": "Marʿī al-Karmī"
+   }
+  ],
+  "bio": "Ḥanbalī muḥaddith and Qurʾān reciter of Damascus, described by al-Muḥibbī as an atharī (a follower of the transmitted reports), known as Ibn al-Badr and Ibn Faqīh Fuṣṣah. Born at Baʿlabakk in 1005, he studied fiqh in Damascus, then in Egypt in 1029 with Manṣūr al-Buhūtī and Marʿī al-Karmī among others, and made the Ḥajj in 1036, receiving ijāzahs from scholars of Makkah and learning from those of al-Madīnah and Jerusalem. From 1041 he taught in the Umayyad Mosque, reading the whole of Ṣaḥīḥ al-Bukhārī, and Ṣaḥīḥ Muslim; he was shaykh of the Qurʾān readers in Damascus, and his son Abū al-Mawāhib was among his students.",
+  "death_note": null,
+  "places_flags": [
+   "Jerusalem: al-ʿAlamī gave him an ijāzah there and he learned from its scholars (أجازه الشيخ العلمي المذكور في القدس) — 'travelled' plausible but the entry doesn't say he went there in person explicitly."
+  ]
+ },
+ {
+  "id": "abu-al-mawahib",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": [
+   "al-Madīnah missing from places though the bio and entry say he studied with scholars of both Makkah and al-Madīnah (من دمشق ومصر والحرمين)."
+  ]
+ },
+ {
+  "id": "taghlibi",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "hayat-sindi",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "'moved to Arabia' is vaguer than the entry, which says he emigrated to the two holy cities (Makkah and al-Madīnah)",
+    "current": "then moved to Arabia and settled in al-Madīnah",
+    "arabic": "ثم هاجر إلى الحرمين الشريفين وتوطن المدينة المنورة",
+    "fix": "then emigrated to Makkah and al-Madīnah and settled in al-Madīnah"
+   },
+   {
+    "what": "Mosque attendance: the entry says he kept to the congregational prayers in the first row",
+    "current": "He prayed in the first row of the Prophet's Mosque",
+    "arabic": "مثابرا على أداء الجماعات في الصف الأول من المسجد النبوي",
+    "fix": "He never missed the congregational prayers in the first row of the Prophet's Mosque"
+   }
+  ],
+  "bio": "Muḥaddith of al-Madīnah, described by al-Murādī as the bearer of the banner of the Sunnah in the city of the Prophet. Born in a village of Sind, he studied in Tattah, then emigrated to Makkah and al-Madīnah and settled in al-Madīnah, where he kept Abū al-Ḥasan al-Sindī and sat in his place for twenty-four years after his death. He never missed the congregational prayers in the first row of the Prophet's Mosque, kept to himself outside his lessons, and wrote a two-volume commentary on al-Mundhirī's al-Targhīb wa-al-Tarhīb and a short commentary on al-Nawawī's Forty.",
+  "death_note": "Died on the night of the last Wednesday of Ṣafar 1163, the 26th, and buried in al-Baqīʿ.",
+  "places_flags": [
+   "Tattah: the text reads تستر قاعدة بلاد السند ('the capital of Sind'), a corruption of Tattah — the identification is reasonable; role should be 'studied' rather than 'lived' if that role exists. Makkah not listed though he emigrated to الحرمين."
+  ]
+ },
+ {
+  "id": "sanani",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Bio gives no description at all of who he was; the entry calls him al-Amīr, a great imam, absolute mujtahid and author of many works",
+    "current": "Born on the night of mid-Jumādā al-Ākhirah 1099 at Kaḥlān,",
+    "arabic": "المعروف بالأمير الإمام الكبير المجتهد المطلق صاحب التصانيف ولد ليلة الجمعة نصف جمادى الآخرة سنة 1099",
+    "fix": "Known as al-Amīr; al-Shawkānī calls him a great imam, an absolute mujtahid and the author of many works. Born on the night before Friday, mid-Jumādā al-Ākhirah 1099, at Kaḥlān,"
+   },
+   {
+    "what": "The entry says he read ḥadīth with the scholars of Makkah and al-Madīnah, became the leading scholar of Ṣanʿāʾ, held to the evidence against taqlīd, and suffered repeated trials",
+    "current": "then travelled to Makkah to read ḥadīth. He died in 1182.",
+    "arabic": "ورحل إلى مكة وقرأ الحديث على أكابر علمائها وعلماء المدينة ... وتفرد برئاسة العلم في صنعاء وتظهر بالاجتهاد وعمل بالأدلة ونفر عن التقليد ... وجرت له مع أهل عصره خطوب ومحن",
+    "fix": "then travelled to Makkah and read ḥadīth with the leading scholars there and of al-Madīnah. He became the foremost scholar of Ṣanʿāʾ, openly practised ijtihād, acted on the evidence and turned away from taqlīd, and suffered repeated trials from his contemporaries, including imprisonment. He died in 1182."
+   }
+  ],
+  "bio": "Known as al-Amīr; al-Shawkānī calls him a great imam, an absolute mujtahid and the author of many works. Born on the night before Friday, mid-Jumādā al-Ākhirah 1099, at Kaḥlān, he moved with his father to Ṣanʿāʾ in 1107 and studied with its scholars, then travelled to Makkah and read ḥadīth with the leading scholars there and of al-Madīnah. He became the foremost scholar of Ṣanʿāʾ, openly practised ijtihād, acted on the evidence and turned away from taqlīd, and suffered repeated trials from his contemporaries, including imprisonment. He died in 1182.",
+  "death_note": null,
+  "places_flags": [
+   "Place of death is not given in the entry (وتوفي رحمه الله سنة 1182). al-Madīnah: he read with its scholars (وعلماء المدينة), not clearly in person."
+  ]
+ },
+ {
+  "id": "shawkani",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "The source file (ent_shawkani.txt) is al-Aʿlām's entry, not al-Badr al-Ṭāliʿ as source.citation says; the birth day '28 Dhū al-Qaʿdah' and the 'autobiographical entry' claim cannot be confirmed from it. Unsure — kept but flagged; check against al-Badr al-Ṭāliʿ 2/214 or adjust the citation",
+    "current": "He was born at Hijrat Shawkān on 28 Dhū al-Qaʿdah 1173 and raised in Ṣanʿāʾ, according to his autobiographical entry in al-Badr al-Ṭāliʿ.",
+    "arabic": "ولد بهجرة شوكان (من بلاد خولان، باليمن) ونشأ بصنعاء",
+    "fix": "He was born at Hijrat Shawkān in the Khawlān country of Yemen on 28 Dhū al-Qaʿdah 1173 and raised in Ṣanʿāʾ, according to his autobiographical entry in al-Badr al-Ṭāliʿ."
+   },
+   {
+    "what": "His works, the main thing al-Aʿlām records, are missing",
+    "current": "He held taqlīd to be forbidden.",
+    "arabic": "وكان يرى تحريم التقليد. له 114 مؤلفا، منها (نيل الأوطار ...) و (فتح القدير) في التفسير ... و (إرشاد الفحول) في أصول الفقه",
+    "fix": "He held taqlīd to be forbidden. He wrote 114 works, among them Nayl al-Awṭār, the tafsīr Fatḥ al-Qadīr, Irshād al-Fuḥūl in legal theory, and the biographical dictionary al-Badr al-Ṭāliʿ."
+   }
+  ],
+  "bio": "A mujtahid faqīh and one of the great scholars of Yemen. He was born at Hijrat Shawkān in the Khawlān country of Yemen on 28 Dhū al-Qaʿdah 1173 and raised in Ṣanʿāʾ, according to his autobiographical entry in al-Badr al-Ṭāliʿ. He became judge of Ṣanʿāʾ in 1229 and died in that office in 1250 (al-Aʿlām). He held taqlīd to be forbidden. He wrote 114 works, among them Nayl al-Awṭār, the tafsīr Fatḥ al-Qadīr, Irshād al-Fuḥūl in legal theory, and the biographical dictionary al-Badr al-Ṭāliʿ.",
+  "death_note": null,
+  "places_flags": [
+   "Source mismatch: source.citation names al-Badr al-Ṭāliʿ 2/214, but ent_shawkani.txt is al-Aʿlām. 'sana died' is supported (ومات حاكما بها)."
+  ]
+ },
+ {
+  "id": "siddiq",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Languages: al-Ziriklī says Arabic, Persian and Hindustani (Urdu); 'ruling Begum' is fine but he went to Bhopal for a livelihood and became wealthy; also his titled rank is omitted",
+    "current": "Born and raised in Qannawj in India, he studied in Delhi and then went to Bhopal, where he settled, married the ruling Begum and became a minister. He wrote over sixty works in Arabic and Persian.",
+    "arabic": "وسافر إلى بهوپال طلبا للمعيشة ... وتزوج بملكة بهويال، ولقب بنواب ... له نيف وستون مصنفا بالعربية والفارسية والهندسية",
+    "fix": "Born and raised in Qannawj in India, he studied in Delhi and then went to Bhopal to earn a living, where he settled, grew wealthy, became a minister, married the ruling Begum and was given the title Nawwāb. He wrote over sixty works in Arabic, Persian and Urdu, among them the tafsīr Fatḥ al-Bayān and al-Rawḍah al-Nadiyyah."
+   }
+  ],
+  "bio": "Born and raised in Qannawj in India, he studied in Delhi and then went to Bhopal to earn a living, where he settled, grew wealthy, became a minister, married the ruling Begum and was given the title Nawwāb. He wrote over sixty works in Arabic, Persian and Urdu, among them the tafsīr Fatḥ al-Bayān and al-Rawḍah al-Nadiyyah.",
+  "death_note": null,
+  "places_flags": [
+   "dihli role 'travelled' — the entry says he studied there (وتعلم في دهلي); fine. Place of death not stated in the entry."
+  ]
+ },
+ {
+  "id": "azimabadi",
+  "status": "ok",
+  "issues": [],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "sadi",
+  "status": "ok",
+  "issues": [
+   {
+    "what": "Unsure, no change made: al-Aʿlām's text has 'Taysīr al-Karīm al-Mannān', apparently a slip for the known title Taysīr al-Karīm al-Raḥmān, which the bio uses",
+    "current": "Taysīr al-Karīm al-Raḥmān",
+    "arabic": "(تيسير الكريم المنان في تفسير القرآن)",
+    "fix": "Taysīr al-Karīm al-Raḥmān"
+   }
+  ],
+  "death_note": null,
+  "places_flags": []
+ },
+ {
+  "id": "shakir",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "His last post and his main works, which al-Ziriklī singles out, are missing",
+    "current": "and served as a judge until 1951.",
+    "arabic": "ثم كان قاضيا الى سنة 1951 ورئيسا للمحكمة الشرعية العليا ... أعظم أعماله شرح (مسند الإمام أحمد) ... و (عمدة التفسير) في اختصار تفسير ابن كثير",
+    "fix": "and served as a judge until 1951, finally as head of the Supreme Sharīʿah Court, then gave himself to writing. His greatest work is his edition and commentary of the Musnad of Imam Aḥmad; he also wrote ʿUmdat al-Tafsīr, an abridgement of Ibn Kathīr's tafsīr."
+   }
+  ],
+  "bio": "An Egyptian scholar of ḥadīth and tafsīr, born and died in Cairo; his father named him 'Aḥmad Shams al-Aʾimmah Abū al-Ashbāl'. He was educated in Sudan, Alexandria and al-Azhar, and served as a judge until 1951, finally as head of the Supreme Sharīʿah Court, then gave himself to writing. His greatest work is his edition and commentary of the Musnad of Imam Aḥmad; he also wrote ʿUmdat al-Tafsīr, an abridgement of Ibn Kathīr's tafsīr.",
+  "death_note": null,
+  "places_flags": [
+   "Sudan role 'travelled': he lived and studied there with his father (فأدخله في كلية غوردون) — 'lived' would be more exact."
+  ]
+ },
+ {
+  "id": "ibn-ibrahim",
+  "status": "fix",
+  "issues": [
+   {
+    "what": "Spelling: keep the atlas style 'al-Madīnah'; posts given as headships ('head of the judges', 'president of the Islamic University')",
+    "current": "and led the judiciary and the Islamic University of Madinah.",
+    "arabic": "وعين مفتيا للمملكة، ثم رئيسا للقضاة. فرئيسا للجامعة الإسلامية في المدينة المنورة",
+    "fix": "and later became head of the judges and president of the Islamic University of al-Madīnah."
+   }
+  ],
+  "bio": "Ḥanbalī faqīh and the first Muftī of Saudi Arabia. Born and died in al-Riyāḍ, he lost his sight at eleven, memorised the Qurʾān and many texts, and later became head of the judges and president of the Islamic University of al-Madīnah.",
+  "death_note": null,
+  "places_flags": []
+ }
+]
