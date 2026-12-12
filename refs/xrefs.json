@@ -1,0 +1,529 @@
+{
+ "ibn-musayyib": {
+  "tabaqat": "5/89",
+  "tahdhib": "11/66",
+  "tarikh_islam": "6/371",
+  "wafayat": "2/375"
+ },
+ "ubayd-allah-ibn-abd-allah": {
+  "tabaqat": "5/193",
+  "bidayah": "12/637",
+  "wafayat": "3/115"
+ },
+ "nakhai": {
+  "tabaqat": "6/279",
+  "tahdhib": "2/233",
+  "bidayah": "12/554",
+  "wafayat": "1/25"
+ },
+ "sulayman-ibn-yasar": {
+  "tabaqat": "5/132",
+  "tahdhib": "12/100",
+  "wafayat": "2/399",
+  "bidayah": "13/23",
+  "shadharat": "2/43"
+ },
+ "ata": {
+  "tabaqat": "6/20",
+  "tahdhib": "20/69",
+  "wafayat": "3/261",
+  "bidayah": "13/69",
+  "shadharat": "2/69"
+ },
+ "zuhri": {
+  "tabaqat": "5/348",
+  "tahdhib": "26/419",
+  "wafayat": "4/177",
+  "bidayah": "13/132"
+ },
+ "abu-hanifah": {
+  "tabaqat": "6/348",
+  "tahdhib": "29/417",
+  "wafayat": "5/405",
+  "bidayah": "13/415",
+  "shadharat": "2/229"
+ },
+ "qattan": {
+  "tabaqat": "7/215",
+  "tarikh_baghdad": "16/203",
+  "shadharat": "2/468",
+  "tarikh_islam": "13/463",
+  "tahdhib": "31/329"
+ },
+ "ibn-madini": {
+  "tabaqat": "7/224",
+  "tahdhib": "21/5",
+  "tarikh_baghdad": "13/421",
+  "shadharat": "3/159",
+  "tarikh_islam": "17/276"
+ },
+ "abu-bakr-ibn-abd-al-rahman": {
+  "tabaqat": "5/159",
+  "tahdhib": "33/112",
+  "wafayat": "1/282"
+ },
+ "ibn-sirin": {
+  "tabaqat": "7/143",
+  "tahdhib": "25/344",
+  "tarikh_baghdad": "3/283",
+  "wafayat": "4/181",
+  "shadharat": "2/52"
+ },
+ "thawri": {
+  "tabaqat": "6/350",
+  "tahdhib": "11/154",
+  "tarikh_baghdad": "10/219",
+  "wafayat": "2/386"
+ },
+ "malik": {
+  "tabaqat": "5/465",
+  "tahdhib": "27/91",
+  "wafayat": "4/135",
+  "shadharat": "2/350"
+ },
+ "ibn-uyaynah": {
+  "tabaqat": "6/41",
+  "tahdhib": "11/177",
+  "tarikh_baghdad": "10/244",
+  "wafayat": "2/391",
+  "shadharat": "2/466"
+ },
+ "yahya-laythi": {
+  "wafayat": "6/143",
+  "shadharat": "3/160"
+ },
+ "urwah": {
+  "tabaqat": "5/136",
+  "tahdhib": "20/11",
+  "tarikh_islam": "6/424",
+  "wafayat": "3/255"
+ },
+ "shabi": {
+  "tabaqat": "6/259",
+  "tahdhib": "14/28",
+  "tarikh_baghdad": "14/143",
+  "tarikh_islam": "7/124",
+  "shadharat": "2/24",
+  "wafayat": "3/12"
+ },
+ "mujahid": {
+  "tabaqat": "6/19",
+  "tahdhib": "27/228",
+  "tarikh_islam": "7/235",
+  "shadharat": "2/19"
+ },
+ "qasim-ibn-muhammad": {
+  "tabaqat": "5/142",
+  "tahdhib": "23/427",
+  "tarikh_islam": "7/217",
+  "shadharat": "2/44",
+  "wafayat": "4/59"
+ },
+ "hammad-zayd": {
+  "tabaqat": "7/210",
+  "tahdhib": "7/239"
+ },
+ "ibn-mubarak": {
+  "tabaqat": "7/263",
+  "tahdhib": "16/5",
+  "tarikh_baghdad": "11/388",
+  "shadharat": "2/361",
+  "wafayat": "3/32"
+ },
+ "waki": {
+  "tabaqat": "6/365",
+  "tahdhib": "30/462",
+  "tarikh_baghdad": "15/647",
+  "shadharat": "2/458"
+ },
+ "ibn-mahdi": {
+  "tabaqat": "7/218",
+  "tahdhib": "17/430",
+  "tarikh_baghdad": "11/512",
+  "shadharat": "2/467"
+ },
+ "abu-ubayd": {
+  "tabaqat": "7/253",
+  "tahdhib": "23/354",
+  "tarikh_baghdad": "14/392",
+  "tarikh_islam": "16/320",
+  "shadharat": "3/111",
+  "wafayat": "4/60"
+ },
+ "awzai": {
+  "tahdhib": "17/307",
+  "wafayat": "3/127",
+  "bidayah": "13/443",
+  "shadharat": "2/256",
+  "tabaqat": "7/339"
+ },
+ "shafii": {
+  "tahdhib": "24/355",
+  "tarikh_baghdad": "2/392",
+  "wafayat": "4/163",
+  "bidayah": "14/132",
+  "shadharat": "3/19"
+ },
+ "ishaq": {
+  "tahdhib": "2/373",
+  "tarikh_baghdad": "7/362",
+  "shadharat": "3/172",
+  "wafayat": "1/199"
+ },
+ "muslim": {
+  "tahdhib": "27/499",
+  "wafayat": "5/194",
+  "shadharat": "3/270"
+ },
+ "abd-al-razzaq": {
+  "tahdhib": "18/52",
+  "wafayat": "3/216",
+  "shadharat": "3/55"
+ },
+ "humaydi": {
+  "tahdhib": "14/512",
+  "shadharat": "3/92"
+ },
+ "kharijah": {
+  "tahdhib": "8/8",
+  "wafayat": "2/223",
+  "tarikh_islam": "6/342"
+ },
+ "hasan-basri": {
+  "tahdhib": "6/95",
+  "wafayat": "2/69",
+  "shadharat": "2/48"
+ },
+ "ibn-main": {
+  "tahdhib": "31/543",
+  "tarikh_baghdad": "16/263",
+  "wafayat": "6/139",
+  "tarikh_islam": "17/404",
+  "shadharat": "3/155"
+ },
+ "ibn-majah": {
+  "tahdhib": "27/40",
+  "wafayat": "4/279",
+  "shadharat": "3/308"
+ },
+ "tawus": {
+  "tahdhib": "13/357",
+  "shadharat": "2/40",
+  "wafayat": "2/509"
+ },
+ "ayyub": {
+  "tahdhib": "3/457",
+  "shadharat": "2/135"
+ },
+ "ibn-abi-shaybah": {
+  "tahdhib": "16/34",
+  "tarikh_baghdad": "11/259",
+  "shadharat": "3/165"
+ },
+ "ahmad": {
+  "tahdhib": "1/437",
+  "tarikh_baghdad": "6/90",
+  "shadharat": "3/185",
+  "wafayat": "1/63"
+ },
+ "darimi": {
+  "tahdhib": "15/210",
+  "tarikh_baghdad": "11/209",
+  "shadharat": "3/245"
+ },
+ "bukhari": {
+  "tahdhib": "24/430",
+  "tarikh_baghdad": "2/322",
+  "shadharat": "3/252",
+  "wafayat": "4/188"
+ },
+ "abu-zurah": {
+  "tahdhib": "19/89",
+  "tarikh_baghdad": "12/33",
+  "shadharat": "3/278"
+ },
+ "abu-hatim": {
+  "tahdhib": "24/381",
+  "tarikh_baghdad": "2/414",
+  "shadharat": "3/321"
+ },
+ "nasai": {
+  "tahdhib": "1/328",
+  "shadharat": "4/15",
+  "wafayat": "1/77"
+ },
+ "shubah": {
+  "tarikh_baghdad": "10/353",
+  "wafayat": "2/469",
+  "shadharat": "2/269",
+  "tahdhib": "12/479"
+ },
+ "marwazi": {
+  "tarikh_baghdad": "4/508",
+  "shadharat": "3/397"
+ },
+ "ajurri": {
+  "wafayat": "4/292",
+  "bidayah": "15/330"
+ },
+ "ibn-battah": {
+  "tarikh_baghdad": "12/100",
+  "bidayah": "15/473",
+  "shadharat": "4/463"
+ },
+ "abu-dawud": {
+  "tarikh_baghdad": "10/75",
+  "wafayat": "2/404",
+  "shadharat": "3/313",
+  "tahdhib": "11/355"
+ },
+ "tabari": {
+  "tarikh_baghdad": "2/548",
+  "wafayat": "4/191",
+  "shadharat": "4/53"
+ },
+ "tahawi": {
+  "wafayat": "1/71",
+  "shadharat": "4/105",
+  "bidayah": "15/71"
+ },
+ "daraqutni": {
+  "tarikh_baghdad": "13/487",
+  "wafayat": "3/297",
+  "bidayah": "15/459"
+ },
+ "ibn-qutaybah": {
+  "tarikh_baghdad": "11/411",
+  "wafayat": "3/42",
+  "shadharat": "3/318"
+ },
+ "khallal": {
+  "tarikh_baghdad": "6/300",
+  "shadharat": "4/55"
+ },
+ "talamanki": {
+  "shadharat": "5/147"
+ },
+ "lalakai": {
+  "tarikh_baghdad": "16/108",
+  "shadharat": "5/92"
+ },
+ "tirmidhi": {
+  "wafayat": "4/278",
+  "shadharat": "3/327"
+ },
+ "khatib": {
+  "wafayat": "1/92",
+  "bidayah": "16/27",
+  "shadharat": "5/262"
+ },
+ "baghawi": {
+  "wafayat": "2/136",
+  "bidayah": "16/262",
+  "shadharat": "6/79"
+ },
+ "silafi": {
+  "wafayat": "1/105",
+  "bidayah": "16/548",
+  "shadharat": "6/420"
+ },
+ "ibn-salah": {
+  "wafayat": "3/243",
+  "bidayah": "17/281"
+ },
+ "ibn-hazm": {
+  "wafayat": "3/325",
+  "bidayah": "15/795",
+  "shadharat": "5/239"
+ },
+ "bayhaqi": {
+  "wafayat": "1/75",
+  "bidayah": "16/9"
+ },
+ "qadi-iyad": {
+  "wafayat": "3/483",
+  "bidayah": "16/352",
+  "shadharat": "6/226"
+ },
+ "tabarani": {
+  "wafayat": "2/407",
+  "shadharat": "4/310",
+  "bidayah": "15/331"
+ },
+ "ibn-faradi": {
+  "wafayat": "3/105",
+  "shadharat": "5/20"
+ },
+ "jayyani": {
+  "wafayat": "2/180",
+  "shadharat": "5/420"
+ },
+ "ibn-bashkuwal": {
+  "wafayat": "2/240",
+  "shadharat": "6/430"
+ },
+ "ibn-abi-asim": {
+  "tarikh_islam": "21/75",
+  "bidayah": "14/692",
+  "shadharat": "3/364"
+ },
+ "barbahari": {
+  "shadharat": "4/158"
+ },
+ "ibn-ayman": {
+  "shadharat": "4/172"
+ },
+ "ismaili": {
+  "tarikh_islam": "26/489",
+  "bidayah": "15/405",
+  "shadharat": "4/379"
+ },
+ "ibn-sukkarah": {
+  "tarikh_islam": "35/367"
+ },
+ "ibn-al-arabi": {
+  "tarikh_islam": "37/159",
+  "wafayat": "4/296"
+ },
+ "ibn-qudamah": {
+  "bidayah": "17/117",
+  "shadharat": "7/155"
+ },
+ "baqi": {
+  "shadharat": "3/318"
+ },
+ "uthman-darimi": {
+  "shadharat": "3/330"
+ },
+ "ibn-hibban": {
+  "tarikh_islam": "26/112",
+  "shadharat": "4/285"
+ },
+ "asili": {
+  "shadharat": "4/493"
+ },
+ "ibn-mandah": {
+  "shadharat": "4/504"
+ },
+ "harawi": {
+  "shadharat": "5/349",
+  "bidayah": "16/112"
+ },
+ "diya": {
+  "shadharat": "7/387"
+ },
+ "ibn-khuzaymah": {
+  "shadharat": "4/57",
+  "bidayah": "15/9"
+ },
+ "qiwam-al-sunnah": {
+  "bidayah": "16/328",
+  "shadharat": "6/174"
+ },
+ "ibn-al-jawzi": {
+  "bidayah": "16/706",
+  "shadharat": "6/537",
+  "wafayat": "3/140"
+ },
+ "layth": {
+  "shadharat": "2/339",
+  "wafayat": "4/127",
+  "tahdhib": "24/255"
+ },
+ "ibn-jabbab": {
+  "shadharat": "4/113"
+ },
+ "ibn-al-mundhir": {
+  "shadharat": "4/89"
+ },
+ "qasim-asbagh": {
+  "shadharat": "4/220"
+ },
+ "ibn-abi-zamanin": {
+  "shadharat": "4/521"
+ },
+ "abu-nasr-sijzi": {
+  "shadharat": "5/194"
+ },
+ "dani": {
+  "shadharat": "5/195"
+ },
+ "sabuni": {
+  "shadharat": "5/212"
+ },
+ "ibn-abd-al-barr": {
+  "shadharat": "5/266",
+  "wafayat": "7/66"
+ },
+ "abd-al-rahman-ibn-mandah": {
+  "shadharat": "5/303"
+ },
+ "abd-al-qadir": {
+  "shadharat": "6/330"
+ },
+ "abd-al-haqq": {
+  "shadharat": "6/444"
+ },
+ "abd-al-ghani": {
+  "shadharat": "6/561"
+ },
+ "mundhiri": {
+  "shadharat": "7/479",
+  "bidayah": "17/378"
+ },
+ "ibn-taymiyyah": {
+  "shadharat": "8/142",
+  "bidayah": "18/295"
+ },
+ "mizzi": {
+  "shadharat": "8/236"
+ },
+ "ibn-abd-al-hadi": {
+  "shadharat": "8/245",
+  "bidayah": "18/466"
+ },
+ "ibn-qayyim": {
+  "shadharat": "8/287",
+  "bidayah": "18/523"
+ },
+ "ibn-muflih": {
+  "shadharat": "8/340"
+ },
+ "ibn-kathir": {
+  "shadharat": "8/397"
+ },
+ "hajjawi": {
+  "shadharat": "9/173"
+ },
+ "nawawi": {
+  "shadharat": "7/618"
+ },
+ "ibn-hajar": {
+  "shadharat": "9/395"
+ },
+ "suyuti": {
+  "shadharat": "10/74"
+ },
+ "hammad-salamah": {
+  "shadharat": "2/296"
+ },
+ "qurtubi": {
+  "shadharat": "7/584"
+ },
+ "sahnun": {
+  "shadharat": "3/182",
+  "wafayat": "3/180"
+ },
+ "ibn-waddah": {
+  "shadharat": "3/362"
+ },
+ "ibn-abi-hatim": {
+  "shadharat": "4/139"
+ },
+ "abu-yala": {
+  "tarikh_baghdad": "3/55"
+ },
+ "dhahabi": {
+  "bidayah": "18/500"
+ }
+}

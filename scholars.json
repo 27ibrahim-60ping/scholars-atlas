@@ -39,7 +39,13 @@
   },
   "verification": "verified",
   "evidence_ar": "ي عبد الحكيم بن عبد الله بن أبي فروة: شهدت سعيد بن المسيب يوم مات سنة أربع وتسعين، فرأيت قبره قد",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/89",
+   "wafayat": "2/375",
+   "tahdhib": "11/66",
+   "tarikh_islam": "6/371"
+  }
  },
  {
   "id": "urwah",
@@ -81,7 +87,13 @@
   },
   "verification": "verified",
   "evidence_ar": "وتسعين. وقال الهيثم، والواقدي، وأبو عبيد، ويحيى بن معين، والفلاس: سنة أربع وتسعين. وقال يحيى بن",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/136",
+   "wafayat": "3/255",
+   "tahdhib": "20/11",
+   "tarikh_islam": "6/424"
+  }
  },
  {
   "id": "abu-bakr-ibn-abd-al-rahman",
@@ -123,7 +135,12 @@
   },
   "verification": "verified",
   "evidence_ar": "فما علمت أن الشمس غربت حتى مات، وذلك في سنة أربع وتسعين، بالمدينة",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/159",
+   "wafayat": "1/282",
+   "tahdhib": "33/112"
+  }
  },
  {
   "id": "ubayd-allah-ibn-abd-allah",
@@ -165,7 +182,12 @@
   },
   "verification": "verified",
   "evidence_ar": "قال الواقدي، ومحمد بن عبد الله بن نمير، والترمذي: مات عبيد الله سنة ثمان وتسعين. وقال الهيثم بن عدي، وعلي بن المديني: مات سنة تسع وتسعين.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/193",
+   "wafayat": "3/115",
+   "bidayah": "12/637"
+  }
  },
  {
   "id": "kharijah",
@@ -207,7 +229,12 @@
   },
   "verification": "verified",
   "evidence_ar": "قال الفلاس، وابن نمير: مات خارجة سنة تسع وتسعين. وقال الهيثم بن عدي، ويحيى بن بكير، وخليفة بن المديني، وعدة: مات سنة مائة.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "2/223",
+   "tahdhib": "8/8",
+   "tarikh_islam": "6/342"
+  }
  },
  {
   "id": "shabi",
@@ -249,7 +276,15 @@
   },
   "verification": "verified",
   "evidence_ar": "ا اعترفت بالزنى. قال إسماعيل بن مجالد، وخليفة، وطائفة: مات الشعبي سنة أربع ومائة. زاد ابن مجالد",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/259",
+   "tarikh_baghdad": "14/143",
+   "wafayat": "3/12",
+   "tahdhib": "14/28",
+   "tarikh_islam": "7/124",
+   "shadharat": "2/24"
+  }
  },
  {
   "id": "mujahid",
@@ -291,7 +326,13 @@
   },
   "verification": "verified",
   "evidence_ar": "دا رأى عمر بن عبد العزيز يموت. وقال أبو نعيم: مات مجاهد وهو ساجد، سنة ثنتين ومائة (4) . وكذا أرخ",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/19",
+   "tahdhib": "27/228",
+   "tarikh_islam": "7/235",
+   "shadharat": "2/19"
+  }
  },
  {
   "id": "nakhai",
@@ -333,7 +374,13 @@
   },
   "verification": "verified",
   "evidence_ar": "ما: عاش تسعا وأربعين سنة، الثاني: أنه عاش ثمانيا وخمسين سنة. مات: سنة ست وتسعين. أخبرنا أبو ال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/279",
+   "wafayat": "1/25",
+   "tahdhib": "2/233",
+   "bidayah": "12/554"
+  }
  },
  {
   "id": "tawus",
@@ -384,7 +431,12 @@
   },
   "verification": "verified",
   "evidence_ar": "لا ريب في وفاة طاووس في عام ستة ومائة.",
-  "notes": "al-Janad is his nisbah (al-Jundī)."
+  "notes": "al-Janad is his nisbah (al-Jundī).",
+  "refs": {
+   "wafayat": "2/509",
+   "tahdhib": "13/357",
+   "shadharat": "2/40"
+  }
  },
  {
   "id": "sulayman-ibn-yasar",
@@ -426,7 +478,14 @@
   },
   "verification": "verified",
   "evidence_ar": "مات سنة سبع ومائة (6) . وكذا أرخه: مصعب بن عبد الله، وابن معين، والفلاس، وعلي بن عبد الله التميمي، والبخاري، وطائفة، وهو ابن ثلاث وسبعين سنة.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/132",
+   "wafayat": "2/399",
+   "tahdhib": "12/100",
+   "bidayah": "13/23",
+   "shadharat": "2/43"
+  }
  },
  {
   "id": "qasim-ibn-muhammad",
@@ -477,7 +536,14 @@
   },
   "verification": "verified",
   "evidence_ar": "وقال يحيى بن معين، وعلي بن المديني، والواقدي، وأبو عبيد، والفلاس: سنة ثمان ومائة",
-  "notes": "Qudayd is marked as his place of death on the report of Yaḥyā ibn Bukayr."
+  "notes": "Qudayd is marked as his place of death on the report of Yaḥyā ibn Bukayr.",
+  "refs": {
+   "tabaqat": "5/142",
+   "wafayat": "4/59",
+   "tahdhib": "23/427",
+   "tarikh_islam": "7/217",
+   "shadharat": "2/44"
+  }
  },
  {
   "id": "hasan-basri",
@@ -537,7 +603,12 @@
   },
   "verification": "verified",
   "evidence_ar": "محمد بن سيرين بعد الحسن إلا مائة يوم. قال ابن علية: مات الحسن في رجب، سنة عشر ومائة. وقال عبد الله",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "2/69",
+   "tahdhib": "6/95",
+   "shadharat": "2/48"
+  }
  },
  {
   "id": "ibn-sirin",
@@ -579,7 +650,14 @@
   },
   "verification": "verified",
   "evidence_ar": "أزرار، ويكف (4) . قال غير واحد: مات محمد بعد الحسن البصري بمائة يوم، سنة عشر ومائة. خالد بن خداش:",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/143",
+   "tarikh_baghdad": "3/283",
+   "wafayat": "4/181",
+   "tahdhib": "25/344",
+   "shadharat": "2/52"
+  }
  },
  {
   "id": "ata",
@@ -592,7 +670,7 @@
   "death": {
    "ah": 114,
    "ce": "732–33",
-   "note": "Siyar also reports 117 AH."
+   "note": "Siyar also cites 115 and 117 AH, calling 117 an error."
   },
   "period": "early",
   "places": [
@@ -630,7 +708,14 @@
   },
   "verification": "verified",
   "evidence_ar": "هيثم، وأبو المليح الرقي، وأحمد، وأبو عمر الضرير، وغيرهم: مات عطاء سنة أربع عشرة ومائة. وقال يحيى الق",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/20",
+   "wafayat": "3/261",
+   "tahdhib": "20/69",
+   "bidayah": "13/69",
+   "shadharat": "2/69"
+  }
  },
  {
   "id": "zuhri",
@@ -681,7 +766,13 @@
   },
   "verification": "verified",
   "evidence_ar": "ضيعة للزهري، رأيت قبره مسنما مجصصا. قال يحيى القطان: توفي الزهري سنة أربع، أو ثلاث وعشرين ومائة. تابعه: أبو عب",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/348",
+   "wafayat": "4/177",
+   "tahdhib": "26/419",
+   "bidayah": "13/132"
+  }
  },
  {
   "id": "ayyub",
@@ -723,7 +814,11 @@
   },
   "verification": "verified",
   "evidence_ar": "بن المديني: لأيوب نحو من ثمان مائة حديث. قلت: اتفقوا على أنه توفي سنة إحدى وثلاثين ومائة، بالبصرة، زمن",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tahdhib": "3/457",
+   "shadharat": "2/135"
+  }
  },
  {
   "id": "abu-hanifah",
@@ -774,7 +869,14 @@
   },
   "verification": "verified",
   "evidence_ar": "أن تفرد في مجلدين - رضي الله عنه، ورحمه -. توفي: شهيدا، مسقيا، في سنة خمسين ومائة، وله سبعون سنة",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/348",
+   "wafayat": "5/405",
+   "tahdhib": "29/417",
+   "bidayah": "13/415",
+   "shadharat": "2/229"
+  }
  },
  {
   "id": "awzai",
@@ -843,7 +945,14 @@
   },
   "verification": "verified",
   "evidence_ar": "، وكان خيرا، فاضلا، مأمونا، كثير العلم والحديث والفقه، حجة. توفي: سنة سبع وخمسين ومائة. وأما البخاري،",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/339",
+   "wafayat": "3/127",
+   "tahdhib": "17/307",
+   "bidayah": "13/443",
+   "shadharat": "2/256"
+  }
  },
  {
   "id": "shubah",
@@ -894,7 +1003,13 @@
   },
   "verification": "verified",
   "evidence_ar": "مطهر: ما رأيت أحدا أمعن في العبادة من شعبة. اتفقوا على وفاة شعبة سنة ستين ومائة، بالبصرة. فقيل",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "10/353",
+   "wafayat": "2/469",
+   "tahdhib": "12/479",
+   "shadharat": "2/269"
+  }
  },
  {
   "id": "thawri",
@@ -945,7 +1060,13 @@
   },
   "verification": "verified",
   "evidence_ar": "ديني: أقام سفيان في اختفائه نحو سنة. وقال يحيى القطان: مات في أول سنة إحدى وستين ومائة. قلت: الصحيح م",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/350",
+   "tarikh_baghdad": "10/219",
+   "wafayat": "2/386",
+   "tahdhib": "11/154"
+  }
  },
  {
   "id": "hammad-zayd",
@@ -987,7 +1108,11 @@
   },
   "verification": "verified",
   "evidence_ar": "دانقين، وعلم حماد بن زيد دانقين، وعقله أربعة دوانيق. قلت: مات في سنة تسع وسبعين ومائة، وفاقا في شهر",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/210",
+   "tahdhib": "7/239"
+  }
  },
  {
   "id": "malik",
@@ -1038,7 +1163,13 @@
   },
   "verification": "verified",
   "evidence_ar": "اة مالك قال القعنبي: سمعتهم يقولون: عمر مالك تسع وثمانون سنة، مات سنة تسع وسبعين ومائة. وقال إسماعيل",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "5/465",
+   "wafayat": "4/135",
+   "tahdhib": "27/91",
+   "shadharat": "2/350"
+  }
  },
  {
   "id": "layth",
@@ -1089,7 +1220,12 @@
   },
   "verification": "verified",
   "evidence_ar": "ه. قال يحيى بن بكير، وسعيد بن أبي مريم: مات الليث للنصف من شعبان، سنة خمس وسبعين ومائة. قال يحيى: يوم",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "4/127",
+   "tahdhib": "24/255",
+   "shadharat": "2/339"
+  }
  },
  {
   "id": "ibn-mubarak",
@@ -1140,7 +1276,14 @@
   },
   "verification": "verified",
   "evidence_ar": "ل عبدان بن عثمان: مات ابن المبارك بهيت وعانات (1) ، في شهر رمضان، سنة إحدى وثمانين ومائة. قال حسن بن ال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/263",
+   "tarikh_baghdad": "11/388",
+   "wafayat": "3/32",
+   "tahdhib": "16/5",
+   "shadharat": "2/361"
+  }
  },
  {
   "id": "ibn-uyaynah",
@@ -1191,7 +1334,14 @@
   },
   "verification": "verified",
   "evidence_ar": "معت من ابن عيينة، وأنا محرم لبعض النساء، ومن حج بعدي لم يره، مات: سنة ثمان وتسعين ومائة. أخبرنا أبو ال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/41",
+   "tarikh_baghdad": "10/244",
+   "wafayat": "2/391",
+   "tahdhib": "11/177",
+   "shadharat": "2/466"
+  }
  },
  {
   "id": "waki",
@@ -1242,7 +1392,13 @@
   },
   "verification": "verified",
   "evidence_ar": "ي، فبشرني بجواره، فأنا مبادر إليه. قال أبو هشام الرفاعي: مات وكيع سنة سبع وتسعين ومائة، يوم عاشوراء،",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "6/365",
+   "tarikh_baghdad": "15/647",
+   "tahdhib": "30/462",
+   "shadharat": "2/458"
+  }
  },
  {
   "id": "qattan",
@@ -1284,7 +1440,14 @@
   },
   "verification": "verified",
   "evidence_ar": "يرى الكوكب الدري في أفق السماء. قالوا: توفي يحيى بن سعيد في صفر، سنة ثمان وتسعين ومائة، قبل موت ابن م",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/215",
+   "tarikh_baghdad": "16/203",
+   "tahdhib": "31/329",
+   "tarikh_islam": "13/463",
+   "shadharat": "2/468"
+  }
  },
  {
   "id": "ibn-mahdi",
@@ -1335,7 +1498,13 @@
   },
   "verification": "verified",
   "evidence_ar": "مهدي، ويحيى القطان. قلت: توفي ابن مهدي بالبصرة، في جمادى الآخرة، سنة ثمان وتسعين ومائة. وعاش أبوه بعد",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/218",
+   "tarikh_baghdad": "11/512",
+   "tahdhib": "17/430",
+   "shadharat": "2/467"
+  }
  },
  {
   "id": "shafii",
@@ -1404,7 +1573,14 @@
   },
   "verification": "verified",
   "evidence_ar": "مات يوم الخميس، وانصرفنا من جنازته ليلة الجمعة، فرأينا هلال شعبان سنة أربع ومائتين، وله نيف وخمسو",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "2/392",
+   "wafayat": "4/163",
+   "tahdhib": "24/355",
+   "bidayah": "14/132",
+   "shadharat": "3/19"
+  }
  },
  {
   "id": "abu-ubayd",
@@ -1473,7 +1649,15 @@
   },
   "verification": "verified",
   "evidence_ar": "دم بغداد، ففسر بها غريب الحديث، وصنف كتبا، وحدث، وحج، فتوفي بمكة، سنة أربع وعشرين. وقال أبو سعيد",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/253",
+   "tarikh_baghdad": "14/392",
+   "wafayat": "4/60",
+   "tahdhib": "23/354",
+   "tarikh_islam": "16/320",
+   "shadharat": "3/111"
+  }
  },
  {
   "id": "yahya-laythi",
@@ -1524,7 +1708,11 @@
   },
   "verification": "verified",
   "evidence_ar": "ونبذوا ما سواه (4) . نقل غير واحد وفاة يحيى بن يحيى: في شهر رجب، سنة أربع وثلاثين ومائتين. وبعضهم، قال:",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "6/143",
+   "shadharat": "3/160"
+  }
  },
  {
   "id": "ibn-madini",
@@ -1575,7 +1763,14 @@
   },
   "verification": "verified",
   "evidence_ar": "له: البغوي، وغيره. قال الحارث بن محمد: مات بسامراء، في ذي القعدة، سنة أربع وثلاثين ومائتين. وقال البخاري:",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tabaqat": "7/224",
+   "tarikh_baghdad": "13/421",
+   "tahdhib": "21/5",
+   "tarikh_islam": "17/276",
+   "shadharat": "3/159"
+  }
  },
  {
   "id": "ibn-main",
@@ -1626,7 +1821,14 @@
   },
   "verification": "verified",
   "evidence_ar": "عليها، ودفن يوم الجمعة، في ذي القعدة. قال مهيب: فيها ولدت -يعني: سنة ثلاث وثلاثين ومائتين-. قال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "16/263",
+   "wafayat": "6/139",
+   "tahdhib": "31/543",
+   "tarikh_islam": "17/404",
+   "shadharat": "3/155"
+  }
  },
  {
   "id": "ibn-abi-shaybah",
@@ -1668,7 +1870,12 @@
   },
   "verification": "verified",
   "evidence_ar": "وسقيمه: يحيى بن معين. قال البخاري، ومطين: مات أبو بكر في المحرم، سنة خمسين وثلاثين ومائتين. قلت: آخر من ر",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "11/259",
+   "tahdhib": "16/34",
+   "shadharat": "3/165"
+  }
  },
  {
   "id": "ahmad",
@@ -1746,7 +1953,13 @@
   },
   "verification": "verified",
   "evidence_ar": "من ليلته، ومات اليوم العاشر. وقال صالح: لما كان أول ربيع الأول من سنة إحدى وأربعين ومائتين، حم أبي ليلة ا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "6/90",
+   "wafayat": "1/63",
+   "tahdhib": "1/437",
+   "shadharat": "3/185"
+  }
  },
  {
   "id": "ishaq",
@@ -1797,7 +2010,13 @@
   },
   "verification": "verified",
   "evidence_ar": "ن راهويه: ولد أبي في سنة ثلاث وستين ومائة. وتوفي: ليلة نصف شعبان، سنة ثمان وثلاثين ومائتين. قال: وفيه يقو",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "7/362",
+   "wafayat": "1/199",
+   "tahdhib": "2/373",
+   "shadharat": "3/172"
+  }
  },
  {
   "id": "sahnun",
@@ -1839,7 +2058,11 @@
   },
   "verification": "verified",
   "evidence_ar": "نة والتحرز، وهو بفتح السين وبضمها. توفي الإمام سحنون: في شهر رجب، سنة أربعين ومائتين (1) ، وله ثمان",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "3/180",
+   "shadharat": "3/182"
+  }
  },
  {
   "id": "darimi",
@@ -1881,7 +2104,12 @@
   },
   "verification": "verified",
   "evidence_ar": "ظ: كان الدارمي حسن المعرفة، قد دون (المسند) و (التفسير) . مات: في سنة خمس وخمسين ومائتين، يوم التروية (",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "11/209",
+   "tahdhib": "15/210",
+   "shadharat": "3/245"
+  }
  },
  {
   "id": "bukhari",
@@ -1950,7 +2178,13 @@
   },
   "verification": "verified",
   "evidence_ar": "لسبت، ليلة الفطر، عند صلاة العشاء، ودفن يوم الفطر بعد صلاة الظهر، سنة ست وخمسين ومائتين، وعاش اثنتين و",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "2/322",
+   "wafayat": "4/188",
+   "tahdhib": "24/430",
+   "shadharat": "3/252"
+  }
  },
  {
   "id": "muslim",
@@ -2001,7 +2235,12 @@
   },
   "verification": "verified",
   "evidence_ar": "لا بحجة، ولا أسقطت شيئا منه إلا بحجة (2) . توفي مسلم: في شهر رجب، سنة إحدى وستين ومائتين، بنيسابور، عن",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "5/194",
+   "tahdhib": "27/499",
+   "shadharat": "3/270"
+  }
  },
  {
   "id": "abu-zurah",
@@ -2043,7 +2282,12 @@
   },
   "verification": "verified",
   "evidence_ar": "بن المنادي، وأبو سعيد بن يونس: توفي أبو زرعة الرازي في آخر يوم من سنة أربع وستين ومائتين، ومولده كان في",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "12/33",
+   "tahdhib": "19/89",
+   "shadharat": "3/278"
+  }
  },
  {
   "id": "abu-dawud",
@@ -2103,7 +2347,13 @@
   },
   "verification": "verified",
   "evidence_ar": "إلى البصرة. قال أبو عبيد الآجري: توفي أبو داود: في سادس عشر شوال، سنة خمس وسبعين ومائتين. قلت: كان أخوه",
-  "notes": "Siyar names Basrah among the places he studied. The digitised entry does not state where he died, so no death place is marked."
+  "notes": "Siyar names Basrah among the places he studied. The digitised entry does not state where he died, so no death place is marked.",
+  "refs": {
+   "tarikh_baghdad": "10/75",
+   "wafayat": "2/404",
+   "tahdhib": "11/355",
+   "shadharat": "3/313"
+  }
  },
  {
   "id": "abu-hatim",
@@ -2145,7 +2395,12 @@
   },
   "verification": "verified",
   "evidence_ar": "قال أبو الحسين بن المنادي، وغيره: مات الحافظ أبو حاتم: في شعبان، سنة سبع وسبعين ومائتين. وقيل: عاش ثلا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "2/414",
+   "tahdhib": "24/381",
+   "shadharat": "3/321"
+  }
  },
  {
   "id": "khushani",
@@ -2209,7 +2464,7 @@
   "death": {
    "ah": 287,
    "ce": "900",
-   "note": "Died in Muḥarram 287."
+   "note": "Died in Muḥarram 287. Shadharāt al-Dhahab places him under 286."
   },
   "period": "early",
   "places": [
@@ -2238,7 +2493,10 @@
   },
   "verification": "verified",
   "evidence_ar": "ولا علم له بالعربية، ولا بالفقه. توفي ابن وضاح في المحرم سنة سبع وثمانين ومائتين (3) .",
-  "notes": "The entry names regions (Iraq, Syria, Egypt) but no Andalusian city; only Miṣr is marked."
+  "notes": "The entry names regions (Iraq, Syria, Egypt) but no Andalusian city; only Miṣr is marked.",
+  "refs": {
+   "shadharat": "3/362"
+  }
  },
  {
   "id": "ibn-jabbab",
@@ -2280,7 +2538,10 @@
   },
   "verification": "verified",
   "evidence_ar": "، وكتاب (قصص الأنبياء (1)) . وتوفي في جمادى الآخرة سنة اثنتين وعشرين وثلاث مائة.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/113"
+  }
  },
  {
   "id": "ibn-abi-hatim",
@@ -2331,7 +2592,10 @@
   },
   "verification": "verified",
   "evidence_ar": "ن هذا، فوقع لنا بدلا عاليا بدرجتين. توفي ابن أبي حاتم: في المحرم، سنة سبع وعشرين وثلاث مائة بالري، وله بضع",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/139"
+  }
  },
  {
   "id": "tirmidhi",
@@ -2382,7 +2646,11 @@
   },
   "verification": "verified",
   "evidence_ar": "لى فائدته كل أحد. قال غنجار، وغيره: مات أبو عيسى في ثالث عشر رجب، سنة تسع وسبعين ومائتين بترمذ.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "4/278",
+   "shadharat": "3/327"
+  }
  },
  {
   "id": "ibn-majah",
@@ -2424,7 +2692,12 @@
   },
   "verification": "verified",
   "evidence_ar": "؛ أبو بكر، وأبو عبد الله، وابنه؛ عبد الله (2) . قلت: مات في رمضان سنة ثلاث وسبعين ومائتين. وقيل: سنة خمس",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "4/279",
+   "tahdhib": "27/40",
+   "shadharat": "3/308"
+  }
  },
  {
   "id": "baqi",
@@ -2475,7 +2748,10 @@
   },
   "verification": "verified",
   "evidence_ar": "سبعين ومائتين. بل الصواب أنه توفي: لليلتين بقيتا من جمادى الآخرة، سنة ست وسبعين ومائتين. ورخه: عبد الل",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "3/318"
+  }
  },
  {
   "id": "uthman-darimi",
@@ -2526,7 +2802,10 @@
   },
   "verification": "verified",
   "evidence_ar": "يمة، فسألته أن يكتب لي إليه، فكتب إليه، فدخلت هراة في ربيع الأول، سنة ثمانين ومائتين، فأوصلته الكتا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "3/330"
+  }
  },
  {
   "id": "ibn-abi-asim",
@@ -2568,7 +2847,12 @@
   },
   "verification": "verified",
   "evidence_ar": "قال أبو بكر بن مردويه: سمعت أحمد بن إسحاق يقول: مات أحمد بن عمرو سنة سبع وثمانين، ليلة الثلاثاء",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_islam": "21/75",
+   "bidayah": "14/692",
+   "shadharat": "3/364"
+  }
  },
  {
   "id": "marwazi",
@@ -2628,7 +2912,11 @@
   },
   "verification": "verified",
   "evidence_ar": "، مات بعد أيام قلائل من موت صالح بن محمد بن جزرة، وذلك في المحرم، سنة أربع وتسعين ومائتين. قال الحافظ أب",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "4/508",
+   "shadharat": "3/397"
+  }
  },
  {
   "id": "nasai",
@@ -2688,7 +2976,12 @@
   },
   "verification": "verified",
   "evidence_ar": "فحمل وتوفي بها، وهو مدفون بين الصفا والمروة، وكانت وفاته في شعبان سنة ثلاث وثلاث مائة. قال: وكان أفق",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "1/77",
+   "tahdhib": "1/328",
+   "shadharat": "4/15"
+  }
  },
  {
   "id": "tabari",
@@ -2739,7 +3032,12 @@
   },
   "verification": "verified",
   "evidence_ar": "1) قال أحمد بن كامل: توفي ابن جرير عشية الأحد ليومين بقيا من شوال سنة عشر وثلاث مائة، ودفن في داره",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "2/548",
+   "wafayat": "4/191",
+   "shadharat": "4/53"
+  }
  },
  {
   "id": "khallal",
@@ -2781,7 +3079,11 @@
   },
   "verification": "verified",
   "evidence_ar": "و بكر الخلال إلى جنب أبي بكر المروذي. قلت: توفي في شهر ربيع الأول سنة إحدى عشرة وثلاث مائة، وله سبع وسبعو",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "6/300",
+   "shadharat": "4/55"
+  }
  },
  {
   "id": "ibn-khuzaymah",
@@ -2823,7 +3125,11 @@
   },
   "verification": "verified",
   "evidence_ar": "، من ذلك وصيته، وقصيدتان رثي بهما. وضبط وفاته: في ثاني ذي القعدة، سنة إحدى عشرة وثلاث مائة، عاش تسعا وثما",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "bidayah": "15/9",
+   "shadharat": "4/57"
+  }
  },
  {
   "id": "ibn-al-mundhir",
@@ -2836,7 +3142,7 @@
   "death": {
    "ah": 318,
    "ce": "930–31",
-   "note": "Siyar quotes 309 or 310 and rejects it, since Ibn ʿAmmār heard from him in 316."
+   "note": "Siyar quotes 309 or 310 and rejects it, since Ibn ʿAmmār heard from him in 316; it gives 318 from Ibn al-Qaṭṭān al-Fāsī."
   },
   "period": "early",
   "places": [
@@ -2868,7 +3174,7 @@
     "approx": false
    }
   ],
-  "bio": "Imam, ḥāfiẓ and Shaykh al-Islām, author of al-Ishrāf fī Ikhtilāf al-ʿUlamāʾ; a Naysābūrī who settled in Makkah. Al-Dhahabi rejects the date 309/310 and places his death in 318.",
+  "bio": "Imam, ḥāfiẓ and Shaykh al-Islām, author of al-Ishrāf fī Ikhtilāf al-ʿUlamāʾ; a Naysābūrī who settled in Makkah. Al-Dhahabī rejects the date 309/310; Abū al-Ḥasan ibn al-Qaṭṭān al-Fāsī dates his death to 318.",
   "source": {
    "key": "siyar",
    "work": "Siyar Aʿlām al-Nubalāʾ",
@@ -2883,7 +3189,10 @@
   },
   "verification": "verified",
   "evidence_ar": "ست عشرة وثلاث مائة، وأرخ الإمام أبو الحسن بن قطان الفاسي وفاته في سنة ثماني عشرة. أخبرنا جماعة",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/89"
+  }
  },
  {
   "id": "tahawi",
@@ -2925,7 +3234,12 @@
   },
   "verification": "verified",
   "evidence_ar": "(معاني الآثار) . ثم قال: ولد سنة ثمان وثلاثين ومائتين. قال: ومات سنة إحدى وعشرين وثلاث مائة (4) . قال أبو",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "1/71",
+   "bidayah": "15/71",
+   "shadharat": "4/105"
+  }
  },
  {
   "id": "barbahari",
@@ -2938,7 +3252,7 @@
   "death": {
    "ah": 328,
    "ce": "939–940",
-   "note": "Siyar's date is 328; 329 is sometimes cited elsewhere but is not what this entry gives."
+   "note": "Siyar's date is 328; Shadharāt al-Dhahab places him under 329."
   },
   "period": "early",
   "places": [
@@ -2967,7 +3281,10 @@
   },
   "verification": "verified",
   "evidence_ar": "د: لا يجتمع اثنان من أصحاب البربهاري، فاختفى، وتوفي مستترا في رجب سنة ثمان وعشرين وثلاث مائة (3) ، فدفن بدا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/158"
+  }
  },
  {
   "id": "ibn-ayman",
@@ -3009,7 +3326,10 @@
   },
   "verification": "verified",
   "evidence_ar": "خرجه على (سنن أبي داود (4)) . توفي في منتصف شوال سنة ثلاثين وثلاث مائة.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/172"
+  }
  },
  {
   "id": "qasim-asbagh",
@@ -3060,7 +3380,10 @@
   },
   "verification": "verified",
   "evidence_ar": "الباجي طافحة بروايات قاسم بن أصبغ. مات بقرطبة في جمادى الأولى سنة أربعين وثلاث مائة، وكان من أبناء التسعين.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/220"
+  }
  },
  {
   "id": "ibn-hibban",
@@ -3120,7 +3443,11 @@
   },
   "verification": "verified",
   "evidence_ar": "ن الخطبتين فما ذكر شيئا. توفي ابن حبان بسجستان بمدينة بست في شوال سنة أربع وخمسين وثلاث مائة، وهو في عشر ال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_islam": "26/112",
+   "shadharat": "4/285"
+  }
  },
  {
   "id": "tabarani",
@@ -3189,7 +3516,12 @@
   },
   "verification": "verified",
   "evidence_ar": "هر. قال أبو نعيم الحافظ: توفي الطبراني لليلتين بقيتا من ذي القعدة سنة ستين وثلاث مائة بأصبهان، ومات",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "2/407",
+   "bidayah": "15/331",
+   "shadharat": "4/310"
+  }
  },
  {
   "id": "ajurri",
@@ -3249,7 +3581,11 @@
   },
   "verification": "verified",
   "evidence_ar": "، وأبو نعيم الحافظ، وخلق من الحجاج والمجاورين. مات بمكة في المحرم سنة ستين وثلاث مائة وكان من أبناء",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "4/292",
+   "bidayah": "15/330"
+  }
  },
  {
   "id": "ismaili",
@@ -3291,7 +3627,12 @@
   },
   "verification": "verified",
   "evidence_ar": "نة ثلاث وثمانين، ولا أذكر صورته. قال حمزة: مات أبو بكر في غرة رجب سنة إحدى وسبعين وثلاث مائة، عن أربع وتسعي",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_islam": "26/489",
+   "bidayah": "15/405",
+   "shadharat": "4/379"
+  }
  },
  {
   "id": "daraqutni",
@@ -3333,7 +3674,12 @@
   },
   "verification": "verified",
   "evidence_ar": "ابعين وأتباعهم. قال: وتوفي يوم الخميس، لثمان خلون من ذي القعدة من سنة خمس وثمانين وثلاث مائة، وكذا أرخ الخط",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "13/487",
+   "wafayat": "3/297",
+   "bidayah": "15/459"
+  }
  },
  {
   "id": "ibn-battah",
@@ -3375,7 +3721,12 @@
   },
   "verification": "verified",
   "evidence_ar": "سلم -. قال العتيقي: توفي ابن بطة - وكان مستجاب الدعوة - في المحرم سنة سبع وثمانين وثلاث مائة. قال ابن بطة:",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "12/100",
+   "bidayah": "15/473",
+   "shadharat": "4/463"
+  }
  },
  {
   "id": "qayrawani",
@@ -3504,7 +3855,10 @@
   },
   "verification": "verified",
   "evidence_ar": "وهديه، وفيه زعارة، حمل الناس عنه، توفي في ذي الحجة، سنة اثنتين وتسعين وثلاث مائة، وشيعه أمم.",
-  "notes": "Saraqusṭah is marked as “lived” for his judgeship there."
+  "notes": "Saraqusṭah is marked as “lived” for his judgeship there.",
+  "refs": {
+   "shadharat": "4/493"
+  }
  },
  {
   "id": "ibn-mandah",
@@ -3546,7 +3900,10 @@
   },
   "verification": "verified",
   "evidence_ar": "لد (3) . قال أبو نعيم (4) ، وغيره: مات ابن مندة في سلخ ذي القعدة، سنة خمس وتسعين وثلاث مائة. وقد أفردت تأل",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "4/504"
+  }
  },
  {
   "id": "ibn-abi-zamanin",
@@ -3606,7 +3963,10 @@
   },
   "verification": "verified",
   "evidence_ar": "أول سنة أربع وعشرين وثلاث مائة. وتوفي في ربيع الآخر، سنة تسع وتسعين وثلاث مائة.",
-  "notes": "Ilbīrah is his nisbah (al-Ilbīrī). Qurṭubah is marked from the title “Shaykh of Qurṭubah”."
+  "notes": "Ilbīrah is his nisbah (al-Ilbīrī). Qurṭubah is marked from the title “Shaykh of Qurṭubah”.",
+  "refs": {
+   "shadharat": "4/521"
+  }
  },
  {
   "id": "ibn-faradi",
@@ -3666,7 +4026,11 @@
   },
   "verification": "verified",
   "evidence_ar": "وممن قتل يوم أخذ يوم قرطبة الفقيه الأديب الفصيح ابن الفرضي، وووري متغيرا من غير غسل، ولا كفن ولا صلاة",
-  "notes": "Balansiyah is marked as “lived” for his judgeship there."
+  "notes": "Balansiyah is marked as “lived” for his judgeship there.",
+  "refs": {
+   "wafayat": "3/105",
+   "shadharat": "5/20"
+  }
  },
  {
   "id": "talamanki",
@@ -3735,7 +4099,10 @@
   },
   "verification": "verified",
   "evidence_ar": "بعيد مضى ... ليس له من بعده عيد فتوفي في ذلك العام في ذي الحجة، سنة تسع وعشرين وأربع مائة (4) .",
-  "notes": "His home town is Ṭalamankah (nisbah al-Ṭalamankī); the entry says he returned to his town and died there."
+  "notes": "His home town is Ṭalamankah (nisbah al-Ṭalamankī); the entry says he returned to his town and died there.",
+  "refs": {
+   "shadharat": "5/147"
+  }
  },
  {
   "id": "abu-nasr-sijzi",
@@ -3795,7 +4162,10 @@
   },
   "verification": "verified",
   "evidence_ar": "، وأنه يغضب ويرضى، ويتكلم بما شاء. توفي أبو نصر: بمكة، في المحرم، سنة أربع وأربعين وأربع مائة. أخبرنا أبو ال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "5/194"
+  }
  },
  {
   "id": "lalakai",
@@ -3855,7 +4225,11 @@
   },
   "verification": "verified",
   "evidence_ar": ") ، وعاجلته المنية، خرج إلى الدينور، فأدركه أجله بها في شهر رمضان سنة ثمان عشرة وأربع مائة (2) . ثم قال:",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "16/108",
+   "shadharat": "5/92"
+  }
  },
  {
   "id": "dani",
@@ -3951,7 +4325,10 @@
   },
   "verification": "verified",
   "evidence_ar": "واجتبانا وهي أرجوزة طويلة جدا. مات أبو عمرو: يوم نصف شوال سنة أربع وأربعين وأربع مائة، ودفن ليومه بعد العصر بمقبرة دانية، ومشى سلطان البلد أمام نعشه، وشيعه خلق عظيم - رحمه الله تعالى - (1) .",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "5/195"
+  }
  },
  {
   "id": "sabuni",
@@ -4011,7 +4388,10 @@
   },
   "verification": "verified",
   "evidence_ar": ". قال الحسين بن محمد الكتبي في (تاريخه) :في المحرم توفي أبو عثمان سنة تسع وأربعين وأربع مائة. وقال السلفي ف",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "5/212"
+  }
  },
  {
   "id": "abu-yala",
@@ -4053,7 +4433,10 @@
   },
   "verification": "verified",
   "evidence_ar": "سلام (2)) . وكان متعففا، نزه النفس، كبير القدر، ثخين الورع. توفي: سنة ثمان وخمسين وأربع مائة. ومات فيها: ال",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tarikh_baghdad": "3/55"
+  }
  },
  {
   "id": "ibn-abd-al-barr",
@@ -4104,7 +4487,11 @@
   },
   "verification": "verified",
   "evidence_ar": "اما. قال أبو داود المقرئ: مات أبو عمر ليلة الجمعة سلخ ربيع الآخر، سنة ثلاث وستين وأربع مائة، واستكمل خمسا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "7/66",
+   "shadharat": "5/266"
+  }
  },
  {
   "id": "khatib",
@@ -4182,7 +4569,12 @@
   },
   "verification": "verified",
   "evidence_ar": "على المحدثين. وتوفي: في رابع ساعة من يوم الاثنين سابع ذي الحجة من سنة ثلاث وستين، ثم أخرج بكرة",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "1/92",
+   "bidayah": "16/27",
+   "shadharat": "5/262"
+  }
  },
  {
   "id": "abd-al-rahman-ibn-mandah",
@@ -4224,7 +4616,10 @@
   },
   "verification": "verified",
   "evidence_ar": "ظم رديء الخرز مع الدر الثمين. قال يحيى: مات عمي في سادس عشر شوال، سنة سبعين وأربع مائة، وصلى عليه أخو",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "5/303"
+  }
  },
  {
   "id": "harawi",
@@ -4266,7 +4661,11 @@
   },
   "verification": "verified",
   "evidence_ar": "وستين مجلسا. قال أبو النضر الفامي: توفي شيخ الإسلام في ذي الحجة، سنة إحدى وثمانين وأربع مائة، عن أربع وثمان",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "bidayah": "16/112",
+   "shadharat": "5/349"
+  }
  },
  {
   "id": "jayyani",
@@ -4308,7 +4707,11 @@
   },
   "verification": "verified",
   "evidence_ar": "مسلم) في سنة سبعين وخمس مائة. توفي الأستاذ الحافظ أبو علي: في ليلة الجمعة، ثاني عشر شعبان، سنة ثمان وتسعين وأربع مائة.",
-  "notes": "Jayyān is his nisbah (al-Jayyānī); the entry names no city of residence or death."
+  "notes": "Jayyān is his nisbah (al-Jayyānī); the entry names no city of residence or death.",
+  "refs": {
+   "wafayat": "2/180",
+   "shadharat": "5/420"
+  }
  },
  {
   "id": "ibn-sukkarah",
@@ -4404,7 +4807,10 @@
   },
   "verification": "verified",
   "evidence_ar": "أخبرنا به أحمد بن دلهاث العذري. استشهد أبو علي في ملحمة قتندة (1) ، في ربيع الأول، سنة أربع عشرة وخمس مائة، وهو من أبناء الستين، وكانت معيشته من بضاعة له مع ثقات إخوانه، وخلف كتبا نفيسة، وأصولا متقنة تدل على حفظه وبراعته.",
-  "notes": "Saraqusṭah is his nisbah (al-Saraqusṭī). Qutandah is marked as the place of the battle in which he was killed."
+  "notes": "Saraqusṭah is his nisbah (al-Saraqusṭī). Qutandah is marked as the place of the battle in which he was killed.",
+  "refs": {
+   "tarikh_islam": "35/367"
+  }
  },
  {
   "id": "baghawi",
@@ -4455,7 +4861,12 @@
   },
   "verification": "verified",
   "evidence_ar": "ه الله -. توفي: بمرو الروذ (1) - مدينة من مدائن خراسان - في شوال، سنة ست عشرة وخمس مائة، ودفن بجنب شيخ",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "2/136",
+   "bidayah": "16/262",
+   "shadharat": "6/79"
+  }
  },
  {
   "id": "qiwam-al-sunnah",
@@ -4497,7 +4908,11 @@
   },
   "verification": "verified",
   "evidence_ar": "ي صفر سنة أربع وثلاثين وخمس مائة، ثم فلج بعد مدة، ومات يوم النحر، سنة خمس وثلاثين، واجتمع في جنا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "bidayah": "16/328",
+   "shadharat": "6/174"
+  }
  },
  {
   "id": "ibn-al-arabi",
@@ -4602,7 +5017,11 @@
   },
   "verification": "verified",
   "evidence_ar": "قال أبو القاسم بن بشكوال (1) : توفي ابن العربي بفاس، في شهر ربيع الآخر، سنة ثلاث وأربعين (2) وخمس مائة.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "4/296",
+   "tarikh_islam": "37/159"
+  }
  },
  {
   "id": "abd-al-qadir",
@@ -4653,7 +5072,10 @@
   },
   "verification": "verified",
   "evidence_ar": "شيخ عبد القادر تسعين (1) سنة، وانتقل إلى الله في عاشر ربيع الآخر، سنة إحدى وستين وخمس مائة، وشيعه خلق لا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "6/330"
+  }
  },
  {
   "id": "silafi",
@@ -4713,7 +5135,12 @@
   },
   "verification": "verified",
   "evidence_ar": "افظ السلفي: توفي الحافظ في صبيحة يوم الجمعة، خامس شهر ربيع الآخر، سنة ست وسبعين وخمس مائة، وله مائة سنة",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "1/105",
+   "bidayah": "16/548",
+   "shadharat": "6/420"
+  }
  },
  {
   "id": "ibn-bashkuwal",
@@ -4764,7 +5191,11 @@
   },
   "verification": "verified",
   "evidence_ar": "محمد، عن شيخ، عن أبي خليفة الجمحي. توفي إلى رحمة الله في: ثامن شهر رمضان، سنة ثمان وسبعين وخمس مائة، وله أربع وثمانون سنة، ودفن بمقبرة قرطبة، بقرب قبر يحيى بن يحيى الليثي الفقيه.",
-  "notes": "Ishbīliyah is marked as “lived” for his deputy judgeship there."
+  "notes": "Ishbīliyah is marked as “lived” for his deputy judgeship there.",
+  "refs": {
+   "wafayat": "2/240",
+   "shadharat": "6/430"
+  }
  },
  {
   "id": "abd-al-haqq",
@@ -4824,7 +5255,10 @@
   },
   "verification": "verified",
   "evidence_ar": "وقال: ولد سنة عشر وخمس مائة، وتوفي ببجاية، بعد محنة نالته من قبل الدولة، في شهر ربيع الآخر، سنة إحدى (4) وثمانين وخمس مائة.",
-  "notes": "Ishbīliyah is his nisbah (al-Ishbīlī)."
+  "notes": "Ishbīliyah is his nisbah (al-Ishbīlī).",
+  "refs": {
+   "shadharat": "6/444"
+  }
  },
  {
   "id": "abd-al-ghani",
@@ -4911,7 +5345,10 @@
   },
   "verification": "verified",
   "evidence_ar": "رجت روحه -رحمه الله- وذلك يوم الاثنين، الثالث والعشرين من ربيع الأول، سنة ست مائة، وبقي ليلة الث",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "6/561"
+  }
  },
  {
   "id": "ibn-qudamah",
@@ -4971,7 +5408,11 @@
   },
   "verification": "verified",
   "evidence_ar": "تت قبله، وانتقل إلى رحمة الله يوم السبت، يوم الفطر، ودفن من الغد، سنة عشرين وست مائة، وكان الخلق لا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "bidayah": "17/117",
+   "shadharat": "7/155"
+  }
  },
  {
   "id": "diya",
@@ -5013,7 +5454,10 @@
   },
   "verification": "verified",
   "evidence_ar": null,
-  "notes": "Death year corrected in round 3 from the editors' footnote to Siyar 23/126 (citing Tārīkh al-Islām) and Tadhkirat al-Ḥuffāẓ, entry no. 1129."
+  "notes": "Death year corrected in round 3 from the editors' footnote to Siyar 23/126 (citing Tārīkh al-Islām) and Tadhkirat al-Ḥuffāẓ, entry no. 1129.",
+  "refs": {
+   "shadharat": "7/387"
+  }
  },
  {
   "id": "ibn-salah",
@@ -5073,7 +5517,11 @@
   },
   "verification": "verified",
   "evidence_ar": "خوارزمية، في سحر يوم الأربعاء، الخامس والعشرين من شهر ربيع الآخر، سنة ثلاث وأربعين وست مائة، وحمل على الرؤ",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "wafayat": "3/243",
+   "bidayah": "17/281"
+  }
  },
  {
   "id": "majd-ibn-taymiyyah",
@@ -5184,7 +5632,11 @@
   },
   "verification": "verified",
   "evidence_ar": "تدئا، وفارقته معيدا له في الحديث. ثم قال: توفي في رابع ذي القعدة، سنة ست وخمسين وست مائة، ورثاه غير واح",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "bidayah": "17/378",
+   "shadharat": "7/479"
+  }
  },
  {
   "id": "ibn-taymiyyah",
@@ -5262,7 +5714,11 @@
   },
   "verification": "verified-other",
   "evidence_ar": "لقلعة فلم يزل بها إلى أن مات في ليلة الإثنين العشرين من ذي القعدة سنة 728 قال الصلاح الص",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "bidayah": "18/295",
+   "shadharat": "8/142"
+  }
  },
  {
   "id": "mizzi",
@@ -5340,7 +5796,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "ير وقال فاستمر به إلى أن مات بين الظهر والعصر من يوم السبت 12 صفر سنة 742 وهو يقرأ آية ا",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "8/236"
+  }
  },
  {
   "id": "ibn-abd-al-hadi",
@@ -5382,7 +5841,11 @@
   },
   "verification": "verified-other",
   "evidence_ar": "ليه لما مات وحضر جنازته من لا يحصى كثرة ومات في عاشر جمادى الأولى سنة 744 889 محمد بن أح",
-  "notes": "Durar gives no kunyah in this entry."
+  "notes": "Durar gives no kunyah in this entry.",
+  "refs": {
+   "bidayah": "18/466",
+   "shadharat": "8/245"
+  }
  },
  {
   "id": "dhahabi",
@@ -5433,7 +5896,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "قص قليلا قليلا إلى أن تكامل عدمه ومات في ليلة الثالث من ذي القعدة سنة 748 895 محمد بن أح",
-  "notes": "Siyar has no entry for its own author, who died in 748."
+  "notes": "Siyar has no entry for its own author, who died in 748.",
+  "refs": {
+   "bidayah": "18/500"
+  }
  },
  {
   "id": "ibn-qayyim",
@@ -5484,7 +5950,11 @@
   },
   "verification": "verified-other",
   "evidence_ar": "الأمر إلى أنه رجع عما كان يفتى به من ذلك ومات في ثالث عشر شهر رجب سنة 751 وكانت جنازته ح",
-  "notes": "Kunyah (Abū ʿAbd Allāh) is not given in the Durar entry, so it is omitted. Zurʿ is his nisbah (al-Zurʿī)."
+  "notes": "Kunyah (Abū ʿAbd Allāh) is not given in the Durar entry, so it is omitted. Zurʿ is his nisbah (al-Zurʿī).",
+  "refs": {
+   "bidayah": "18/523",
+   "shadharat": "8/287"
+  }
  },
  {
   "id": "ibn-muflih",
@@ -5535,7 +6005,10 @@
   },
   "verification": "partial",
   "evidence_ar": "سيرة في الأحكام وقد درس في أماكن ذكره الذهبي في معجمه ومات في رجب سنة 763",
-  "notes": "Durar does not name his city of residence; Damascus is inferred from his teachers and his marriage into the Mardāwī judge's family and is marked as inferred. Qāqūn is his nisbah only."
+  "notes": "Durar does not name his city of residence; Damascus is inferred from his teachers and his marriage into the Mardāwī judge's family and is marked as inferred. Qāqūn is his nisbah only.",
+  "refs": {
+   "shadharat": "8/340"
+  }
  },
  {
   "id": "ibn-kathir",
@@ -5586,7 +6059,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "بارع فقيه متفنن محدث متقن مفسر نقال وله تصانيف مفيدة مات في شعبان سنة 774 وكان قد أضر في",
-  "notes": "Kunyah (Abū al-Fidāʾ) not in the Durar entry; omitted. Buṣrā is inferred from the nisbah al-Baṣrawī."
+  "notes": "Kunyah (Abū al-Fidāʾ) not in the Durar entry; omitted. Buṣrā is inferred from the nisbah al-Baṣrawī.",
+  "refs": {
+   "shadharat": "8/397"
+  }
  },
  {
   "id": "shatibi",
@@ -5739,7 +6215,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "وكانت وفاته ليلة الجمعة عشر سابع عشر ربيع الأول سنة ثمان وستين وتسعمائة، ودفن بسفح قاسيون.",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "9/173"
+  }
  },
  {
   "id": "buhuti",
@@ -6651,7 +7130,12 @@
   },
   "verification": "verified",
   "evidence_ar": "ة} ، قال: تنظر في وجه الرحمن -عز وجل (1) -. توفي عبد الرزاق: في شوال، سنة إحدى عشرة ومائتين. يحيى بن معين:",
-  "notes": "Outside the atlas's strict Atharī criterion."
+  "notes": "Outside the atlas's strict Atharī criterion.",
+  "refs": {
+   "wafayat": "3/216",
+   "tahdhib": "18/52",
+   "shadharat": "3/55"
+  }
  },
  {
   "id": "ibn-hazm",
@@ -6687,7 +7171,7 @@
     "approx": false
    }
   ],
-  "bio": "Born at Qurṭubah in 384, he first followed the Shāfiʿīs and then the Ẓāhirī school, which he defended to the end. Expelled by the rulers and with some of his books burnt, he withdrew to a village in the countryside of Lablah. His son recorded his death on the evening of Sunday, 28 Shaʿbān 456.",
+  "bio": "Born at Qurṭubah in 384, he first followed the Shāfiʿīs and then the Ẓāhirī school, which he defended to the end. Expelled by the rulers and with some of his books burnt, he withdrew to a village in the countryside of Lablah. His son recorded his death on the evening of Sunday, two nights before the end of Shaʿbān 456.",
   "source": {
    "key": "siyar",
    "work": "Siyar Aʿlām al-Nubalāʾ",
@@ -6702,7 +7186,12 @@
   },
   "verification": "verified",
   "evidence_ar": "(الفصل) ، وهو ست مجلدات، وقرأنا عليه من كتاب (الإيصال) أربع مجلدات في سنة ست وخمسين وأربع مائة، وهو أربعة وعش",
-  "notes": "Outside the atlas's strict Atharī criterion."
+  "notes": "Outside the atlas's strict Atharī criterion.",
+  "refs": {
+   "wafayat": "3/325",
+   "bidayah": "15/795",
+   "shadharat": "5/239"
+  }
  },
  {
   "id": "bayhaqi",
@@ -6762,7 +7251,11 @@
   },
   "verification": "verified",
   "evidence_ar": "في قدمته الأخيرة، مرض، وحضرت المنية، فتوفي: في عاشر شهر جمادى الأولى، سنة ثمان وخمسين (1) وأربع مائة",
-  "notes": "Outside the atlas's strict Atharī criterion."
+  "notes": "Outside the atlas's strict Atharī criterion.",
+  "refs": {
+   "wafayat": "1/75",
+   "bidayah": "16/9"
+  }
  },
  {
   "id": "qadi-iyad",
@@ -6813,7 +7306,12 @@
   },
   "verification": "verified",
   "evidence_ar": ") قال القاضي ابن خلكان (1) : شيوخ القاضي يقاربون المائة (2) ، توفي في سنة أربع وأربعين وخمس مائة، في رمضانها -",
-  "notes": "Outside the atlas's strict Atharī criterion."
+  "notes": "Outside the atlas's strict Atharī criterion.",
+  "refs": {
+   "wafayat": "3/483",
+   "bidayah": "16/352",
+   "shadharat": "6/226"
+  }
  },
  {
   "id": "ibn-al-jawzi",
@@ -6864,7 +7362,12 @@
   },
   "verification": "verified",
   "evidence_ar": "فمرض خمسة أيام، وتوفي ليلة الجمعة، بين العشاءين، الثالث عشر من رمضان، سنة سبع وتسعين وخمس مائة، في داره بقطفت",
-  "notes": "Outside the atlas's strict Atharī criterion."
+  "notes": "Outside the atlas's strict Atharī criterion.",
+  "refs": {
+   "wafayat": "3/140",
+   "bidayah": "16/706",
+   "shadharat": "6/537"
+  }
  },
  {
   "id": "nawawi",
@@ -6942,7 +7445,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "ند والده فحضرته المنية فانتقل إلى رحمة الله في الرابع والعشرين من رجب سنة ست وسبعين وستمائة وقبره ظاهر يزا",
-  "notes": "Outside the atlas's strict Atharī criterion. Not in Siyar; cited from al-Dhahabī's Tadhkirat al-Ḥuffāẓ."
+  "notes": "Outside the atlas's strict Atharī criterion. Not in Siyar; cited from al-Dhahabī's Tadhkirat al-Ḥuffāẓ.",
+  "refs": {
+   "shadharat": "7/618"
+  }
  },
  {
   "id": "ibn-hajar",
@@ -7002,7 +7508,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "ملاه . ولم يزل على جلالته وعظمته في النفوس ومداومته على أنواع الخيرات إلى أن توفي في أواخر ذي الحجة سنة اثنتين وخمسين وكان له مشهد ل",
-  "notes": "Outside the atlas's strict Atharī criterion."
+  "notes": "Outside the atlas's strict Atharī criterion.",
+  "refs": {
+   "shadharat": "9/395"
+  }
  },
  {
   "id": "suyuti",
@@ -7053,7 +7562,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": "وفاته - رضي الله تعالى عنه - في سحر ليلة الجمعة تاسع عشر جمادى الأولى سنة إحدى عشرة وتسعمائة في منزله بروضة",
-  "notes": "Outside the atlas's strict Atharī criterion. Al-Ḍawʾ al-Lāmiʿ (4/65, no. 203) has his entry but was written before he died, so al-Kawākib is used."
+  "notes": "Outside the atlas's strict Atharī criterion. Al-Ḍawʾ al-Lāmiʿ (4/65, no. 203) has his entry but was written before he died, so al-Kawākib is used.",
+  "refs": {
+   "shadharat": "10/74"
+  }
  },
  {
   "id": "mubarakfuri",
@@ -8940,7 +9452,10 @@
   },
   "verification": "verified",
   "evidence_ar": "وقال أبو الحسن المدائني: مات حماد بن سلمة يوم الثلاثاء، في ذي الحجة، سنة سبع وستين ومائة، وصلى عليه: إس",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "shadharat": "2/296"
+  }
  },
  {
   "id": "humaydi",
@@ -8991,7 +9506,11 @@
   },
   "verification": "verified",
   "evidence_ar": "عبد العزى بن قصي صاحب ابن عيينة وراويته، ثقة، كثير الحديث. مات: بمكة، سنة تسع عشرة. وكذا أرخ: الب",
-  "notes": null
+  "notes": null,
+  "refs": {
+   "tahdhib": "14/512",
+   "shadharat": "3/92"
+  }
  },
  {
   "id": "ibn-qutaybah",
@@ -9042,7 +9561,12 @@
   },
   "verification": "verified",
   "evidence_ar": "ثم هدأ فما زال يتشهد إلى السحر، ومات - سامحه الله - وذلك في شهر رجب، سنة ست وسبعين ومائتين. والرجل ليس بص",
-  "notes": "Al-Dhahabī adds that he was 'not a man of ḥadīth' but one of the great scholars of language and reports."
+  "notes": "Al-Dhahabī adds that he was 'not a man of ḥadīth' but one of the great scholars of language and reports.",
+  "refs": {
+   "tarikh_baghdad": "11/411",
+   "wafayat": "3/42",
+   "shadharat": "3/318"
+  }
  },
  {
   "id": "muallimi",
@@ -9774,7 +10298,10 @@
   },
   "verification": "verified-other",
   "evidence_ar": null,
-  "notes": "Siyar Aʿlām al-Nubalāʾ has no entry for him. Birth: Muʿjam al-Mufassirīn (2/479) calls him “of the people of Qurṭubah”, so the birth marker is his family origin rather than a stated birthplace. Al-Dībāj writes Munyat Banī Khaṣīb; the label uses the form Munyat Ibn Khaṣīb."
+  "notes": "Siyar Aʿlām al-Nubalāʾ has no entry for him. Birth: Muʿjam al-Mufassirīn (2/479) calls him “of the people of Qurṭubah”, so the birth marker is his family origin rather than a stated birthplace. Al-Dībāj writes Munyat Banī Khaṣīb; the label uses the form Munyat Ibn Khaṣīb.",
+  "refs": {
+   "shadharat": "7/584"
+  }
  },
  {
   "id": "luhaydan",

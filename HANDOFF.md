@@ -165,3 +165,9 @@ Top-level fields, all present on all 149:
 - Screenshots: final2_*.png, final3_*.png; canvas_test/shots/ (52).
 - sources/, geo/, fonts/, page_fonts/, posters/, posters_r3bak/, canvas_test/ (local harness).
 - handoff/: HANDOFF.md, scholars_min.tsv, scholars.json.
+
+## Round 14 — cross-references and accuracy pass
+- Profiles now show "Also in": volume/page of the scholar's entry in Ibn Saʿd (ed. ʿAṭā), Tārīkh Baghdād (ed. Bashshār), Wafayāt (ed. Iḥsān ʿAbbās), Tahdhīb al-Kamāl (ed. Bashshār, Risālah), Tārīkh al-Islām (ed. Tadmurī), al-Bidāyah (Dār Hajr), Shadharāt (ed. al-Arnaʾūṭ). Stored in scholars.json `refs` and embedded as XR/XRW in the page.
+- 297 refs for 115 scholars. Each was located by name at the head of an entry and checked against the death year; same-name entries were rejected by hand (e.g. Wafayāt "Ibn Mandah" = the grandfather, "al-Ḥāfiẓ ʿAbd al-Ghanī" = al-Azdī, "al-Ḥumaydī" = the Andalusian; Shadharāt 8/279 = Ibn ʿAdlān). Tooling and the list are in refs/.
+- Coverage gaps: Tārīkh al-Islām (17 found) and al-Bidāyah (34) are thin because entries sit inside year/decade sections; Tahdhīb and Tārīkh Baghdād only include men who qualify (Six Books narrators / entered Baghdad). Absence ≠ no entry.
+- Bio fixes from the number audit: Ibn al-Mundhir (318 is Ibn al-Qaṭṭān al-Fāsī's date, not al-Dhahabī's), Ibn Ḥazm (two nights before the end of Shaʿbān 456, not "28"), ʿAṭāʾ note (Siyar calls 117 an error), al-Barbahārī and Ibn Waḍḍāḥ notes (Shadharāt's year).
