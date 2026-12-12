@@ -9445,7 +9445,7 @@
   },
   "verification": "unverified",
   "evidence_ar": null,
-  "notes": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+  "notes": "His teachers are taken from the biographies cited with each teacher link."
  },
  {
   "id": "muqbil",
@@ -9577,8 +9577,8 @@
   "laqab": null,
   "death": {
    "ah": 1442,
-   "ce": "2020–21",
-   "note": null
+   "ce": "2020",
+   "note": "He died in Makkah on Thursday 20 Ṣafar 1442 (8 October 2020), as reported by Hawiyya Press; some reports give 21 Ṣafar."
   },
   "period": "later",
   "places": [
@@ -9592,22 +9592,22 @@
     "approx": false
    }
   ],
-  "bio": "Muḥammad ibn ʿAlī Ādam al-Ithyūbī was an Ethiopian ḥadīth scholar who taught at Dār al-Ḥadīth al-Khayriyyah in Makkah. His works include Dhakhīrat al-ʿUqbā, a commentary on Sunan al-Nasāʾī, and al-Baḥr al-Muḥīṭ al-Thajjāj, a commentary on Ṣaḥīḥ Muslim.",
+  "bio": "Muḥammad ibn ʿAlī ibn Ādam al-Ithyūbī al-Wallawī was an Ethiopian ḥadīth scholar. In his own account of his life he says he was born in about 1366, learnt the Qurʾān from his father and then studied the set texts of the rural schools of his homeland, chiefly under his father. He later moved to Makkah and taught at Dār al-Ḥadīth al-Khayriyyah. His works include Dhakhīrat al-ʿUqbā, a commentary on Sunan al-Nasāʾī, and al-Baḥr al-Muḥīṭ al-Thajjāj, a commentary on Ṣaḥīḥ Muslim.",
   "source": {
    "key": "ref-ithyubi",
-   "work": "No published tarjamah located",
-   "work_ar": "",
-   "author": "",
+   "work": "Tarjamat al-ʿAllāmah Muḥammad ibn ʿAlī ibn Ādam al-Ithyūbī (his own account, aletioupi.com)",
+   "work_ar": "ترجمة العلامة محمد بن علي بن آدم الإتيوبي",
+   "author": "Muḥammad ibn ʿAlī Ādam al-Ithyūbī",
    "edition": "",
    "volume": null,
    "page": null,
    "entry": null,
-   "citation": "No published tarjamah located",
+   "citation": "His own account of his life, aletioupi.com/pages/biography",
    "in_siyar": false
   },
-  "verification": "unverified",
-  "evidence_ar": null,
-  "notes": "No published tarjamah could be located in an accessible text. Every detail here, including his death year, is unverified."
+  "verification": "verified-other",
+  "evidence_ar": "فأنا المدعو محمد ابن الشيخ العلامة علي بن آدم بن موسى الإتيوبي ولدت سنه (1366هجري) تقريباً ... ثم بدأت بقراءة الكتب الدينية حسب المناهج المقررة في أنظمة المدارس الريفية في بلدنا",
+  "notes": "His own account gives no birthplace beyond Ethiopia; the nisbah al-Wallawī refers to the Wollo region."
  },
  {
   "id": "afifi",
@@ -9769,7 +9769,7 @@
   },
   "verification": "unverified",
   "evidence_ar": null,
-  "notes": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+  "notes": "His teachers are taken from the biographies cited with each teacher link."
  },
  {
   "id": "fawzan",
@@ -9820,7 +9820,7 @@
   },
   "verification": "unverified",
   "evidence_ar": null,
-  "notes": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+  "notes": "His teachers are taken from the biographies cited with each teacher link."
  },
  {
   "id": "salih-al-shaykh",
@@ -9862,7 +9862,7 @@
   },
   "verification": "unverified",
   "evidence_ar": null,
-  "notes": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+  "notes": "His teachers are taken from the biographies cited with each teacher link."
  },
  {
   "id": "hammad-salamah",

@@ -5626,7 +5626,7 @@
    "se": "not accessed",
    "sc": "al-Jāmiʿ li-Ḥayāt al-ʿAllāmah Muḥammad ibn Ṣāliḥ al-ʿUthaymīn al-ʿIlmiyyah (not accessed)",
    "v": "unverified",
-   "nt": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+   "nt": "His teachers are taken from the biographies cited with each teacher link."
   },
   {
    "i": "muqbil",
@@ -5701,8 +5701,8 @@
    "k": null,
    "l": null,
    "d": 1442,
-   "c": "2020–21",
-   "dn": null,
+   "c": "2020",
+   "dn": "He died in Makkah on Thursday 20 Ṣafar 1442 (8 October 2020), as reported by Hawiyya Press; some reports give 21 Ṣafar.",
    "p": "later",
    "pl": [
     [
@@ -5710,14 +5710,14 @@
      "taught"
     ]
    ],
-   "b": "Muḥammad ibn ʿAlī Ādam al-Ithyūbī was an Ethiopian ḥadīth scholar who taught at Dār al-Ḥadīth al-Khayriyyah in Makkah. His works include Dhakhīrat al-ʿUqbā, a commentary on Sunan al-Nasāʾī, and al-Baḥr al-Muḥīṭ al-Thajjāj, a commentary on Ṣaḥīḥ Muslim.",
+   "b": "Muḥammad ibn ʿAlī ibn Ādam al-Ithyūbī al-Wallawī was an Ethiopian ḥadīth scholar. In his own account of his life he says he was born in about 1366, learnt the Qurʾān from his father and then studied the set texts of the rural schools of his homeland, chiefly under his father. He later moved to Makkah and taught at Dār al-Ḥadīth al-Khayriyyah. His works include Dhakhīrat al-ʿUqbā, a commentary on Sunan al-Nasāʾī, and al-Baḥr al-Muḥīṭ al-Thajjāj, a commentary on Ṣaḥīḥ Muslim.",
    "sk": "ref-ithyubi",
-   "sw": "No published tarjamah located",
-   "sa": "",
+   "sw": "Tarjamat al-ʿAllāmah Muḥammad ibn ʿAlī ibn Ādam al-Ithyūbī (his own account, aletioupi.com)",
+   "sa": "Muḥammad ibn ʿAlī Ādam al-Ithyūbī",
    "se": "",
-   "sc": "No published tarjamah located",
-   "v": "unverified",
-   "nt": "No published tarjamah could be located in an accessible text. Every detail here, including his death year, is unverified."
+   "sc": "His own account of his life, aletioupi.com/pages/biography",
+   "v": "verified-other",
+   "nt": "His own account gives no birthplace beyond Ethiopia; the nisbah al-Wallawī refers to the Wollo region."
   },
   {
    "i": "afifi",
@@ -5808,7 +5808,7 @@
    "se": "",
    "sc": null,
    "v": "unverified",
-   "nt": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+   "nt": "His teachers are taken from the biographies cited with each teacher link."
   },
   {
    "i": "fawzan",
@@ -5837,7 +5837,7 @@
    "se": "",
    "sc": null,
    "v": "unverified",
-   "nt": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+   "nt": "His teachers are taken from the biographies cited with each teacher link."
   },
   {
    "i": "salih-al-shaykh",
@@ -5862,7 +5862,7 @@
    "se": "",
    "sc": null,
    "v": "unverified",
-   "nt": "His teachers are taken from the biographies cited with each teacher link; the other details have not been checked against a published biography."
+   "nt": "His teachers are taken from the biographies cited with each teacher link."
   },
   {
    "i": "hammad-salamah",
