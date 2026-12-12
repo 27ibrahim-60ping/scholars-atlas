@@ -145,6 +145,14 @@
  },
  {
   "teacher": "abd-allah-ibn-abd-al-latif",
+  "student": "ibn-ibrahim",
+  "found_in": "x:web:abd-allah-ibn-abd-al-latif--ibn-ibrahim",
+  "cite": "Biography of Muḥammad ibn Ibrāhīm Āl al-Shaykh, Midad — https://midad.com/article/203960",
+  "evidence_ar": "عمه الشيخ عبد الله بن عبد اللطيف: وبدأ في الدراسة عليه قبل أن يفقد بصره",
+  "note": "his uncle; he began studying with him before he lost his sight"
+ },
+ {
+  "teacher": "abd-allah-ibn-abd-al-latif",
   "student": "ibn-sahman",
   "found_in": "ibn-sahman",
   "cite": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah, 16/444",
@@ -329,6 +337,30 @@
  },
  {
   "teacher": "afifi",
+  "student": "abbad",
+  "found_in": "x:web:afifi--abbad",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād — https://shamela.ws/book/2080/196",
+  "evidence_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
+  "note": null
+ },
+ {
+  "teacher": "afifi",
+  "student": "aqil",
+  "found_in": "x:web:afifi--aqil",
+  "cite": "Biography of ʿAbd Allāh al-ʿAqīl, Midad — https://midad.com/scholar/499",
+  "evidence_ar": "أمثال الشيخ العلامة محمد الأمين الشنقيطي صاحب أضواء البيان، والشيخ عبد الرزاق عفيفي، وغيرهما.",
+  "note": "at the College of Sharia in al-Riyāḍ"
+ },
+ {
+  "teacher": "afifi",
+  "student": "fawzan",
+  "found_in": "x:web:afifi--fawzan",
+  "cite": "Biography of Ṣāliḥ al-Fawzān, Midad — https://midad.com/scholar/36192",
+  "evidence_ar": "وفضيلة الشيخ محمد الأمين الشنقيطي, وفضيلة الشيخ عبد الرزاق عفيفي, وفضيلة الشيخ صالح بن عبد الرحمن السكيتي",
+  "note": null
+ },
+ {
+  "teacher": "afifi",
   "student": "ghudayyan",
   "found_in": "ghudayyan",
   "cite": "al-Waṭan (al-Riyāḍ), obituary, 2 June 2010 / 19 Jumādā al-Ākhirah 1431",
@@ -345,11 +377,35 @@
  },
  {
   "teacher": "afifi",
+  "student": "ibn-uthaymin",
+  "found_in": "x:web:afifi--ibn-uthaymin",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on ʿAbd al-Razzāq ʿAfīfī — https://shamela.ws/book/2080/200",
+  "evidence_ar": "من الصعب جدا احصاء كل الطلاب الذين درسوا عليه......لكن هؤلاء ابرزهم: ١) محمد الصالح العثيمين",
+  "note": "named in ʿAfīfī's biography among his best-known students"
+ },
+ {
+  "teacher": "afifi",
   "student": "jami",
   "found_in": "jami",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 275",
   "evidence_ar": "أخذ العلم بالرياض على فضيلة الشيخ محمد الأمين الشنقيطي رحمه الله، وفضيلة الشيخ العلاَّمة المحدِّث حماد الأنصاري رحمه الله, وتأثر المُتَرجم له بالشيخ عبد الرزاق عفيفي كثيراً حتى في أسلوب تدريسه. كما استفاد وتأثر بفضيلة الشيخ العلاَّمة",
   "note": null
+ },
+ {
+  "teacher": "afifi",
+  "student": "luhaydan",
+  "found_in": "x:web:afifi--luhaydan",
+  "cite": "Obituary of Ṣāliḥ al-Luḥaydān, al-Jazīrah newspaper, 25 January 2022 — https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "evidence_ar": "الشيخ عبد الرزاق عفيفي نائب مفتي المملكة رحمه الله.",
+  "note": null
+ },
+ {
+  "teacher": "afifi",
+  "student": "mufti-abd-al-aziz",
+  "found_in": "x:web:afifi--mufti-abd-al-aziz",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on ʿAbd al-Razzāq ʿAfīfī — https://shamela.ws/book/2080/200",
+  "evidence_ar": "من الصعب جدا احصاء كل الطلاب الذين درسوا عليه......لكن هؤلاء ابرزهم: ٦) عبد العزيز بن عبد الله آل الشيخ",
+  "note": "named in ʿAfīfī's biography among his best-known students"
  },
  {
   "teacher": "ahmad",
@@ -445,6 +501,14 @@
   "found_in": "sulayman-ibn-abd-allah",
   "cite": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah, 16/384",
   "evidence_ar": "المثل في زمنه بالذكاء، وكان حسن الخط، ليس في زمنه من يكتب بالقلم مثله. أخذ العلم عن أبيه، والشيخ حمد بن معمر، وعن عميه الشيخ حسين، والشيخ علي",
+  "note": null
+ },
+ {
+  "teacher": "aqil",
+  "student": "salih-al-shaykh",
+  "found_in": "x:web:aqil--salih-al-shaykh",
+  "cite": "Biography of Ṣāliḥ Āl al-Shaykh, Ketab Online — https://ketabonline.com/ar/authors/1042916",
+  "evidence_ar": "والشيخ عبد العزيز بن مرشد ، والشيخ عبد الله بن عقيل ، والشيخ عبد الله بن غديان",
   "note": null
  },
  {
@@ -680,6 +744,14 @@
   "note": null
  },
  {
+  "teacher": "ghudayyan",
+  "student": "salih-al-shaykh",
+  "found_in": "x:web:ghudayyan--salih-al-shaykh",
+  "cite": "Biography of Ṣāliḥ Āl al-Shaykh, Ketab Online — https://ketabonline.com/ar/authors/1042916",
+  "evidence_ar": "والشيخ عبد العزيز بن مرشد ، والشيخ عبد الله بن عقيل ، والشيخ عبد الله بن غديان",
+  "note": null
+ },
+ {
   "teacher": "hafiz-hakami",
   "student": "najmi",
   "found_in": "najmi",
@@ -781,6 +853,22 @@
   "found_in": "muqbil",
   "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
   "evidence_ar": "(السيد محمد الحكيم) والشيخ (محمود عبد الوهاب فائد) المصريان. وكان أبرز من درسنا الشيخ (محمد الأمين المصري) - رحمه الله - وفي آخرها الشيخ (حماد بن محمد الأنصاري).",
+  "note": null
+ },
+ {
+  "teacher": "hammad-ansari",
+  "student": "rabi",
+  "found_in": "x:web:hammad-ansari--rabi",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on Ḥammād al-Anṣārī — https://shamela.ws/book/2080/64",
+  "evidence_ar": "هذا وقد تتلمذ على يديه - رحمه الله - جمع غفير من طلاب العلم والمشايخ ... الشيخ بكر أبو زيد , والشيخ ربيع بن هادي , والشيخ صالح العبود , والشيخ صالح آل الشيخ",
+  "note": "named in Ḥammād's biography among his students"
+ },
+ {
+  "teacher": "hammad-ansari",
+  "student": "salih-al-shaykh",
+  "found_in": "x:web:hammad-ansari--salih-al-shaykh",
+  "cite": "Biography of Ṣāliḥ Āl al-Shaykh, Ketab Online — https://ketabonline.com/ar/authors/1042916",
+  "evidence_ar": "والشيخ صالح الأطرم ، والشيخ حماد الأنصاري ، والشيخ إسماعيل الأنصاري",
   "note": null
  },
  {
@@ -985,6 +1073,22 @@
  },
  {
   "teacher": "ibn-baz",
+  "student": "abbad",
+  "found_in": "x:web:ibn-baz--abbad",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād — https://shamela.ws/book/2080/196",
+  "evidence_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
+  "note": null
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "fawzan",
+  "found_in": "x:web:ibn-baz--fawzan",
+  "cite": "Biography of Ṣāliḥ al-Fawzān, Midad — https://midad.com/scholar/36192",
+  "evidence_ar": "تتلمذ فضيلة الشيخ على أيدي عدد من العلماء والفقهاء البارزين, ومن أشهرهم سماحة الشيخ عبد العزيز بن باز",
+  "note": null
+ },
+ {
+  "teacher": "ibn-baz",
   "student": "ghudayyan",
   "found_in": "ghudayyan",
   "cite": "al-Waṭan (al-Riyāḍ), obituary, 2 June 2010 / 19 Jumādā al-Ākhirah 1431",
@@ -993,10 +1097,26 @@
  },
  {
   "teacher": "ibn-baz",
+  "student": "ibn-uthaymin",
+  "found_in": "x:web:ibn-baz--ibn-uthaymin",
+  "cite": "Muḥammad Ḥasan ʿAbd al-Ghaffār, lecture on the life of Ibn ʿUthaymīn (transcript), Islamweb — https://audio.islamweb.net/audio/lectures/fulltext/147303",
+  "evidence_ar": "أيضاً: من مشايخ الشيخ ابن عثيمين رحمة الله عليه الشيخ ابن باز",
+  "note": null
+ },
+ {
+  "teacher": "ibn-baz",
   "student": "jami",
   "found_in": "jami",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 275",
   "evidence_ar": "الله. كما كان ملازماً لفضيلة الشيخ عبد الرحمن الأفريقي رحمه الله، كما لازم سماحة الشيخ عبد العزيز بن باز رحمه الله, فنهل من علمهِ الجم وخُلُقهِ الكريم",
+  "note": null
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "luhaydan",
+  "found_in": "x:web:ibn-baz--luhaydan",
+  "cite": "Obituary of Ṣāliḥ al-Luḥaydān, al-Jazīrah newspaper, 25 January 2022 — https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "evidence_ar": "الشيخ عبد العزيز بن عبدالله بن باز مفتي المملكة في زمانه رحمه الله.",
   "note": null
  },
  {
@@ -1032,6 +1152,22 @@
   "note": null
  },
  {
+  "teacher": "ibn-baz",
+  "student": "salih-al-shaykh",
+  "found_in": "x:web:ibn-baz--salih-al-shaykh",
+  "cite": "Biography of Ṣāliḥ Āl al-Shaykh, Tarājim — https://tarajm.com/people/93922",
+  "evidence_ar": "ودرس على عدد من العلماء وهم: الشيخ عبد العزيز بن عبد الله بن عبد الرحمن بن باز.",
+  "note": null
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "zayd-madkhali",
+  "found_in": "x:web:ibn-baz--zayd-madkhali",
+  "cite": "Obituary and biography of Zayd al-Madkhalī, Sabq — https://sabq.org/saudia/iwtfde",
+  "evidence_ar": "سماحة الشيخ / عبد العزيز بن عبد الله بن باز رحمه الله",
+  "note": null
+ },
+ {
   "teacher": "ibn-faradi",
   "student": "ibn-abd-al-barr",
   "found_in": "ibn-faradi",
@@ -1049,6 +1185,14 @@
  },
  {
   "teacher": "ibn-humayd",
+  "student": "fawzan",
+  "found_in": "x:web:ibn-humayd--fawzan",
+  "cite": "Biography of Ṣāliḥ al-Fawzān, Midad — https://midad.com/scholar/36192",
+  "evidence_ar": "وسماحة الشيخ عبد الله بن حميد, حيث كان يحضر دروسه في جامع بريدة",
+  "note": "attended his lessons in the Great Mosque of Buraydah"
+ },
+ {
+  "teacher": "ibn-humayd",
   "student": "muqbil",
   "found_in": "muqbil",
   "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
@@ -1062,6 +1206,22 @@
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 63",
   "evidence_ar": "محمد بن عبد المحسن الخيال قاضي المدينة سابقا في النحو والفرائض. - كما قرأ على سماحة العلامة الفقيه عبد الله بن محمد بن حميد",
   "note": null
+ },
+ {
+  "teacher": "ibn-ibrahim",
+  "student": "abbad",
+  "found_in": "x:web:ibn-ibrahim--abbad",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād — https://shamela.ws/book/2080/196",
+  "evidence_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
+  "note": null
+ },
+ {
+  "teacher": "ibn-ibrahim",
+  "student": "aqil",
+  "found_in": "x:web:ibn-ibrahim--aqil",
+  "cite": "Biography of ʿAbd Allāh al-ʿAqīl, Midad — https://midad.com/scholar/499",
+  "evidence_ar": "أخذ عنه شيخنا في الرياض لما كان قاضيا بها، ثم لازمه أربعة عشر عاما",
+  "note": "studied with him in al-Riyāḍ and stayed with him for fourteen years"
  },
  {
   "teacher": "ibn-ibrahim",
@@ -1093,6 +1253,14 @@
   "found_in": "jami",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 275",
   "evidence_ar": "وفضيلة الشيخ علي بن مهنا القاضي بالمحكمة الشرعية الكبرى بالمدينة سابقاً، كما أنه لازم حِلَق العلم المنتشرة في الرياض. فقد استفاد وتأثر بسماحة المفتي العلاَّمة الفقيه الأصولي الشيخ محمد بن إبراهيم آل الشيخ رحمه",
+  "note": null
+ },
+ {
+  "teacher": "ibn-ibrahim",
+  "student": "luhaydan",
+  "found_in": "x:web:ibn-ibrahim--luhaydan",
+  "cite": "Obituary of Ṣāliḥ al-Luḥaydān, al-Jazīrah newspaper, 25 January 2022 — https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "evidence_ar": "الشيخ محمد بن إبراهيم مفتي عام المملكة في زمانه رحمه الله.",
   "note": null
  },
  {
@@ -1568,6 +1736,14 @@
   "note": null
  },
  {
+  "teacher": "jami",
+  "student": "zayd-madkhali",
+  "found_in": "x:web:jami--zayd-madkhali",
+  "cite": "Obituary and biography of Zayd al-Madkhalī, Sabq — https://sabq.org/saudia/iwtfde",
+  "evidence_ar": "الشيخ الدكتور / محمد أمان بن علي الجامي رحمه الله",
+  "note": null
+ },
+ {
   "teacher": "jayyani",
   "student": "ibn-sukkarah",
   "found_in": "jayyani",
@@ -1744,6 +1920,14 @@
   "note": null
  },
  {
+  "teacher": "mubarakfuri",
+  "student": "hilali",
+  "found_in": "x:web:mubarakfuri--hilali",
+  "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on Taqī al-Dīn al-Hilālī — https://shamela.ws/book/2080/352",
+  "evidence_ar": "أخذ العلم عن الشيخ عبد الرحمن بن عبد الرحيم المباركفوري، وهو أفضل علماء الهند في ذلك الزمان.",
+  "note": "in India"
+ },
+ {
   "teacher": "mujahid",
   "student": "ayyub",
   "found_in": "mujahid",
@@ -1872,6 +2056,22 @@
   "note": null
  },
  {
+  "teacher": "sadi",
+  "student": "aqil",
+  "found_in": "x:web:sadi--aqil",
+  "cite": "Biography of ʿAbd Allāh al-ʿAqīl, Midad — https://midad.com/scholar/499",
+  "evidence_ar": "العلاّمة عبد الرحمن بن ناصر السّعدي لفترات متعددة، وكانت بداية الطلب عليه سنة 1348هـ",
+  "note": "studied with him at several periods from 1348"
+ },
+ {
+  "teacher": "sadi",
+  "student": "ibn-uthaymin",
+  "found_in": "x:web:sadi--ibn-uthaymin",
+  "cite": "Muḥammad Ḥasan ʿAbd al-Ghaffār, lecture on the life of Ibn ʿUthaymīn (transcript), Islamweb — https://audio.islamweb.net/audio/lectures/fulltext/147303",
+  "evidence_ar": "وكان في مقدمة شيوخه: الشيخ عبد الرحمن بن ناصر السعدي، المفسر الفقيه",
+  "note": "his foremost teacher"
+ },
+ {
   "teacher": "sahnun",
   "student": "baqi",
   "found_in": "sahnun",
@@ -1945,6 +2145,30 @@
  },
  {
   "teacher": "shinqiti",
+  "student": "abbad",
+  "found_in": "x:web:shinqiti--abbad",
+  "cite": "ʿAbd al-Raḥmān al-Harfī, biography of al-Shinqīṭī, Midad — https://midad.com/article/203971",
+  "evidence_ar": "معالي الشيخ عبد المحسن العباد: درس عليه في كلية الشريعة.",
+  "note": "at the College of Sharia in al-Riyāḍ"
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "aqil",
+  "found_in": "x:web:shinqiti--aqil",
+  "cite": "Biography of ʿAbd Allāh al-ʿAqīl, Midad — https://midad.com/scholar/499",
+  "evidence_ar": "أمثال الشيخ العلامة محمد الأمين الشنقيطي صاحب أضواء البيان، والشيخ عبد الرزاق عفيفي، وغيرهما.",
+  "note": "at the College of Sharia in al-Riyāḍ"
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "fawzan",
+  "found_in": "x:web:shinqiti--fawzan",
+  "cite": "Biography of Ṣāliḥ al-Fawzān, Midad — https://midad.com/scholar/36192",
+  "evidence_ar": "وفضيلة الشيخ محمد الأمين الشنقيطي, وفضيلة الشيخ عبد الرزاق عفيفي, وفضيلة الشيخ صالح بن عبد الرحمن السكيتي",
+  "note": null
+ },
+ {
+  "teacher": "shinqiti",
   "student": "ghudayyan",
   "found_in": "ghudayyan",
   "cite": "al-Waṭan (al-Riyāḍ), obituary, 2 June 2010 / 19 Jumādā al-Ākhirah 1431",
@@ -1961,10 +2185,26 @@
  },
  {
   "teacher": "shinqiti",
+  "student": "ibn-uthaymin",
+  "found_in": "x:web:shinqiti--ibn-uthaymin",
+  "cite": "ʿAbd al-Raḥmān al-Harfī, biography of al-Shinqīṭī, Midad — https://midad.com/article/203971",
+  "evidence_ar": "الشيخ العلامة محمد الصالح العثيمين - رحمه الله - : درس عليه في كلية الشريعة.",
+  "note": "at the College of Sharia in al-Riyāḍ"
+ },
+ {
+  "teacher": "shinqiti",
   "student": "jami",
   "found_in": "jami",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 275",
   "evidence_ar": "لفضيلة الشيخ عبد الرحمن الأفريقي رحمه الله، كما لازم سماحة الشيخ عبد العزيز بن باز رحمه الله, فنهل من علمهِ الجم وخُلُقهِ الكريم، كما أخذ العلم بالرياض على فضيلة الشيخ محمد الأمين الشنقيطي رحمه الله",
+  "note": null
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "luhaydan",
+  "found_in": "x:web:shinqiti--luhaydan",
+  "cite": "Obituary of Ṣāliḥ al-Luḥaydān, al-Jazīrah newspaper, 25 January 2022 — https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "evidence_ar": "الشيخ محمد بن الأمين الشنقيطي صاحب تفسير أضواء البيان رحمه الله.",
   "note": null
  },
  {

@@ -192,3 +192,8 @@ Top-level fields, all present on all 149:
 - Added (Siyar): Abū Yūsuf 8/535, al-Fuḍayl ibn ʿIyāḍ 8/421, Muḥammad ibn al-Ḥasan al-Shaybānī 9/134, Yaḥyā ibn Abī Kathīr 6/27 (new place al-Yamāmah, approx. region dot). Links from their entries; fudayl→abd-al-razzaq skipped (flagged scholar).
 - Page sync tool: /home/claude/work/tools/sync_page.py (D, LNK, XR, C, PINFO from scholars.json/links.json).
 - Posters regenerated (0 forced labels). Now 181 scholars.
+
+## Round 18 — modern teacher–student links from biographies
+- links/web_links.json: 30 links for later/modern scholars from their biographies (Midad, al-Muʿjam al-Jāmiʿ on Shamela, Ketab Online, Sabq, al-Jazīrah, Islamweb transcript, Tarājim). Each keeps URL + Arabic quote; build.py adds them as found_in "x:web:<key>", sync_page.py emits matching XSRC entries so the profile shows the source.
+- Research files in refs/links_research/ (student side and teacher side). Rejected: al-ʿAẓīmābādī→al-Mubārakfūrī (only says he stayed with him helping on ʿAwn al-Maʿbūd). Ibn Bāz→Ṣāliḥ Āl al-Shaykh kept on the Tarājim page, confirmed by the owner.
+- Still no teachers/students in the atlas for al-Rāshidī (his teachers are Sindhī/Indian scholars not in the atlas), al-Muʿallimī, al-Ithyūbī, Aḥmad Shākir, Ṣiddīq Ḥasan Khān, al-ʿAẓīmābādī.

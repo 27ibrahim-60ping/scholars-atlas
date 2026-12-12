@@ -1,0 +1,130 @@
+[
+ {
+  "teacher": "ibn-baz",
+  "student": "fawzan",
+  "url": "https://midad.com/scholar/36192",
+  "source": "Biography of Shaykh Ṣāliḥ al-Fawzān, 'Mashāyikhuh' section, Midad (midad.com)",
+  "quote_ar": "تتلمذ فضيلة الشيخ على أيدي عدد من العلماء والفقهاء البارزين, ومن أشهرهم سماحة الشيخ عبد العزيز بن باز",
+  "note": "Also taught him inheritance law at the College of Sharia, Riyadh (Saudipedia)"
+ },
+ {
+  "teacher": "ibn-humayd",
+  "student": "fawzan",
+  "url": "https://midad.com/scholar/36192",
+  "source": "Biography of Shaykh Ṣāliḥ al-Fawzān, 'Mashāyikhuh' section, Midad (midad.com)",
+  "quote_ar": "وسماحة الشيخ عبد الله بن حميد, حيث كان يحضر دروسه في جامع بريدة",
+  "note": "attended his lessons at the Buraydah mosque"
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "fawzan",
+  "url": "https://midad.com/scholar/36192",
+  "source": "Biography of Shaykh Ṣāliḥ al-Fawzān, 'Mashāyikhuh' section, Midad (midad.com)",
+  "quote_ar": "وفضيلة الشيخ محمد الأمين الشنقيطي, وفضيلة الشيخ عبد الرزاق عفيفي, وفضيلة الشيخ صالح بن عبد الرحمن السكيتي",
+  "note": ""
+ },
+ {
+  "teacher": "afifi",
+  "student": "fawzan",
+  "url": "https://midad.com/scholar/36192",
+  "source": "Biography of Shaykh Ṣāliḥ al-Fawzān, 'Mashāyikhuh' section, Midad (midad.com)",
+  "quote_ar": "وفضيلة الشيخ محمد الأمين الشنقيطي, وفضيلة الشيخ عبد الرزاق عفيفي, وفضيلة الشيخ صالح بن عبد الرحمن السكيتي",
+  "note": ""
+ },
+ {
+  "teacher": "ghudayyan",
+  "student": "salih-al-shaykh",
+  "url": "https://ketabonline.com/ar/authors/1042916",
+  "source": "Biography of Ṣāliḥ Āl al-Shaykh, ketabonline.com authors page",
+  "quote_ar": "والشيخ عبد العزيز بن مرشد ، والشيخ عبد الله بن عقيل ، والشيخ عبد الله بن غديان",
+  "note": ""
+ },
+ {
+  "teacher": "aqil",
+  "student": "salih-al-shaykh",
+  "url": "https://ketabonline.com/ar/authors/1042916",
+  "source": "Biography of Ṣāliḥ Āl al-Shaykh, ketabonline.com authors page",
+  "quote_ar": "والشيخ عبد العزيز بن مرشد ، والشيخ عبد الله بن عقيل ، والشيخ عبد الله بن غديان",
+  "note": ""
+ },
+ {
+  "teacher": "hammad-ansari",
+  "student": "salih-al-shaykh",
+  "url": "https://ketabonline.com/ar/authors/1042916",
+  "source": "Biography of Ṣāliḥ Āl al-Shaykh, ketabonline.com authors page",
+  "quote_ar": "والشيخ صالح الأطرم ، والشيخ حماد الأنصاري ، والشيخ إسماعيل الأنصاري",
+  "note": "listed among those he 'studied under' (كما درس على عدد من العلماء منهم)"
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "salih-al-shaykh",
+  "url": "https://tarajm.com/people/93922",
+  "source": "Biography of Ṣāliḥ Āl al-Shaykh, tarajm.com (biographical aggregator; weaker source)",
+  "quote_ar": "ودرس على عدد من العلماء وهم: الشيخ عبد العزيز بن عبد الله بن عبد الرحمن بن باز.",
+  "note": "weaker source; not corroborated on ketabonline page"
+ },
+ {
+  "teacher": "ibn-ibrahim",
+  "student": "aqil",
+  "url": "https://midad.com/scholar/499",
+  "source": "Biography of Shaykh ʿAbd Allāh al-ʿAqīl, Midad (midad.com)",
+  "quote_ar": "أخذ عنه شيخنا في الرياض لما كان قاضيا بها، ثم لازمه أربعة عشر عاما",
+  "note": "studied with him and accompanied him 14 years at Dār al-Iftā'"
+ },
+ {
+  "teacher": "sadi",
+  "student": "aqil",
+  "url": "https://midad.com/scholar/499",
+  "source": "Biography of Shaykh ʿAbd Allāh al-ʿAqīl, Midad (midad.com)",
+  "quote_ar": "العلاّمة عبد الرحمن بن ناصر السّعدي لفترات متعددة، وكانت بداية الطلب عليه سنة 1348هـ",
+  "note": "studied with him in several periods starting 1348 AH"
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "aqil",
+  "url": "https://midad.com/scholar/499",
+  "source": "Biography of Shaykh ʿAbd Allāh al-ʿAqīl, Midad (midad.com)",
+  "quote_ar": "أمثال الشيخ العلامة محمد الأمين الشنقيطي صاحب أضواء البيان، والشيخ عبد الرزاق عفيفي، وغيرهما.",
+  "note": "benefited from scholars teaching at the College of Sharia, Riyadh"
+ },
+ {
+  "teacher": "afifi",
+  "student": "aqil",
+  "url": "https://midad.com/scholar/499",
+  "source": "Biography of Shaykh ʿAbd Allāh al-ʿAqīl, Midad (midad.com)",
+  "quote_ar": "أمثال الشيخ العلامة محمد الأمين الشنقيطي صاحب أضواء البيان، والشيخ عبد الرزاق عفيفي، وغيرهما.",
+  "note": "benefited from scholars teaching at the College of Sharia, Riyadh"
+ },
+ {
+  "teacher": "ibn-ibrahim",
+  "student": "luhaydan",
+  "url": "https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "source": "Obituary/biography of Shaykh Ṣāliḥ al-Luḥaydān, al-Jazirah newspaper, 25 Jan 2022",
+  "quote_ar": "ومع هذا كان يطلب العلم على المشائخ هناك، منهم: الشيخ محمد بن إبراهيم مفتي عام المملكة في زمانه رحمه الله.",
+  "note": "studied with him in Riyadh (also secretary to him in fatwa, Saudipedia)"
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "luhaydan",
+  "url": "https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "source": "Obituary/biography of Shaykh Ṣāliḥ al-Luḥaydān, al-Jazirah newspaper, 25 Jan 2022",
+  "quote_ar": "ومع هذا كان يطلب العلم على المشائخ هناك، منهم: الشيخ عبد العزيز بن عبدالله بن باز مفتي المملكة في زمانه رحمه الله.",
+  "note": ""
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "luhaydan",
+  "url": "https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "source": "Obituary/biography of Shaykh Ṣāliḥ al-Luḥaydān, al-Jazirah newspaper, 25 Jan 2022",
+  "quote_ar": "ومع هذا كان يطلب العلم على المشائخ هناك، منهم: الشيخ محمد بن الأمين الشنقيطي صاحب تفسير أضواء البيان رحمه الله.",
+  "note": ""
+ },
+ {
+  "teacher": "afifi",
+  "student": "luhaydan",
+  "url": "https://www.al-jazirah.com/2022/20220125/wa1.htm",
+  "source": "Obituary/biography of Shaykh Ṣāliḥ al-Luḥaydān, al-Jazirah newspaper, 25 Jan 2022",
+  "quote_ar": "ومع هذا كان يطلب العلم على المشائخ هناك، منهم: الشيخ عبد الرزاق عفيفي نائب مفتي المملكة رحمه الله.",
+  "note": ""
+ }
+]

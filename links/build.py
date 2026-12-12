@@ -48,13 +48,20 @@ for a,b,f,c,rx in getattr(D,'ADDX',[]):
     s0=max(0,m.start()-120); s0=t.rfind(' ',0,s0)+1 if s0>0 else 0
     e0=min(len(t),m.end()+80); e1=t.find(' ',e0); e0=e1 if e1>0 else len(t)
     links[(a,b)]=dict(found_in=b,ar=clip(t[s0:e0])); XC[(a,b)]=c
+import json as _j, os as _o
+WEB=_j.load(open(f'{ROOT}/links/web_links.json',encoding='utf-8')) if _o.path.exists(f'{ROOT}/links/web_links.json') else []
+XW={}
+for w in WEB:
+    k=(w['teacher'],w['student'])
+    if k in links: continue          # keep the classical/entry-based evidence when it exists
+    links[k]=dict(found_in='x:web:'+w['key'],ar=w['quote_ar']); XC[k]=w['source']+' — '+w['url']; XW[k]=w.get('note')
 for k in getattr(D,'DROP',set()): links.pop(k,None)
 out=[]
 for (a,b),v in sorted(links.items()):
     assert a in S and b in S and a not in FLAG and b not in FLAG and a!=b,(a,b)
-    src=S[v['found_in']]['source']
+    src=S[v['found_in']]['source'] if v['found_in'] in S else {'citation':XC[(a,b)]}
     cite=XC.get((a,b)) or re.sub(r'\s*\((not accessed)\)','',src['citation'])
-    out.append(dict(teacher=a,student=b,found_in=v['found_in'],cite=cite,evidence_ar=v['ar'],note=D.NOTE.get((a,b))))
+    out.append(dict(teacher=a,student=b,found_in=v['found_in'],cite=cite,evidence_ar=v['ar'],note=D.NOTE.get((a,b)) or XW.get((a,b))))
 # reciprocal / sanity
 pairs={(o['teacher'],o['student']) for o in out}
 mut=[p for p in pairs if (p[1],p[0]) in pairs]

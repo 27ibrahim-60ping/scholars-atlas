@@ -1,0 +1,82 @@
+[
+ {
+  "teacher": "shinqiti",
+  "student": "ibn-uthaymin",
+  "url": "https://midad.com/article/203971",
+  "source": "Biography of al-Shinqīṭī by ʿAbd al-Raḥmān al-Harfī, Midad (midad.com), listing his students",
+  "quote_ar": "الشيخ العلامة محمد الصالح العثيمين - رحمه الله - : درس عليه في كلية الشريعة.",
+  "note": "studied with him at the College of Sharia (Riyadh)"
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "abbad",
+  "url": "https://midad.com/article/203971",
+  "source": "Biography of al-Shinqīṭī by ʿAbd al-Raḥmān al-Harfī, Midad (midad.com), listing his students",
+  "quote_ar": "معالي الشيخ عبد المحسن العباد: درس عليه في كلية الشريعة.",
+  "note": "studied with him at the College of Sharia"
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "ibn-uthaymin",
+  "url": "https://audio.islamweb.net/audio/lectures/fulltext/147303",
+  "source": "Transcribed biography of Ibn ʿUthaymīn by Muḥammad Ḥasan ʿAbd al-Ghaffār, Islamweb",
+  "quote_ar": "أيضاً: من مشايخ الشيخ ابن عثيمين رحمة الله عليه الشيخ ابن باز",
+  "note": "studied hadith with Ibn Baz"
+ },
+ {
+  "teacher": "sadi",
+  "student": "ibn-uthaymin",
+  "url": "https://audio.islamweb.net/audio/lectures/fulltext/147303",
+  "source": "Transcribed biography of Ibn ʿUthaymīn by Muḥammad Ḥasan ʿAbd al-Ghaffār, Islamweb",
+  "quote_ar": "وكان في مقدمة شيوخه: الشيخ عبد الرحمن بن ناصر السعدي، المفسر الفقيه",
+  "note": ""
+ },
+ {
+  "teacher": "ibn-ibrahim",
+  "student": "abbad",
+  "url": "https://shamela.ws/book/2080/196",
+  "source": "al-Muʿjam al-Jāmiʿ fī Tarājim al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād (Shamela edition)",
+  "quote_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
+  "note": "studied at university and in mosque circles; quote has an ellipsis omitting ʿAbd al-Raḥmān al-Afrīqī"
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "abbad",
+  "url": "https://shamela.ws/book/2080/196",
+  "source": "al-Muʿjam al-Jāmiʿ fī Tarājim al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād (Shamela edition)",
+  "quote_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
+  "note": "same entry"
+ },
+ {
+  "teacher": "afifi",
+  "student": "abbad",
+  "url": "https://shamela.ws/book/2080/196",
+  "source": "al-Muʿjam al-Jāmiʿ fī Tarājim al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād (Shamela edition)",
+  "quote_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
+  "note": "same entry"
+ },
+ {
+  "teacher": "mubarakfuri",
+  "student": "hilali",
+  "url": "https://shamela.ws/book/2080/352",
+  "source": "al-Muʿjam al-Jāmiʿ fī Tarājim al-Muʿāṣirīn, entry on Taqī al-Dīn al-Hilālī (Shamela edition); same text on ketabonline.com/ar/authors/593",
+  "quote_ar": "أخذ العلم عن الشيخ عبد الرحمن بن عبد الرحيم المباركفوري، وهو أفضل علماء الهند في ذلك الزمان.",
+  "note": "studied with him in India"
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "zayd-madkhali",
+  "url": "https://sabq.org/saudia/iwtfde",
+  "source": "Sabq newspaper obituary and biography of Shaykh Zayd al-Madkhalī (list of his teachers)",
+  "quote_ar": "سماحة الشيخ / عبد العزيز بن عبد الله بن باز رحمه الله",
+  "note": "item 12 in the teacher list on the page"
+ },
+ {
+  "teacher": "jami",
+  "student": "zayd-madkhali",
+  "url": "https://sabq.org/saudia/iwtfde",
+  "source": "Sabq newspaper obituary and biography of Shaykh Zayd al-Madkhalī (list of his teachers)",
+  "quote_ar": "الشيخ الدكتور / محمد أمان بن علي الجامي رحمه الله",
+  "note": "item 11 in the teacher list on the page"
+ }
+]
