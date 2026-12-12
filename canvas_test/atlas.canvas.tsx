@@ -311,9 +311,13 @@ export default function Atlas() {
     const v = live.current;
     if (pts.current.size === 2) {
       const a = [...pts.current.values()];
-      pinch.current = { d: Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y), s: v.s, cx: (a[0].x + a[1].x) / 2, cy: (a[0].y + a[1].y) / 2, vx: v.x, vy: v.y };
-      drag.current = null; downCity.current = null; return;
+      const r0 = vpRef.current ? vpRef.current.getBoundingClientRect() : { left: 0, top: 0 };
+      const cx0 = (a[0].x + a[1].x) / 2 - r0.left, cy0 = (a[0].y + a[1].y) / 2 - r0.top;
+      // map point under the two-finger midpoint; it stays under the (moving) midpoint while pinching
+      pinch.current = { d: Math.max(1, Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y)), s: v.s, cx: (cx0 - v.x) / v.s, cy: (cy0 - v.y) / v.s, vx: v.x, vy: v.y };
+      drag.current = null; downCity.current = null; gest.current = true; return;
     }
+    if (pts.current.size > 2) return;
     // nearest marker centre among the markers whose hit area is under the pointer (overlapping neighbours resolve to the closest)
     let best: string | null = null, bd = 1e9;
     for (const el of document.elementsFromPoint(e.clientX, e.clientY)) {
@@ -329,9 +333,10 @@ export default function Atlas() {
     pts.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pinch.current && pts.current.size === 2 && vpRef.current) {
       const a = [...pts.current.values()]; const d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y);
-      const r = vpRef.current.getBoundingClientRect(); const p = pinch.current; const mx = p.cx - r.left, my = p.cy - r.top;
+      const r = vpRef.current.getBoundingClientRect(); const p = pinch.current;
+      const cmx = (a[0].x + a[1].x) / 2 - r.left, cmy = (a[0].y + a[1].y) / 2 - r.top;
       const s = Math.max(minS * 0.85, Math.min(minS * MAXZ, p.s * d / p.d));
-      scheduleLive({ s, x: mx - (mx - p.vx) * (s / p.s), y: my - (my - p.vy) * (s / p.s) }); return;
+      scheduleLive({ s, x: cmx - p.cx * s, y: cmy - p.cy * s }); return;
     }
     const g = drag.current; if (!g || g.id !== e.pointerId) return;
     const dx = e.clientX - g.x, dy = e.clientY - g.y;
@@ -342,12 +347,20 @@ export default function Atlas() {
     const g = drag.current;
     const wasTap = !!g && g.id === e.pointerId && !g.moved && !pinch.current && e.type !== "pointercancel";
     const ck = downCity.current;
+    const wasPinch = !!pinch.current;
     pts.current.delete(e.pointerId);
     try { (e.currentTarget as HTMLDivElement).releasePointerCapture(e.pointerId); } catch { /* ignore */ }
-    if (pts.current.size < 2) pinch.current = null;
     if (g && g.id === e.pointerId) drag.current = null;
     downCity.current = null;
-    if (g && gest.current) endGesture();
+    if (wasPinch && pts.current.size < 2) {
+      pinch.current = null;
+      // one finger still down: carry on panning from where it is, without a jump
+      const rest = [...pts.current.entries()][0];
+      if (rest) { const v = live.current; drag.current = { id: rest[0], x: rest[1].x, y: rest[1].y, vx: v.x, vy: v.y, moved: true }; }
+      else endGesture();
+      return;
+    }
+    if (pts.current.size === 0 && gest.current) endGesture();
     if (wasTap && ck) chooseCity(ck);
   };
   const zoomBy = (f: number) => { setAnim(true); const v = live.current; const cx = vp.w / 2, cy = vp.h / 2; const s = Math.max(minS * 0.85, Math.min(minS * MAXZ, v.s * f)); gest.current = false; setView(clampV({ s, x: cx - (cx - v.x) * (s / v.s), y: cy - (cy - v.y) * (s / v.s) })); };
@@ -677,6 +690,30 @@ export default function Atlas() {
   };
   useEffect(() => { applyHover(null); }, [selS, cityKey, period, q]);
   const TB = narrow ? 30 : 34, TH = narrow ? 44 : 64; // bar top, bar height
+  // touch scrubbing on the chronology: drag a finger along the bar to read the names, lift to open the one shown
+  const tlPick = useRef<{ id: number; x0: number; sid: string | null } | null>(null);
+  const tlSwallow = useRef(false);
+  const tlNearest = (e: PointerEvent<SVGSVGElement>) => {
+    const r = e.currentTarget.getBoundingClientRect(); const x = (e.clientX - r.left) * (TW / Math.max(1, r.width));
+    let best: string | null = null, bd = 1e9;
+    for (const s of D.S) { if (s.d == null) continue; const dd = Math.abs(tx(s.d) - x); if (dd < bd) { bd = dd; best = s.i; } }
+    return bd <= (narrow ? 22 : 14) ? best : null;
+  };
+  const tlDown = (e: PointerEvent<SVGSVGElement>) => {
+    if (e.pointerType === "mouse") return;
+    const sid = tlNearest(e); tlPick.current = { id: e.pointerId, x0: e.clientX, sid };
+    applyHover(sid);
+  };
+  const tlMove = (e: PointerEvent<SVGSVGElement>) => {
+    const p = tlPick.current; if (!p || p.id !== e.pointerId) return;
+    const sid = tlNearest(e); if (sid !== p.sid) { p.sid = sid; applyHover(sid); }
+  };
+  const tlUp = (e: PointerEvent<SVGSVGElement>) => {
+    const p = tlPick.current; if (!p || p.id !== e.pointerId) return;
+    tlPick.current = null; applyHover(null);
+    if (p.sid) { tlSwallow.current = true; window.setTimeout(() => { tlSwallow.current = false; }, 500); choose(p.sid); }
+  };
+  const tlCancel = () => { if (tlPick.current) { tlPick.current = null; applyHover(null); } };
   const TA = TB + TH + 26; // axis y
   const timeline = (
     <div style={{ marginTop: narrow ? 18 : 22 }}>
@@ -684,7 +721,7 @@ export default function Atlas() {
         <span style={{ fontFamily: SC, fontSize: narrow ? 16.9 : 19.2, letterSpacing: "0.24em", color: GOLD2 }}>Chronology</span>
         <span style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: 15.3, color: "rgba(243,234,212,.55)", textAlign: "right" }}>{narrow ? "year of death (AH)" : "each stroke is one scholar, placed at the year of death (AH)"}</span>
       </div>
-      <svg viewBox={"0 0 " + TW + " " + (TA + 24)} width="100%" style={{ display: "block", overflow: "visible" }}>
+      <svg viewBox={"0 0 " + TW + " " + (TA + 24)} width="100%" style={{ display: "block", overflow: "visible", touchAction: "pan-y" }} onPointerDown={tlDown} onPointerMove={tlMove} onPointerUp={tlUp} onPointerCancel={tlCancel} onClickCapture={(e: RMouse<SVGSVGElement>) => { if (tlSwallow.current) { tlSwallow.current = false; e.stopPropagation(); } }}>
         {PKEYS.map((k) => { const x0 = tx(PER[k].a), x1 = tx(PER[k].b); const on = period === "all" || period === k; return (
           <g key={k} style={{ cursor: "pointer" }} onClick={() => { setPeriod(k); setCityKey(null); if (selS && selS.p !== k) setSel(null); }}>
             <rect x={x0} y={TB} width={x1 - x0} height={TH} fill={PER[k].color} opacity={on ? 0.2 : 0.06} />
