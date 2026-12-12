@@ -29,9 +29,11 @@ h1 i{color:$COL;font-weight:500}
 .ixh span{font-family:'Cormorant SC';font-weight:600;letter-spacing:.3em;font-size:11pt;color:$COL}
 .ixh em{font-family:'Cormorant Garamond';font-size:11pt;color:#6a5843}
 .cols{column-count:$NCOLS;column-gap:7mm;column-rule:0.15mm solid rgba(176,141,74,.55);column-fill:balance}
-.e{display:grid;grid-template-columns:7mm 1fr;break-inside:avoid;padding:0.55mm 0 0.8mm}
+.e{display:grid;grid-template-columns:7mm minmax(0,1fr);break-inside:avoid;padding:0.55mm 0 0.8mm}
 .e .n{font-family:'Cormorant Garamond';font-weight:600;font-size:11.5pt;color:$COL;text-align:right;padding-right:1.6mm;line-height:1.15}
-.e .nm{font-family:'Cormorant Garamond';font-weight:600;font-size:11.6pt;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.e .nm{font-family:'Cormorant Garamond';font-weight:600;font-size:11.6pt;line-height:1.15;white-space:nowrap;display:flex;align-items:baseline;gap:1.8mm;min-width:0}
+.nm .nt{overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto}
+.nm .dd{flex:none;font-style:italic;font-weight:600;font-size:10.6pt;color:$COL;font-variant-numeric:lining-nums}
 .fl{font-size:8pt;color:#7d6230;margin-left:.15em}.fl.u{color:#9b3b25}
 .mt{display:flex;gap:1.6mm;align-items:baseline;font-size:9.2pt;line-height:1.2;color:#5d4c38;white-space:nowrap}
 .mt .d{font-style:italic}
@@ -44,3 +46,5 @@ h1 i{color:$COL;font-weight:500}
 .gk{font-style:italic;color:#241a10}
 footer{position:absolute;left:8mm;right:8mm;bottom:4mm;display:flex;justify-content:space-between;gap:10mm;font-family:'Cormorant Garamond';font-style:italic;font-size:9.4pt;color:#6a5843;border-top:0.18mm solid rgba(176,141,74,.7);padding-top:1.4mm}
 footer span:last-child{white-space:nowrap}
+
+.e .b{min-width:0}

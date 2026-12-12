@@ -84,6 +84,132 @@
   "notes": null
  },
  {
+  "id": "abu-bakr-ibn-abd-al-rahman",
+  "name": {
+   "translit": "Abū Bakr ibn ʿAbd al-Raḥmān",
+   "arabic": "أبو بكر بن عبد الرحمن بن الحارث بن هشام المخزومي"
+  },
+  "kunyah": null,
+  "laqab": null,
+  "death": {
+   "ah": 94,
+   "ce": "712–13",
+   "note": "Died at al-Madīnah in 94, the 'year of the fuqahāʾ'; some say 95."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and one of the seven fuqahāʾ of al-Madīnah, his name being his kunyah; a leading man of Banū Makhzūm, called 'the monk of Quraysh' for his much prayer, and blind in later life. He narrated from his father, ʿĀʾishah, Umm Salamah and Abū Hurayrah, and Mujāhid, ʿUmar ibn ʿAbd al-ʿAzīz, al-Shaʿbī and al-Zuhrī narrated from him. Al-Wāqidī calls him trustworthy, a faqīh, learned, generous and rich in ḥadīth. He died after the ʿAṣr prayer, having fallen in his washroom.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 4,
+   "page": 416,
+   "entry": 165,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 4/416 (entry no. 165)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "فما علمت أن الشمس غربت حتى مات، وذلك في سنة أربع وتسعين، بالمدينة",
+  "notes": null
+ },
+ {
+  "id": "ubayd-allah-ibn-abd-allah",
+  "name": {
+   "translit": "ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUtbah",
+   "arabic": "عبيد الله بن عبد الله بن عتبة الهذلي المدني"
+  },
+  "kunyah": "Abū ʿAbd Allāh",
+  "laqab": null,
+  "death": {
+   "ah": 98,
+   "ce": "716–17",
+   "note": "al-Wāqidī, Ibn Numayr and al-Tirmidhī give 98; al-Haytham ibn ʿAdī and Ibn al-Madīnī give 99."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and faqīh, muftī and scholar of al-Madīnah and one of the seven fuqahāʾ; blind in later life. Grandnephew of ʿAbd Allāh ibn Masʿūd, he narrated from ʿĀʾishah, Abū Hurayrah and Ibn ʿAbbās, whom he kept company for a long time. Al-Zuhrī and Abū al-Zinād narrated from him. Al-ʿIjlī calls him trustworthy, righteous and a gatherer of knowledge, and the teacher of ʿUmar ibn ʿAbd al-ʿAzīz.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 4,
+   "page": 475,
+   "entry": 179,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 4/475 (entry no. 179)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "قال الواقدي، ومحمد بن عبد الله بن نمير، والترمذي: مات عبيد الله سنة ثمان وتسعين. وقال الهيثم بن عدي، وعلي بن المديني: مات سنة تسع وتسعين.",
+  "notes": null
+ },
+ {
+  "id": "kharijah",
+  "name": {
+   "translit": "Khārijah ibn Zayd ibn Thābit",
+   "arabic": "خارجة بن زيد بن ثابت الأنصاري النجاري"
+  },
+  "kunyah": "Abū Zayd",
+  "laqab": null,
+  "death": {
+   "ah": 100,
+   "ce": "718–19",
+   "note": "al-Haytham ibn ʿAdī, Yaḥyā ibn Bukayr, Khalīfah and others give 100; al-Fallās and Ibn Numayr give 99."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Faqīh and imam, son of the Companion Zayd ibn Thābit and one of the seven fuqahāʾ of al-Madīnah, whose word was final there. He narrated from his father and others, though not much, and al-Zuhrī and Abū al-Zinād, his student in fiqh, narrated from him. When news of his death reached ʿUmar ibn ʿAbd al-ʿAzīz he said, 'By Allah, a breach in Islam.'",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 4,
+   "page": 437,
+   "entry": 169,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 4/437 (entry no. 169)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "قال الفلاس، وابن نمير: مات خارجة سنة تسع وتسعين. وقال الهيثم بن عدي، ويحيى بن بكير، وخليفة بن المديني، وعدة: مات سنة مائة.",
+  "notes": null
+ },
+ {
   "id": "shabi",
   "name": {
    "translit": "ʿĀmir al-Shaʿbī",
@@ -208,6 +334,150 @@
   "verification": "verified",
   "evidence_ar": "ما: عاش تسعا وأربعين سنة، الثاني: أنه عاش ثمانيا وخمسين سنة. مات: سنة ست وتسعين. أخبرنا أبو ال",
   "notes": null
+ },
+ {
+  "id": "tawus",
+  "name": {
+   "translit": "Ṭāwūs ibn Kaysān",
+   "arabic": "طاووس بن كيسان الفارسي اليمني الجندي"
+  },
+  "kunyah": "Abū ʿAbd al-Raḥmān",
+  "laqab": null,
+  "death": {
+   "ah": 106,
+   "ce": "724–25",
+   "note": "Died at Makkah during the Ḥajj season in 106; al-Dhahabī says there is no doubt about the year. Ibn Shawdhab gives 105, and al-Haytham's 'some years after 110' is called anomalous."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "janad",
+    "city": "al-Janad",
+    "city_ar": "الجند",
+    "lat": 13.68,
+    "lon": 44.13,
+    "role": "origin",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Faqīh and exemplar, the scholar of Yemen, of Persian descent, born in the caliphate of ʿUthmān or before. He heard Zayd ibn Thābit, ʿĀʾishah, Abū Hurayrah and Ibn ʿAbbās, and kept the company of Ibn ʿAbbās for a long time, counted among his senior companions. ʿAṭāʾ, Mujāhid, al-Zuhrī and his son ʿAbd Allāh narrated from him; al-Dhahabī says he is a proof by agreement. Ibn ʿAbbās said, 'I think Ṭāwūs is of the people of Paradise.' He performed the Ḥajj forty times, and Hishām ibn ʿAbd al-Malik led his funeral prayer.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 5,
+   "page": 38,
+   "entry": 13,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 5/38 (entry no. 13)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "لا ريب في وفاة طاووس في عام ستة ومائة.",
+  "notes": "al-Janad is his nisbah (al-Jundī)."
+ },
+ {
+  "id": "sulayman-ibn-yasar",
+  "name": {
+   "translit": "Sulaymān ibn Yasār",
+   "arabic": "سليمان بن يسار المدني"
+  },
+  "kunyah": "Abū Ayyūb",
+  "laqab": null,
+  "death": {
+   "ah": 107,
+   "ce": "725–26",
+   "note": "Ibn Saʿd, Ibn Maʿīn, al-Fallās, al-Bukhārī and others give 107, aged seventy-three; al-Dhahabī calls 109 a mistake and 100 and 94 anomalous."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Faqīh and imam, scholar and muftī of al-Madīnah, a client of the Mother of the Believers Maymūnah, born in the caliphate of ʿUthmān. He narrated from Zayd ibn Thābit, Ibn ʿAbbās, Abū Hurayrah, ʿĀʾishah and many Companions, and from ʿUrwah; some preferred him to Saʿīd ibn al-Musayyib. Al-Zuhrī, ʿAmr ibn Dīnār, Rabīʿah and Yaḥyā ibn Saʿīd narrated from him. Al-Nasāʾī called him one of the imams.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 4,
+   "page": 444,
+   "entry": 173,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 4/444 (entry no. 173)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "مات سنة سبع ومائة (6) . وكذا أرخه: مصعب بن عبد الله، وابن معين، والفلاس، وعلي بن عبد الله التميمي، والبخاري، وطائفة، وهو ابن ثلاث وسبعين سنة.",
+  "notes": null
+ },
+ {
+  "id": "qasim-ibn-muhammad",
+  "name": {
+   "translit": "al-Qāsim ibn Muḥammad ibn Abī Bakr",
+   "arabic": "القاسم بن محمد بن أبي بكر الصديق"
+  },
+  "kunyah": "Abū Muḥammad",
+  "laqab": null,
+  "death": {
+   "ah": 108,
+   "ce": "726–27",
+   "note": "Ibn Maʿīn, Ibn al-Madīnī, al-Wāqidī, Abū ʿUbayd and al-Fallās give 108; others give 105–107 or 112. Yaḥyā ibn Bukayr says he died at Qudayd."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qudayd",
+    "city": "Qudayd",
+    "city_ar": "قديد",
+    "lat": 22.35,
+    "lon": 39.13,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, exemplar, ḥāfiẓ and proof, the scholar of al-Madīnah in his time with Sālim and ʿIkrimah, and one of its seven fuqahāʾ. Grandson of Abū Bakr al-Ṣiddīq, he was raised in the care of his aunt ʿĀʾishah, studied fiqh with her and narrated much from her, and also from Ibn ʿAbbās, Ibn ʿUmar and Abū Hurayrah. Al-Shaʿbī, al-Zuhrī, Ayyūb, Rabīʿah and Yaḥyā ibn Saʿīd al-Anṣārī narrated from him. He asked to be shrouded in the clothes he prayed in, as Abū Bakr had been, and that nothing be built over his grave.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 5,
+   "page": 53,
+   "entry": 18,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 5/53 (entry no. 18)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "وقال يحيى بن معين، وعلي بن المديني، والواقدي، وأبو عبيد، والفلاس: سنة ثمان ومائة",
+  "notes": "Qudayd is marked as his place of death on the report of Yaḥyā ibn Bukayr."
  },
  {
   "id": "hasan-basri",
@@ -1878,6 +2148,141 @@
   "notes": null
  },
  {
+  "id": "khushani",
+  "name": {
+   "translit": "Muḥammad ibn ʿAbd al-Salām al-Khushanī",
+   "arabic": "محمد بن عبد السلام بن ثعلبة الخشني القرطبي"
+  },
+  "kunyah": "Abū al-Ḥasan",
+  "laqab": null,
+  "death": {
+   "ah": 286,
+   "ce": "899–900",
+   "note": null
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "origin",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and philologist of al-Andalus, an author of many works. He heard Yaḥyā ibn Yaḥyā al-Laythī, made the Ḥajj and carried ḥadīth from Muḥammad ibn Abī ʿUmar al-ʿAdanī, Bundār and Salamah ibn Shabīb. Offered the chief judgeship, he refused and sat to spread ḥadīth; al-Dhahabī counts him among the trustworthy masters. He died in 286, in his eighties.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 13,
+   "page": 459,
+   "entry": 227,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 13/459 (entry no. 227)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "وسلم- فكان يهل بهما جميعا (1) . توفي الخشني: سنة ست وثمانين ومائتين، وكان من أبناء الثمانين -رحمه الله-.",
+  "notes": "Qurṭubah is his nisbah (al-Qurṭubī); the entry names no other Andalusian city. Makkah is marked for his Ḥajj."
+ },
+ {
+  "id": "ibn-waddah",
+  "name": {
+   "translit": "Muḥammad ibn Waḍḍāḥ",
+   "arabic": "محمد بن وضاح بن بزيع المرواني"
+  },
+  "kunyah": "Abū ʿAbd Allāh",
+  "laqab": null,
+  "death": {
+   "ah": 287,
+   "ce": "900",
+   "note": "Died in Muḥarram 287."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "misr",
+    "city": "Miṣr (al-Fusṭāṭ)",
+    "city_ar": "مصر",
+    "lat": 30.01,
+    "lon": 31.23,
+    "role": "travelled",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and ḥāfiẓ, the muḥaddith of al-Andalus alongside Baqī ibn Makhlad; a client of ʿAbd al-Raḥmān al-Dākhil. Born in 199, he heard Yaḥyā ibn Maʿīn, Ismāʿīl ibn Abī Uways, Aṣbagh ibn al-Faraj and their generation, travelling to Iraq, Syria and Egypt. Ibn al-Faraḍī describes him as learned in ḥadīth, its routes and defects, scrupulous, ascetic and patient in spreading knowledge; Ibn al-Jabbāb revered him but objected to his rejecting much ḥadīth, and Ibn al-Faraḍī adds that many errors are recorded from him. Ibn al-Jabbāb, Qāsim ibn Aṣbagh and Ibn Ayman narrated from him.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 13,
+   "page": 445,
+   "entry": 219,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 13/445 (entry no. 219)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "ولا علم له بالعربية، ولا بالفقه. توفي ابن وضاح في المحرم سنة سبع وثمانين ومائتين (3) .",
+  "notes": "The entry names regions (Iraq, Syria, Egypt) but no Andalusian city; only Miṣr is marked."
+ },
+ {
+  "id": "ibn-jabbab",
+  "name": {
+   "translit": "Ibn al-Jabbāb",
+   "arabic": "أحمد بن خالد بن يزيد القرطبي"
+  },
+  "kunyah": "Abū ʿUmar",
+  "laqab": null,
+  "death": {
+   "ah": 322,
+   "ce": "933–34",
+   "note": "Died in Jumādā al-Ākhirah 322."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and critic, the muḥaddith of al-Andalus, known as Ibn al-Jabbāb from the trade in robes. Born in 246, he heard Baqī ibn Makhlad, Muḥammad ibn Waḍḍāḥ, al-Dabarī and ʿAlī ibn ʿAbd al-ʿAzīz al-Baghawī, and the people of Qurṭubah heard from him. Qāḍī ʿIyāḍ calls him an imam in Mālik's fiqh and unrivalled in ḥadīth. He wrote a Musnad of Mālik, Kitāb al-Ṣalāh, Kitāb al-Īmān and a book of the stories of the prophets. It was said that al-Andalus produced no ḥāfiẓ like Ibn al-Jabbāb and Ibn ʿAbd al-Barr.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 15,
+   "page": 240,
+   "entry": 95,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 15/240 (entry no. 95)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "، وكتاب (قصص الأنبياء (1)) . وتوفي في جمادى الآخرة سنة اثنتين وعشرين وثلاث مائة.",
+  "notes": null
+ },
+ {
   "id": "ibn-abi-hatim",
   "name": {
    "translit": "Ibn Abī Ḥātim al-Rāzī",
@@ -2565,6 +2970,99 @@
   "notes": null
  },
  {
+  "id": "ibn-ayman",
+  "name": {
+   "translit": "Ibn Ayman",
+   "arabic": "محمد بن عبد الملك بن أيمن بن فرج القرطبي"
+  },
+  "kunyah": "Abū ʿAbd Allāh",
+  "laqab": null,
+  "death": {
+   "ah": 330,
+   "ce": "941–42",
+   "note": "Died in mid-Shawwāl 330."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and ḥāfiẓ, Shaykh of al-Andalus and its leading transmitter in his time, the travelling companion of Qāsim ibn Aṣbagh. Born in 252, he heard Muḥammad ibn Waḍḍāḥ, Ibn Abī Khaythamah, Ismāʿīl ibn Isḥāq al-Qāḍī, al-Baghawī and many others. He led the prayer at the congregational mosque of Qurṭubah, gave fatwā, and compiled a book of Sunan arranged on the Sunan of Abū Dāwūd.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 15,
+   "page": 241,
+   "entry": 96,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 15/241 (entry no. 96)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "خرجه على (سنن أبي داود (4)) . توفي في منتصف شوال سنة ثلاثين وثلاث مائة.",
+  "notes": null
+ },
+ {
+  "id": "qasim-asbagh",
+  "name": {
+   "translit": "Qāsim ibn Aṣbagh",
+   "arabic": "قاسم بن أصبغ بن محمد بن يوسف بن ناصح القرطبي"
+  },
+  "kunyah": "Abū Muḥammad",
+  "laqab": null,
+  "death": {
+   "ah": 340,
+   "ce": "951–52",
+   "note": "Died at Qurṭubah in Jumādā al-Ūlā 340, in his nineties."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and ḥāfiẓ, muḥaddith of al-Andalus. He heard Baqī ibn Makhlad, Ibn Waḍḍāḥ and al-Khushanī at home, al-Ṣāʾigh in Makkah, and Ibn Qutaybah, Ibn Abī al-Dunyā, Ismāʿīl al-Qāḍī and Ibn Abī Khaythamah. Having missed Abū Dāwūd and Muslim, he compiled a Sunan and a Ṣaḥīḥ on their patterns, and wrote Birr al-Wālidayn, a Musnad of Mālik and al-Muntaqā fī al-Āthār. The highest chains in al-Andalus ended with him; the works of Ibn Ḥazm, Ibn ʿAbd al-Barr and al-Bājī are full of his narrations.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 15,
+   "page": 472,
+   "entry": 266,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 15/472 (entry no. 266)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "الباجي طافحة بروايات قاسم بن أصبغ. مات بقرطبة في جمادى الأولى سنة أربعين وثلاث مائة، وكان من أبناء التسعين.",
+  "notes": null
+ },
+ {
   "id": "ibn-hibban",
   "name": {
    "translit": "Ibn Ḥibbān",
@@ -2922,6 +3420,93 @@
   "notes": null
  },
  {
+  "id": "asili",
+  "name": {
+   "translit": "al-Aṣīlī",
+   "arabic": "عبد الله بن إبراهيم الأصيلي"
+  },
+  "kunyah": "Abū Muḥammad",
+  "laqab": null,
+  "death": {
+   "ah": 392,
+   "ce": "1001–02",
+   "note": "Died in Dhū al-Ḥijjah 392."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "asila",
+    "city": "Aṣīlā",
+    "city_ar": "أصيلا",
+    "lat": 35.46,
+    "lon": -6.03,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "misr",
+    "city": "Miṣr (al-Fusṭāṭ)",
+    "city_ar": "مصر",
+    "lat": 30.01,
+    "lon": 31.23,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "baghdad",
+    "city": "Baghdād",
+    "city_ar": "بغداد",
+    "lat": 33.34,
+    "lon": 44.4,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "saraqustah",
+    "city": "Saraqusṭah",
+    "city_ar": "سرقسطة",
+    "lat": 41.65,
+    "lon": -0.88,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, shaykh of the Mālikīs and scholar of al-Andalus. Raised in Aṣīlā across the strait, he studied fiqh in Qurṭubah, heard in Egypt, wrote down Ṣaḥīḥ al-Bukhārī in Makkah from Abū Zayd the faqīh, met al-Ājurrī, and heard in Baghdād from Abū Bakr al-Shāfiʿī and al-Abharī. Al-Dāraquṭnī said he had not seen his like. Qāḍī ʿIyāḍ describes him as learned in ḥadīth, its defects and narrators, rejecting exaggeration about miracles of the saints while affirming what is authentic. He served as judge of Saraqusṭah.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 16,
+   "page": 560,
+   "entry": 412,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 16/560 (entry no. 412)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "وهديه، وفيه زعارة، حمل الناس عنه، توفي في ذي الحجة، سنة اثنتين وتسعين وثلاث مائة، وشيعه أمم.",
+  "notes": "Saraqusṭah is marked as “lived” for his judgeship there."
+ },
+ {
   "id": "ibn-mandah",
   "name": {
    "translit": "Ibn Mandah",
@@ -2962,6 +3547,195 @@
   "verification": "verified",
   "evidence_ar": "لد (3) . قال أبو نعيم (4) ، وغيره: مات ابن مندة في سلخ ذي القعدة، سنة خمس وتسعين وثلاث مائة. وقد أفردت تأل",
   "notes": null
+ },
+ {
+  "id": "ibn-abi-zamanin",
+  "name": {
+   "translit": "Ibn Abī Zamanīn",
+   "arabic": "محمد بن عبد الله بن عيسى المري الإلبيري"
+  },
+  "kunyah": "Abū ʿAbd Allāh",
+  "laqab": null,
+  "death": {
+   "ah": 399,
+   "ce": "1008–09",
+   "note": "Died in Rabīʿ al-Ākhir 399."
+  },
+  "period": "early",
+  "places": [
+   {
+    "key": "ilbirah",
+    "city": "Ilbīrah",
+    "city_ar": "إلبيرة",
+    "lat": 37.21,
+    "lon": -3.7,
+    "role": "origin",
+    "approx": false
+   },
+   {
+    "key": "bajjanah",
+    "city": "Bajjānah",
+    "city_ar": "بجانة",
+    "lat": 36.92,
+    "lon": -2.47,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, exemplar and ascetic, Shaykh of Qurṭubah. Born at the start of 324, he read Ibn ʿAbd al-Ḥakam's Mukhtaṣar in Bajjānah and heard Wahb ibn Masarrah and others. He wrote on asceticism, abridged the Mudawwanah, and composed Muntakhab al-Aḥkām, an abridgement of Ibn Sallām's tafsīr, Ḥayāt al-Qulūb, Adab al-Islām and Uṣūl al-Sunnah. He kept away from rulers; Abū ʿAmr al-Dānī narrated from him.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 17,
+   "page": 188,
+   "entry": 109,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 17/188 (entry no. 109)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "أول سنة أربع وعشرين وثلاث مائة. وتوفي في ربيع الآخر، سنة تسع وتسعين وثلاث مائة.",
+  "notes": "Ilbīrah is his nisbah (al-Ilbīrī). Qurṭubah is marked from the title “Shaykh of Qurṭubah”."
+ },
+ {
+  "id": "ibn-faradi",
+  "name": {
+   "translit": "Ibn al-Faraḍī",
+   "arabic": "عبد الله بن محمد بن يوسف بن نصر القرطبي"
+  },
+  "kunyah": "Abū al-Walīd",
+  "laqab": null,
+  "death": {
+   "ah": 403,
+   "ce": "1012–13",
+   "note": "Killed at Qurṭubah when the Berbers took the city in 403; he lay in his house for three days and was buried without washing or shroud."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "balansiyah",
+    "city": "Balansiyah",
+    "city_ar": "بلنسية",
+    "lat": 39.47,
+    "lon": -0.38,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and trustworthy ḥāfiẓ, author of the history of the scholars of al-Andalus and of works on similar names and nisbahs. Born in 351, he made the Ḥajj in 382 and heard on the journey, and Ibn ʿAbd al-Barr narrated from him. Ibn Ḥayyān says Qurṭubah had not seen his like in breadth of narration, memorisation of ḥadīth and knowledge of narrators. He served as judge of Balansiyah. He had asked Allah for martyrdom at the Kaʿbah, and he was killed in the sack of Qurṭubah.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 17,
+   "page": 177,
+   "entry": 101,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 17/177 (entry no. 101)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "وممن قتل يوم أخذ يوم قرطبة الفقيه الأديب الفصيح ابن الفرضي، وووري متغيرا من غير غسل، ولا كفن ولا صلاة",
+  "notes": "Balansiyah is marked as “lived” for his judgeship there."
+ },
+ {
+  "id": "talamanki",
+  "name": {
+   "translit": "Abū ʿUmar al-Ṭalamankī",
+   "arabic": "أحمد بن محمد بن عبد الله المعافري الطلمنكي"
+  },
+  "kunyah": "Abū ʿUmar",
+  "laqab": null,
+  "death": {
+   "ah": 429,
+   "ce": "1037–38",
+   "note": "Died in his home town in Dhū al-Ḥijjah 429, aged almost ninety."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "misr",
+    "city": "Miṣr (al-Fusṭāṭ)",
+    "city_ar": "مصر",
+    "lat": 30.01,
+    "lon": 31.23,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "dimyat",
+    "city": "Dimyāṭ",
+    "city_ar": "دمياط",
+    "lat": 31.42,
+    "lon": 31.81,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "madinah",
+    "city": "al-Madīnah",
+    "city_ar": "المدينة",
+    "lat": 24.47,
+    "lon": 39.61,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "talamankah",
+    "city": "Ṭalamankah",
+    "city_ar": "طلمنكة",
+    "lat": 40.74,
+    "lon": -3.51,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, Qurʾān reciter, muḥaddith and ḥāfiẓ, described by al-Dhahabī as al-atharī. He heard in al-Andalus, in Egypt, at Dimyāṭ and in al-Madīnah, and brought much knowledge into al-Andalus; Ibn ʿAbd al-Barr and Ibn Ḥazm heard from him. He wrote many books on the Sunnah that show his following of the narrations. Al-Dānī calls him firm in the Sunnah, and Ibn Bashkuwāl a drawn sword against the people of desires and innovation. He spent years on the frontier and returned to his town at the end of his life.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 17,
+   "page": 566,
+   "entry": 374,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 17/566 (entry no. 374)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "بعيد مضى ... ليس له من بعده عيد فتوفي في ذلك العام في ذي الحجة، سنة تسع وعشرين وأربع مائة (4) .",
+  "notes": "His home town is Ṭalamankah (nisbah al-Ṭalamankī); the entry says he returned to his town and died there."
  },
  {
   "id": "abu-nasr-sijzi",
@@ -3081,6 +3855,102 @@
   },
   "verification": "verified",
   "evidence_ar": ") ، وعاجلته المنية، خرج إلى الدينور، فأدركه أجله بها في شهر رمضان سنة ثمان عشرة وأربع مائة (2) . ثم قال:",
+  "notes": null
+ },
+ {
+  "id": "dani",
+  "name": {
+   "translit": "Abū ʿAmr al-Dānī",
+   "arabic": "عثمان بن سعيد بن عثمان الأموي القرطبي الداني"
+  },
+  "kunyah": "Abū ʿAmr",
+  "laqab": null,
+  "death": {
+   "ah": 444,
+   "ce": "1052–53",
+   "note": "Died on 15 Shawwāl 444 and buried the same day after ʿAṣr in the cemetery of Dāniyah."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qayrawan",
+    "city": "al-Qayrawān",
+    "city_ar": "القيروان",
+    "lat": 35.68,
+    "lon": 10.1,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "misr",
+    "city": "Miṣr (al-Fusṭāṭ)",
+    "city_ar": "مصر",
+    "lat": 30.01,
+    "lon": 31.23,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "saraqustah",
+    "city": "Saraqusṭah",
+    "city_ar": "سرقسطة",
+    "lat": 41.65,
+    "lon": -0.88,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "daniyah",
+    "city": "Dāniyah",
+    "city_ar": "دانية",
+    "lat": 38.84,
+    "lon": 0.11,
+    "role": "died",
+    "approx": false
+   },
+   {
+    "key": "daniyah",
+    "city": "Dāniyah",
+    "city_ar": "دانية",
+    "lat": 38.84,
+    "lon": 0.11,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and ḥāfiẓ of the Qurʾān readings, scholar of al-Andalus, author of al-Taysīr and Jāmiʿ al-Bayān. Born in 371, he began seeking knowledge in 386, stayed four months in al-Qayrawān, a year in Egypt, and made the Ḥajj. He lived seven years in Saraqusṭah, returned to Qurṭubah, and settled in Dāniyah from 417 until his death. He narrated from Ibn Abī Zamanīn. He was described as religious, scrupulous and a man of the Sunnah, and he set out the creed of the Salaf in a long rajaz poem, including that Allah is above His Throne and that the Qurʾān is His uncreated speech.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 18,
+   "page": 77,
+   "entry": 36,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 18/77 (entry no. 36)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "واجتبانا وهي أرجوزة طويلة جدا. مات أبو عمرو: يوم نصف شوال سنة أربع وأربعين وأربع مائة، ودفن ليومه بعد العصر بمقبرة دانية، ومشى سلطان البلد أمام نعشه، وشيعه خلق عظيم - رحمه الله تعالى - (1) .",
   "notes": null
  },
  {
@@ -3399,6 +4269,144 @@
   "notes": null
  },
  {
+  "id": "jayyani",
+  "name": {
+   "translit": "Abū ʿAlī al-Jayyānī",
+   "arabic": "الحسين بن محمد بن أحمد الغساني الجياني"
+  },
+  "kunyah": "Abū ʿAlī",
+  "laqab": null,
+  "death": {
+   "ah": 498,
+   "ce": "1104–05",
+   "note": "Died on the night of Friday, 12 Shaʿbān 498."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "jayyan",
+    "city": "Jayyān",
+    "city_ar": "جيان",
+    "lat": 37.77,
+    "lon": -3.79,
+    "role": "origin",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and critic, muḥaddith of al-Andalus, author of Taqyīd al-Muhmal on the narrators of the two Ṣaḥīḥs. Born in Muḥarram 427, he heard Ibn ʿAbd al-Barr, Ibn ʿAttāb and others and never left al-Andalus. Ibn Mughīth called him among the most complete in knowledge of ḥadīth, its routes and its narrators; his corrected books were taken as proof. Ibn ʿAbd al-Barr charged him to add to al-Istīʿāb any Companion he had omitted. Qāḍī Abū ʿAlī ibn Sukkarah narrated from him.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 19,
+   "page": 148,
+   "entry": 77,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 19/148 (entry no. 77)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "مسلم) في سنة سبعين وخمس مائة. توفي الأستاذ الحافظ أبو علي: في ليلة الجمعة، ثاني عشر شعبان، سنة ثمان وتسعين وأربع مائة.",
+  "notes": "Jayyān is his nisbah (al-Jayyānī); the entry names no city of residence or death."
+ },
+ {
+  "id": "ibn-sukkarah",
+  "name": {
+   "translit": "Ibn Sukkarah al-Ṣadafī",
+   "arabic": "الحسين بن محمد بن فيره بن حيون بن سكرة الصدفي السرقسطي"
+  },
+  "kunyah": "Abū ʿAlī",
+  "laqab": null,
+  "death": {
+   "ah": 514,
+   "ce": "1120–21",
+   "note": "Killed as a martyr at the battle of Qutandah in Rabīʿ al-Awwal 514, aged about sixty."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "saraqustah",
+    "city": "Saraqusṭah",
+    "city_ar": "سرقسطة",
+    "lat": 41.65,
+    "lon": -0.88,
+    "role": "origin",
+    "approx": false
+   },
+   {
+    "key": "basrah",
+    "city": "al-Baṣrah",
+    "city_ar": "البصرة",
+    "lat": 30.4,
+    "lon": 47.7,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "baghdad",
+    "city": "Baghdād",
+    "city_ar": "بغداد",
+    "lat": 33.34,
+    "lon": 44.4,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "wasit",
+    "city": "Wāsiṭ",
+    "city_ar": "واسط",
+    "lat": 32.19,
+    "lon": 46.3,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "mursiyah",
+    "city": "Mursiyah",
+    "city_ar": "مرسية",
+    "lat": 37.99,
+    "lon": -1.13,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qutandah",
+    "city": "Qutandah",
+    "city_ar": "قتندة",
+    "lat": 40.95,
+    "lon": -1.13,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and judge. He made the Ḥajj in 481 and heard in al-Baṣrah, al-Anbār, Baghdād and Wāsiṭ, studied for five years with Abū Bakr al-Shāshī and learned in Damascus, returning with great knowledge and excelling in ḥadīth. Forced to accept the judgeship of Mursiyah, he went into hiding until released. He settled in Mursiyah and devoted himself to spreading the Book and the Sunnah; Qāḍī ʿIyāḍ compiled his list of teachers.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 19,
+   "page": 376,
+   "entry": 218,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 19/376 (entry no. 218)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "أخبرنا به أحمد بن دلهاث العذري. استشهد أبو علي في ملحمة قتندة (1) ، في ربيع الأول، سنة أربع عشرة وخمس مائة، وهو من أبناء الستين، وكانت معيشته من بضاعة له مع ثقات إخوانه، وخلف كتبا نفيسة، وأصولا متقنة تدل على حفظه وبراعته.",
+  "notes": "Saraqusṭah is his nisbah (al-Saraqusṭī). Qutandah is marked as the place of the battle in which he was killed."
+ },
+ {
   "id": "baghawi",
   "name": {
    "translit": "al-Baghawī",
@@ -3489,6 +4497,111 @@
   },
   "verification": "verified",
   "evidence_ar": "ي صفر سنة أربع وثلاثين وخمس مائة، ثم فلج بعد مدة، ومات يوم النحر، سنة خمس وثلاثين، واجتمع في جنا",
+  "notes": null
+ },
+ {
+  "id": "ibn-al-arabi",
+  "name": {
+   "translit": "Abū Bakr ibn al-ʿArabī",
+   "arabic": "محمد بن عبد الله بن محمد بن عبد الله ابن العربي الإشبيلي"
+  },
+  "kunyah": "Abū Bakr",
+  "laqab": null,
+  "death": {
+   "ah": 543,
+   "ce": "1148–49",
+   "note": "Died at Fās in Rabīʿ al-Ākhir 543 (Ibn Bashkuwāl)."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "ishbiliyah",
+    "city": "Ishbīliyah",
+    "city_ar": "إشبيلية",
+    "lat": 37.39,
+    "lon": -5.98,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "baghdad",
+    "city": "Baghdād",
+    "city_ar": "بغداد",
+    "lat": 33.34,
+    "lon": 44.4,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "dimashq",
+    "city": "Dimashq",
+    "city_ar": "دمشق",
+    "lat": 33.51,
+    "lon": 36.29,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "quds",
+    "city": "Bayt al-Maqdis",
+    "city_ar": "بيت المقدس",
+    "lat": 31.78,
+    "lon": 35.23,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "makkah",
+    "city": "Makkah",
+    "city_ar": "مكة",
+    "lat": 21.42,
+    "lon": 39.83,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "misr",
+    "city": "Miṣr (al-Fusṭāṭ)",
+    "city_ar": "مصر",
+    "lat": 30.01,
+    "lon": 31.23,
+    "role": "travelled",
+    "approx": false
+   },
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "fas",
+    "city": "Fās",
+    "city_ar": "فاس",
+    "lat": 34.06,
+    "lon": -4.98,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Judge and ḥāfiẓ of Ishbīliyah, a Mālikī and author of many works. Born in 468, he travelled with his father and heard in Baghdād, Damascus, Jerusalem, the Sacred Precinct and Egypt, and studied fiqh with Abū Ḥāmid al-Ghazālī and Abū Bakr al-Shāshī, returning to al-Andalus in 491. He wrote ʿĀriḍat al-Aḥwadhī on al-Tirmidhī and a tafsīr, served as judge of Ishbīliyah and built a wall for the city at his own expense, later moving to Qurṭubah. Al-Dhahabī says he did well in much but slipped in difficult places.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 20,
+   "page": 197,
+   "entry": 128,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 20/197 (entry no. 128)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "قال أبو القاسم بن بشكوال (1) : توفي ابن العربي بفاس، في شهر ربيع الآخر، سنة ثلاث وأربعين (2) وخمس مائة.",
   "notes": null
  },
  {
@@ -3601,6 +4714,117 @@
   "verification": "verified",
   "evidence_ar": "افظ السلفي: توفي الحافظ في صبيحة يوم الجمعة، خامس شهر ربيع الآخر، سنة ست وسبعين وخمس مائة، وله مائة سنة",
   "notes": null
+ },
+ {
+  "id": "ibn-bashkuwal",
+  "name": {
+   "translit": "Ibn Bashkuwāl",
+   "arabic": "خلف بن عبد الملك بن مسعود بن موسى بن بشكوال الأنصاري القرطبي"
+  },
+  "kunyah": "Abū al-Qāsim",
+  "laqab": null,
+  "death": {
+   "ah": 578,
+   "ce": "1182–83",
+   "note": "Died on 8 Ramaḍān 578, aged eighty-four, and buried in the cemetery of Qurṭubah near the grave of Yaḥyā ibn Yaḥyā al-Laythī."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "ishbiliyah",
+    "city": "Ishbīliyah",
+    "city_ar": "إشبيلية",
+    "lat": 37.39,
+    "lon": -5.98,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "qurtubah",
+    "city": "Qurṭubah",
+    "city_ar": "قرطبة",
+    "lat": 37.88,
+    "lon": -4.78,
+    "role": "buried",
+    "approx": false
+   }
+  ],
+  "bio": "Imam, ḥāfiẓ and critic, muḥaddith of al-Andalus, author of the history of al-Andalus (al-Ṣilah). Born in 494, he heard Ibn ʿAttāb, Ibn Rushd the elder and Qāḍī Abū Bakr ibn al-ʿArabī, and had ijāzah from Ibn Sukkarah; he never left al-Andalus. Ibn al-Abbār describes him as broad in narration, a proof, an historian of al-Andalus who narrated more than four hundred books from his teachers and wrote fifty works. He served as deputy judge in districts of Ishbīliyah, then devoted himself to teaching.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 21,
+   "page": 139,
+   "entry": 71,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 21/139 (entry no. 71)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "محمد، عن شيخ، عن أبي خليفة الجمحي. توفي إلى رحمة الله في: ثامن شهر رمضان، سنة ثمان وسبعين وخمس مائة، وله أربع وثمانون سنة، ودفن بمقبرة قرطبة، بقرب قبر يحيى بن يحيى الليثي الفقيه.",
+  "notes": "Ishbīliyah is marked as “lived” for his deputy judgeship there."
+ },
+ {
+  "id": "abd-al-haqq",
+  "name": {
+   "translit": "ʿAbd al-Ḥaqq al-Ishbīlī",
+   "arabic": "عبد الحق بن عبد الرحمن بن عبد الله الأزدي الإشبيلي"
+  },
+  "kunyah": "Abū Muḥammad",
+  "laqab": null,
+  "death": {
+   "ah": 581,
+   "ce": "1185–86",
+   "note": "Died at Bijāyah in Rabīʿ al-Ākhir 581, after an ordeal at the hands of the state."
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "ishbiliyah",
+    "city": "Ishbīliyah",
+    "city_ar": "إشبيلية",
+    "lat": 37.39,
+    "lon": -5.98,
+    "role": "origin",
+    "approx": false
+   },
+   {
+    "key": "bijayah",
+    "city": "Bijāyah",
+    "city_ar": "بجاية",
+    "lat": 36.75,
+    "lon": 5.08,
+    "role": "lived",
+    "approx": false
+   },
+   {
+    "key": "bijayah",
+    "city": "Bijāyah",
+    "city_ar": "بجاية",
+    "lat": 36.75,
+    "lon": 5.08,
+    "role": "died",
+    "approx": false
+   }
+  ],
+  "bio": "Imam and ḥāfiẓ, known in his time as Ibn al-Kharrāṭ. He settled in Bijāyah during the fall of the Almoravids, spread his knowledge there, and served as its preacher. His Aḥkām, the lesser and middle, became famous, and he wrote a combination of the two Ṣaḥīḥs, a work joining the six books, al-Muʿtall min al-Ḥadīth and al-ʿĀqibah. Ibn al-Abbār describes him as learned in ḥadīth, its defects and its narrators, known for goodness, asceticism, scrupulousness and holding to the Sunnah.",
+  "source": {
+   "key": "siyar",
+   "work": "Siyar Aʿlām al-Nubalāʾ",
+   "work_ar": "سير أعلام النبلاء",
+   "author": "al-Dhahabī (d. 748)",
+   "edition": "Muʾassasat al-Risālah, 3rd ed., 1405/1985, ed. Shuʿayb al-Arnaʾūṭ et al.",
+   "volume": 21,
+   "page": 198,
+   "entry": 99,
+   "citation": "Siyar Aʿlām al-Nubalāʾ, 21/198 (entry no. 99)",
+   "in_siyar": true
+  },
+  "verification": "verified",
+  "evidence_ar": "وقال: ولد سنة عشر وخمس مائة، وتوفي ببجاية، بعد محنة نالته من قبل الدولة، في شهر ربيع الآخر، سنة إحدى (4) وثمانين وخمس مائة.",
+  "notes": "Ishbīliyah is his nisbah (al-Ishbīlī)."
  },
  {
   "id": "abd-al-ghani",
@@ -4363,6 +5587,48 @@
   "verification": "verified-other",
   "evidence_ar": "بارع فقيه متفنن محدث متقن مفسر نقال وله تصانيف مفيدة مات في شعبان سنة 774 وكان قد أضر في",
   "notes": "Kunyah (Abū al-Fidāʾ) not in the Durar entry; omitted. Buṣrā is inferred from the nisbah al-Baṣrawī."
+ },
+ {
+  "id": "shatibi",
+  "name": {
+   "translit": "Abū Isḥāq al-Shāṭibī",
+   "arabic": "إبراهيم بن موسى بن محمد اللخمي الغرناطي"
+  },
+  "kunyah": "Abū Isḥāq",
+  "laqab": null,
+  "death": {
+   "ah": 790,
+   "ce": "1388",
+   "note": null
+  },
+  "period": "middle",
+  "places": [
+   {
+    "key": "gharnatah",
+    "city": "Gharnāṭah",
+    "city_ar": "غرناطة",
+    "lat": 37.18,
+    "lon": -3.6,
+    "role": "lived",
+    "approx": false
+   }
+  ],
+  "bio": "Uṣūlī and ḥāfiẓ of Gharnāṭah and one of the Mālikī imams. His works include al-Muwāfaqāt in the principles of fiqh, al-Iʿtiṣām, al-Majālis on the chapter of sales in Ṣaḥīḥ al-Bukhārī, and a long commentary on the Alfiyyah, of which al-Tunbuktī said nothing equal to it had been written.",
+  "source": {
+   "key": "aclam",
+   "work": "al-Aʿlām",
+   "work_ar": "الأعلام",
+   "author": "Khayr al-Dīn al-Ziriklī (d. 1396)",
+   "edition": "Dār al-ʿIlm li-al-Malāyīn, 15th ed., 2002",
+   "volume": 1,
+   "page": 75,
+   "entry": null,
+   "citation": "al-Aʿlām, 1/75",
+   "in_siyar": false
+  },
+  "verification": "verified-other",
+  "evidence_ar": "(000 - 790 ه = 000 - 1388 م) إبراهيم بن موسى بن محمد اللخمي الغرناطي",
+  "notes": "Not in Siyar; cited from al-Ziriklī's al-Aʿlām."
  },
  {
   "id": "ibn-rajab",

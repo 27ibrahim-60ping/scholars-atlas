@@ -1,9 +1,9 @@
 import json,re,sys,importlib
-sys.path.insert(0,'/home/claude/work/links'); import decisions as D
+sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__))); import decisions as D
 ROOT='/workspace/scholars-atlas'
 S={s['id']:s for s in json.load(open(ROOT+'/scholars.json'))}
 C=json.load(open('/workspace/scholars-atlas/links/cands2.json'))
-FLAG={'abd-al-razzaq','ibn-hazm','bayhaqi','qadi-iyad','ibn-al-jawzi','nawawi','ibn-hajar','suyuti'}
+FLAG={i for i,s in S.items() if re.match(r"Outside the atlas['’]s strict Athar",s.get('notes') or '')}
 txt={}
 def T(x):
     if x not in txt: txt[x]=re.sub(r'\s+',' ',open(f'{ROOT}/sources/ent_{x}.txt',encoding='utf-8').read())
