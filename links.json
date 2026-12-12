@@ -241,10 +241,26 @@
  },
  {
   "teacher": "abu-hanifah",
+  "student": "abu-yusuf",
+  "found_in": "abu-yusuf",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/535 (entry no. 141)",
+  "evidence_ar": "ويحيى بن سعيد الأنصاري، وعطاء بن السائب، ويزيد بن أبي زياد، وأبي إسحاق الشيباني، وعبيد الله بن عمر، والأعمش، وحجاج بن أرطاة، وأبي حنيفة، ولزمه، وتفقه به، وهو أنبل تلامذته، وأعلمهم، تخرج به أئمة: كمحمد بن الحسن، ومعلى",
+  "note": null
+ },
+ {
+  "teacher": "abu-hanifah",
   "student": "ibn-mubarak",
   "found_in": "ibn-mubarak",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 8/378 (entry no. 112)",
   "evidence_ar": "بن عبد الله بن أبي بردة، وخالد الحذاء، ويحيى بن سعيد الأنصاري، وعبد الله بن عون، وموسى بن عقبة، وأجلح الكندي، وحسين المعلم، وحنظلة السدوسي، وحيوة بن شريح المصري، وكهمس، والأوزاعي، وأبي حنيفة",
+  "note": null
+ },
+ {
+  "teacher": "abu-hanifah",
+  "student": "shaybani",
+  "found_in": "shaybani",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 9/134 (entry no. 45)",
+  "evidence_ar": "عبد الله الشيباني العلامة، فقيه العراق، أبو عبد الله الشيباني، الكوفي، صاحب ms3239 أبي حنيفة. ولد: بواسط، ونشأ بالكوفة. وأخذ عن أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف. وروى عن: أبي حنيفة، ومسعر",
   "note": null
  },
  {
@@ -277,6 +293,30 @@
   "found_in": "abu-yala",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 18/89 (entry no. 40)",
   "evidence_ar": "المخلص، وأبا الطيب بن منتاب، وابن معروف القاضي، وطائفة. وأملى عدة مجالس. حدث عنه: الخطيب",
+  "note": null
+ },
+ {
+  "teacher": "abu-yusuf",
+  "student": "ahmad",
+  "found_in": "abu-yusuf",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/535 (entry no. 141)",
+  "evidence_ar": "محمد بن الحسن، قال: مرض أبو يوسف، فعاده أبو حنيفة، فلما خرج، قال: إن يمت هذا الفتى، فهو أعلم من عليها. قال أحمد بن حنبل: أول ما كتبت الحديث، اختلفت إلى أبي يوسف، وكان أميل إلى المحدثين من أبي حنيفة ومحمد. قال إبراهيم بن أبي",
+  "note": null
+ },
+ {
+  "teacher": "abu-yusuf",
+  "student": "ibn-main",
+  "found_in": "abu-yusuf",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/535 (entry no. 141)",
+  "evidence_ar": "ولزمه، وتفقه به، وهو أنبل تلامذته، وأعلمهم، تخرج به أئمة: كمحمد بن الحسن، ومعلى بن منصور، وهلال الرأي، وابن سماعة، وعدة. وحدث عنه: يحيى بن معين، وأحمد بن حنبل، وعلي بن الجعد، وأسد بن الفرات، وأحمد بن منيع",
+  "note": null
+ },
+ {
+  "teacher": "abu-yusuf",
+  "student": "shaybani",
+  "found_in": "shaybani",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 9/134 (entry no. 45)",
+  "evidence_ar": "فقيه العراق، أبو عبد الله الشيباني، الكوفي، صاحب ms3239 أبي حنيفة. ولد: بواسط، ونشأ بالكوفة. وأخذ عن أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف. وروى عن: أبي حنيفة، ومسعر، ومالك بن مغول، والأوزاعي، ومالك",
   "note": null
  },
  {
@@ -333,7 +373,7 @@
   "found_in": "baqi",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 13/285 (entry no. 137)",
   "evidence_ar": "بكير، ومحمد بن عيسى الأعشى، وأبي مصعب الزهري، وصفوان بن صالح، وإبراهيم بن المنذر الحزامي، وهشام بن عمار، وزهير بن عباد الرؤاسي، ويحيى بن عبد الحميد الحماني، ومحمد بن عبد الله بن نمير، وأحمد بن حنبل - مسائل وفوائد - ولم يرو له شيئا مسندا",
-  "note": "questions and benefits, not ḥadīth"
+  "note": "put questions to him and took points of learning from him, not ḥadīth"
  },
  {
   "teacher": "ahmad",
@@ -341,7 +381,7 @@
   "found_in": "ahmad",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 11/177 (entry no. 78)",
   "evidence_ar": "المحنة، فإنه كان أيام المحنة صبيا مميزا، ما كان حله يسمع بعد - والله أعلم -. حدث عنه: البخاري حديثا",
-  "note": "one ḥadīth"
+  "note": "transmitted a single ḥadīth from him"
  },
  {
   "teacher": "ahmad",
@@ -365,7 +405,7 @@
   "found_in": "asili",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 16/560 (entry no. 412)",
   "evidence_ar": "الحجارة -، وأبا الطاهر الذهلي، وابن حيويه، وأبا إسحاق بن شعبان، وعدة بمصر. وكتب بمكة عن أبي زيد الفقيه (صحيح البخاري) ، ولحق أبا بكر الآجري، وأخذ ببغداد عن أبي بكر الشافعي، وابن الصواف، والقاضي الأبهري.",
-  "note": "met him; the entry does not say what he heard"
+  "note": "met him; the entry does not say what he learned from him"
  },
  {
   "teacher": "albani",
@@ -453,6 +493,14 @@
   "found_in": "awzai",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 7/107 (entry no. 48)",
   "evidence_ar": "وسعيد بن عبد العزيز، وابن المبارك، وأبو إسحاق الفزاري، وإسماعيل بن عياش، ويحيى بن حمزة القاضي، وبقية بن الوليد، والوليد بن مسلم، والمعافى بن عمران، ومحمد بن شعيب، وشعيب بن إسحاق، ويحيى القطان",
+  "note": null
+ },
+ {
+  "teacher": "awzai",
+  "student": "shaybani",
+  "found_in": "shaybani",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 9/134 (entry no. 45)",
+  "evidence_ar": "حنيفة. ولد: بواسط، ونشأ بالكوفة. وأخذ عن أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف. وروى عن: أبي حنيفة، ومسعر، ومالك بن مغول، والأوزاعي، ومالك بن أنس. أخذ عنه: الشافعي - فأكثر جدا - وأبو عبيد، وهشام",
   "note": null
  },
  {
@@ -581,6 +629,54 @@
   "found_in": "ibn-abd-al-hadi",
   "cite": "al-Durar al-Kāminah fī Aʿyān al-Miʾah al-Thāminah, 5/61 (entry no. 888)",
   "evidence_ar": "الرجال ويرد عليه فيقبل منه وقال الذهبى في معجمه المختص الفقيه البارع المقرئ المجود المحدث الحافظ النحوى الحاذق ذو الفنون كتب عنى واستفدت منه وقال ابن كثير كان حافظا علامة ناقدا حصل من العلوم ما لا يبلغه",
+  "note": null
+ },
+ {
+  "teacher": "fudayl",
+  "student": "humaydi",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "الحافي، والسري بن مغلس السقطي، وأحمد بن المقدام، وعبيد الله القواريري، ومحمد بن زنبور المكي، ولوين، ومحمد بن يحيى العدني، والحميدي، وعبد الصمد بن يزيد مردويه، وعبدة بن عبد الرحيم المروزي، ومحمد بن أبي السري",
+  "note": null
+ },
+ {
+  "teacher": "fudayl",
+  "student": "ibn-mahdi",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "ومجالد، وأشعث بن سوار، وجعفر الصادق، وحميد الطويل، وخلق سواهم من الكوفيين والحجازيين. حدث عنه: ابن المبارك، ويحيى القطان، وعبد الرحمن بن مهدي، وابن عيينة، والأصمعي، وعبد الرزاق، وعبد الرحمن بن مهدي بن هلال - شيخ واسطي",
+  "note": null
+ },
+ {
+  "teacher": "fudayl",
+  "student": "ibn-mubarak",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "الأنصاري، وهشام بن حسان، وابن أبي ليلى، ومجالد، وأشعث بن سوار، وجعفر الصادق، وحميد الطويل، وخلق سواهم من الكوفيين والحجازيين. حدث عنه: ابن المبارك، ويحيى القطان، وعبد الرحمن بن مهدي، وابن عيينة، والأصمعي، وعبد",
+  "note": null
+ },
+ {
+  "teacher": "fudayl",
+  "student": "ibn-uyaynah",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "وجعفر الصادق، وحميد الطويل، وخلق سواهم من الكوفيين والحجازيين. حدث عنه: ابن المبارك، ويحيى القطان، وعبد الرحمن بن مهدي، وابن عيينة، والأصمعي، وعبد الرزاق، وعبد الرحمن بن مهدي بن هلال - شيخ واسطي - وحسين",
+  "note": null
+ },
+ {
+  "teacher": "fudayl",
+  "student": "qattan",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "وابن أبي ليلى، ومجالد، وأشعث بن سوار، وجعفر الصادق، وحميد الطويل، وخلق سواهم من الكوفيين والحجازيين. حدث عنه: ابن المبارك، ويحيى القطان، وعبد الرحمن بن مهدي، وابن عيينة، والأصمعي، وعبد الرزاق، وعبد الرحمن بن مهدي بن هلال",
+  "note": null
+ },
+ {
+  "teacher": "fudayl",
+  "student": "shafii",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "الرحمن بن مهدي، وابن عيينة، والأصمعي، وعبد الرزاق، وعبد الرحمن بن مهدي بن هلال - شيخ واسطي - وحسين الجعفي، وأسد السنة (1) ، والشافعي، وأحمد بن يونس، ويحيى بن يحيى التميمي، وابن وهب، ومسدد، وقتيبة، وبشر الحافي",
   "note": null
  },
  {
@@ -1149,7 +1245,7 @@
   "found_in": "ishaq",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 11/358 (entry no. 79)",
   "evidence_ar": "ثم الحنظلي، المروزي، نزيل نيسابور. قلت: مولده في سنة إحدى وستين ومائة. وسمع من: ابن المبارك",
-  "note": "heard from him but did not narrate from him"
+  "note": "heard ḥadīth from him but did not narrate from him"
  },
  {
   "teacher": "ibn-mubarak",
@@ -1413,7 +1509,7 @@
   "found_in": "ibn-khuzaymah",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 14/365 (entry no. 214)",
   "evidence_ar": "في حداثته بالحديث والفقه، حتى صار يضرب به المثل في سعة العلم والإتقان. سمع من: إسحاق بن راهويه",
-  "note": "heard from him but did not narrate from him"
+  "note": "heard ḥadīth from him but did not narrate from him"
  },
  {
   "teacher": "ishaq",
@@ -1557,6 +1653,14 @@
   "found_in": "shafii",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 10/5 (entry no. 1)",
   "evidence_ar": "شيئا عن نافع بن عمر الجمحي ونحوه، وكان معه بمكة. وارتحل - وهو ابن نيف وعشرين سنة، وقد أفتى وتأهل للإمامة - إلى المدينة، فحمل عن مالك بن أنس (الموطأ) ، عرضه من حفظه. وقيل: من حفظه لأكثره. وحمل عن: إبراهيم",
+  "note": null
+ },
+ {
+  "teacher": "malik",
+  "student": "shaybani",
+  "found_in": "shaybani",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 9/134 (entry no. 45)",
+  "evidence_ar": "وما ناظرت سمينا أذكى منه، ولو أشاء أن أقول: نزل القرآن بلغة محمد بن الحسن، لقلت؛ لفصاحته. وقال الشافعي: قال محمد بن الحسن: أقمت عند مالك ثلاث سنين وكسرا، وسمعت من لفظه سبع مائة حديث (3) . وقال ابن معين: كتبت",
   "note": null
  },
  {
@@ -1824,6 +1928,22 @@
   "note": "by ijāzah"
  },
  {
+  "teacher": "shaybani",
+  "student": "abu-ubayd",
+  "found_in": "shaybani",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 9/134 (entry no. 45)",
+  "evidence_ar": "الفقه على القاضي أبي يوسف. وروى عن: أبي حنيفة، ومسعر، ومالك بن مغول، والأوزاعي، ومالك بن أنس. أخذ عنه: الشافعي - فأكثر جدا - وأبو عبيد، وهشام بن عبيد الله، وأحمد بن حفص فقيه بخارى، وعمرو بن أبي عمرو الحراني، وعلي بن",
+  "note": null
+ },
+ {
+  "teacher": "shaybani",
+  "student": "shafii",
+  "found_in": "shaybani",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 9/134 (entry no. 45)",
+  "evidence_ar": "أبي حنيفة بعض الفقه، وتمم الفقه على القاضي أبي يوسف. وروى عن: أبي حنيفة، ومسعر، ومالك بن مغول، والأوزاعي، ومالك بن أنس. أخذ عنه: الشافعي - فأكثر جدا - وأبو عبيد، وهشام بن عبيد الله، وأحمد بن حفص فقيه",
+  "note": null
+ },
+ {
   "teacher": "shinqiti",
   "student": "ghudayyan",
   "found_in": "ghudayyan",
@@ -1985,6 +2105,14 @@
  },
  {
   "teacher": "thawri",
+  "student": "fudayl",
+  "found_in": "fudayl",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 8/421 (entry no. 114)",
+  "evidence_ar": "ومحمد بن أبي السري العسقلاني، ومحمد بن قدامة المصيصي، ويحيى بن أيوب المقابري، وخلق كثير، آخرهم موتا: الحسين بن داود البلخي. وروى عنه: سفيان الثوري أجل شيوخه، وبينهما في الموت مائة وأربعون عاما. قال أبو عمار الحسين بن",
+  "note": "his most senior teacher, who also narrated from him"
+ },
+ {
+  "teacher": "thawri",
   "student": "ibn-mubarak",
   "found_in": "thawri",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 7/229 (entry no. 82)",
@@ -2077,6 +2205,14 @@
   "found_in": "sahnun",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 12/63 (entry no. 15)",
   "evidence_ar": "المالكي، قاضي القيروان، وصاحب (المدونة (1)) ، ويلقب: بسحنون (2) ، ارتحل وحج. وسمع من: سفيان بن عيينة، والوليد بن مسلم، وعبد الله بن وهب، وعبد الرحمن بن القاسم، ووكيع بن الجراح",
+  "note": null
+ },
+ {
+  "teacher": "yahya-ibn-abi-kathir",
+  "student": "awzai",
+  "found_in": "yahya-ibn-abi-kathir",
+  "cite": "Siyar Aʿlām al-Nubalāʾ, 6/27 (entry no. 9)",
+  "evidence_ar": "التيمي، وأبي سلام الحبشي، وينزل إلى أن روى عن: زيد بن سلام - حفيد هذا - وعن الأوزاعي - وهو تلميذه -. وكان طلابة للعلم، حجة. روى عنه: ابنه؛ عبد الله، ومعمر، والأوزاعي، وهشام بن أبي عبد الله، وحرب بن شداد، وعكرمة بن عمار، وشيبان",
   "note": null
  },
  {

@@ -94,6 +94,7 @@ INFO={
 'ramlah':"Al-Ramlah, founded by the Umayyads as the capital of the province of Palestine.",
 'rawdah':"Rawḍat Sudayr, a town of Sudayr in Najd, Saudi Arabia.",
 'rayy':"Rayy, the great city of the Jibāl, whose ruins lie south of present-day Tehran.",
+'yamamah':"Al-Yamāmah, the region of central Najd around present-day al-Riyāḍ and al-Kharj; the dot marks the region, not a single town.",
 'riyadh':"Al-Riyāḍ, in Najd; capital of the second Saudi state and of present-day Saudi Arabia.",
 'rukubah':"A village of the Jāzān region in south-western Saudi Arabia.",
 'sabtah':"Ceuta, on the African shore of the Strait of Gibraltar.",

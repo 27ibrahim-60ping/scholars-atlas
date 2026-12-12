@@ -185,3 +185,10 @@ Top-level fields, all present on all 149:
 - Travels named in entries are shown as a text line in the profile (`travels` / `tv`), not as map markers (34 scholars).
 - Posters regenerated (0 forced labels).
 - Ibn Rajab: teacher Ibn al-Qayyim added from his own words in Dhayl Ṭabaqāt al-Ḥanābilah 5/173 (ed. al-ʿUthaymīn, al-ʿUbaykān 1425/2005; text in sources/ext_dhayl_ibn-qayyim.txt); same passage gives Ibn ʿAbd al-Hādī as Ibn al-Qayyim's student. Links whose evidence is outside the cited entries go in decisions.ADDX and show via XSRC in the page. Death note now has Shadharāt's 4 Ramaḍān 795 vs al-Durar's Rajab, and the doubtful 706 birth year. Shadharāt 8/578 added to "Also in".
+
+## Round 17 — plain-English rewrite; four scholars added
+- All bios, death notes and travel notes rewritten for natural English against the sources (refs/audit/BRIEF2.md, rw_1..4.json): no "client", literal "heard/narrated" replaced by what is meant, title-strings made into sentences, idioms by meaning. Tidy-up: glosses moved to a new "Terms" note (ḥāfiẓ, walāʾ, mawlā etc.), duplicate death notes dropped, fragment openings made full sentences (work/audit/firstfix.py).
+- Link note kept as the owner asked: "heard ḥadīth from him but did not narrate from him".
+- Added (Siyar): Abū Yūsuf 8/535, al-Fuḍayl ibn ʿIyāḍ 8/421, Muḥammad ibn al-Ḥasan al-Shaybānī 9/134, Yaḥyā ibn Abī Kathīr 6/27 (new place al-Yamāmah, approx. region dot). Links from their entries; fudayl→abd-al-razzaq skipped (flagged scholar).
+- Page sync tool: /home/claude/work/tools/sync_page.py (D, LNK, XR, C, PINFO from scholars.json/links.json).
+- Posters regenerated (0 forced labels). Now 181 scholars.

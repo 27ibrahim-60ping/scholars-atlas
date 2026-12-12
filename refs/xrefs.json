@@ -528,5 +528,26 @@
  },
  "ibn-rajab": {
   "shadharat": "8/578"
+ },
+ "abu-yusuf": {
+  "tabaqat": "7/238",
+  "tarikh_baghdad": "16/359",
+  "wafayat": "6/378",
+  "shadharat": "2/367"
+ },
+ "fudayl": {
+  "tabaqat": "6/43",
+  "wafayat": "4/47",
+  "tahdhib": "23/281",
+  "shadharat": "2/399"
+ },
+ "shaybani": {
+  "tarikh_baghdad": "2/561",
+  "wafayat": "4/184",
+  "shadharat": "2/408"
+ },
+ "yahya-ibn-abi-kathir": {
+  "tahdhib": "31/504",
+  "shadharat": "2/125"
  }
 }

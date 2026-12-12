@@ -97,6 +97,24 @@ ADD = [
  ('somali','jami','jami', r'وفضيلة الشيخ محمد عبدلله الصومالي'),
  ('afifi','jami','jami', r'وتأثر المُتَرجم له بالشيخ عبد الرزاق عفيفي'),
  ('afifi','hasan-banna','hasan-banna', r'وكنت السافر إليها واحضر له العلم'),
+ ('yahya-ibn-abi-kathir','awzai','yahya-ibn-abi-kathir', r'روى عنه: ابنه؛ عبد الله، ومعمر، والأوزاعي'),
+ # round 17: al-Fuḍayl, Abū Yūsuf, al-Shaybānī
+ ('abu-hanifah','abu-yusuf','abu-yusuf', r'وأبي حنيفة، ولزمه، وتفقه به'),
+ ('abu-yusuf','shaybani','shaybani', r'وتمم الفقه على القاضي أبي يوسف'),
+ ('abu-yusuf','ibn-main','abu-yusuf', r'وحدث عنه: يحيى بن معين'),
+ ('abu-yusuf','ahmad','abu-yusuf', r'أول ما كتبت الحديث، اختلفت إلى أبي يوسف'),
+ ('abu-hanifah','shaybani','shaybani', r'وأخذ عن أبي حنيفة بعض الفقه'),
+ ('awzai','shaybani','shaybani', r'ومالك بن مغول، والأوزاعي'),
+ ('malik','shaybani','shaybani', r'أقمت عند مالك ثلاث سنين'),
+ ('shaybani','shafii','shaybani', r'أخذ عنه: الشافعي'),
+ ('shaybani','abu-ubayd','shaybani', r'وأبو عبيد، وهشام بن عبيد الله'),
+ ('fudayl','ibn-mubarak','fudayl', r'حدث عنه: ابن المبارك'),
+ ('fudayl','qattan','fudayl', r'ويحيى القطان، وعبد الرحمن بن مهدي'),
+ ('fudayl','ibn-mahdi','fudayl', r'وعبد الرحمن بن مهدي، وابن عيينة'),
+ ('fudayl','ibn-uyaynah','fudayl', r'وابن عيينة، والأصمعي'),
+ ('fudayl','shafii','fudayl', r'والشافعي، وأحمد بن يونس'),
+ ('fudayl','humaydi','fudayl', r'والحميدي، وعبد الصمد'),
+ ('thawri','fudayl','fudayl', r'وروى عنه: سفيان الثوري أجل شيوخه'),
  # round 16: Muqbil's own account (excerpts in sources/ent_muqbil.txt)
  ('somali','muqbil','muqbil', r'ومن مشايخي في الحرم المكي الذين استفدت منهم'),
  ('ibn-baz','muqbil','muqbil', r'وكنت أحضر بعض الليالي درس الشيخ \(عبد العزيز بن باز\)'),
@@ -112,6 +130,6 @@ ADDX = [
  ('ibn-qayyim','ibn-rajab','sources/ext_dhayl_ibn-qayyim.txt','Ibn Rajab, Dhayl Ṭabaqāt al-Ḥanābilah, 5/173 (ed. ʿAbd al-Raḥmān al-ʿUthaymīn, Maktabat al-ʿUbaykān, 1st ed., 1425/2005), in his entry on Ibn al-Qayyim', r'ولازمت مجالسه قبل موته أزيد من'),
  ('ibn-qayyim','ibn-abd-al-hadi','sources/ext_dhayl_ibn-qayyim.txt','Ibn Rajab, Dhayl Ṭabaqāt al-Ḥanābilah, 5/173 (ed. ʿAbd al-Raḥmān al-ʿUthaymīn, Maktabat al-ʿUbaykān, 1st ed., 1425/2005), in his entry on Ibn al-Qayyim', r'كابن عبد الهادي'),
 ]
-NOTE = {('ibn-qayyim','ibn-rajab'):'in his own words: attended his sittings for over a year before his death and heard his Nūniyyah from him', ('albani','muqbil'):'attended his sittings for students', ('ibn-baz','muqbil'):'attended some of his night lessons on Ṣaḥīḥ Muslim', ('ibn-sukkarah','ibn-bashkuwal'):'by ijāzah', ('ajurri','asili'):'met him; the entry does not say what he heard', ('shawkani','sulayman-ibn-abd-allah'):'by ijāzah', ('tuwayjiri','rabi'):'by ijāzah',
-        ('ishaq','ibn-khuzaymah'):'heard from him but did not narrate from him', ('ibn-mubarak','ishaq'):'heard from him but did not narrate from him',
-        ('ahmad','baqi'):'questions and benefits, not ḥadīth', ('ahmad','bukhari'):'one ḥadīth'}
+NOTE = {('thawri','fudayl'):'his most senior teacher, who also narrated from him', ('ibn-qayyim','ibn-rajab'):'in his own words: attended his sittings for over a year before his death and heard his Nūniyyah from him', ('albani','muqbil'):'attended his sittings for students', ('ibn-baz','muqbil'):'attended some of his night lessons on Ṣaḥīḥ Muslim', ('ibn-sukkarah','ibn-bashkuwal'):'by ijāzah', ('ajurri','asili'):'met him; the entry does not say what he learned from him', ('shawkani','sulayman-ibn-abd-allah'):'by ijāzah', ('tuwayjiri','rabi'):'by ijāzah',
+        ('ishaq','ibn-khuzaymah'):'heard ḥadīth from him but did not narrate from him', ('ibn-mubarak','ishaq'):'heard ḥadīth from him but did not narrate from him',
+        ('ahmad','baqi'):'put questions to him and took points of learning from him, not ḥadīth', ('ahmad','bukhari'):'transmitted a single ḥadīth from him'}
