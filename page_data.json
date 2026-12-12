@@ -3919,7 +3919,7 @@
    "l": "Zayn al-Dīn",
    "d": 795,
    "c": "1392–93",
-   "dn": "Al-Durar says he died in Rajab 795, and reports ('it is said') that days before, he had a gravedigger dig him a grave, lay down in it, approved it, and was buried in it.",
+   "dn": "al-Durar gives Rajab 795; Shadharāt gives the night of Monday 4 Ramaḍān 795, in a garden at al-Khumayriyyah, with burial at al-Bāb al-Ṣaghīr in Damascus. Both tell that days before, he had a gravedigger dig him a grave, lay down in it, approved it, and was buried in it (Shadharāt from Ibn Nāṣir al-Dīn). For his birth al-Durar gives Rabīʿ al-Awwal 706 in Baghdad, but Shadharāt says he was still a child when he came to Damascus in 744, which fits the date of 736 given elsewhere.",
    "p": "middle",
    "pl": [
     [
@@ -3933,16 +3933,21 @@
     [
      "misr",
      "travelled"
+    ],
+    [
+     "dimashq",
+     "buried"
     ]
    ],
-   "b": "Shaykh, muḥaddith and ḥāfiẓ, a Ḥanbalī. Born in Baghdad in Rabīʿ al-Awwal 706, he came to Damascus with his father and heard ḥadīth there and in Egypt. He wrote a commentary on al-Tirmidhī and part of one on al-Bukhārī, a continuation of the biographies of the Ḥanbalīs, Laṭāʾif al-Maʿārif and al-Qawāʿid in fiqh. He died in Rajab 795.",
+   "b": "Shaykh, muḥaddith and ḥāfiẓ, a Ḥanbalī, born in Baghdad. He came to Damascus with his father as a child and heard ḥadīth there and in Egypt. In his own words he kept the sittings of Ibn al-Qayyim for more than a year before Ibn al-Qayyim died, and heard from him his long Nūniyyah on the Sunnah and some of his books. He wrote a commentary on al-Tirmidhī and part of one on al-Bukhārī, Fatḥ al-Bārī, which reached the chapter on funerals; a continuation of the biographies of the Ḥanbalīs; Laṭāʾif al-Maʿārif; and al-Qawāʿid in fiqh. Ibn Ḥijjī said he became the most knowledgeable of his time in the hidden defects (ʿilal) of ḥadīth.",
    "sk": "durar",
    "sw": "al-Durar al-Kāminah fī Aʿyān al-Miʾah al-Thāminah",
    "sa": "Ibn Ḥajar al-ʿAsqalānī (d. 852)",
    "se": "Dāʾirat al-Maʿārif al-ʿUthmāniyyah, Hyderabad, 2nd ed., 1392/1972",
    "sc": "al-Durar al-Kāminah fī Aʿyān al-Miʾah al-Thāminah, 3/108 (entry no. 2276)",
    "v": "verified-other",
-   "nt": "Kunyah (Abū al-Faraj) not in this Durar entry; omitted."
+   "nt": "Kunyah (Abū al-Faraj) not in this Durar entry; omitted.",
+   "tv": "Makkah, where he heard al-Fakhr ʿUthmān ibn Yūsuf (Shadharāt)"
   },
   {
    "i": "hajjawi",

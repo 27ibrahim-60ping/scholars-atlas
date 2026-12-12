@@ -42,12 +42,18 @@ for a,b,f,rx in D.ADD:
     e0=min(len(t),m.end()+60); e1=t.find(' ',e0); e0=e1 if e1>0 else len(t)
     links[(a,b)]=dict(found_in=f,ar=clip(t[s0:e0]))
 assert not miss, miss
+XC={}
+for a,b,f,c,rx in getattr(D,'ADDX',[]):
+    t=re.sub(r'\s+',' ',re.sub(r'PageV\d+P\d+|ms\d+|~~|#+','',open(f'{ROOT}/{f}',encoding='utf-8').read())); m=re.search(rx,t); assert m,(a,b)
+    s0=max(0,m.start()-120); s0=t.rfind(' ',0,s0)+1 if s0>0 else 0
+    e0=min(len(t),m.end()+80); e1=t.find(' ',e0); e0=e1 if e1>0 else len(t)
+    links[(a,b)]=dict(found_in=b,ar=clip(t[s0:e0])); XC[(a,b)]=c
 for k in getattr(D,'DROP',set()): links.pop(k,None)
 out=[]
 for (a,b),v in sorted(links.items()):
     assert a in S and b in S and a not in FLAG and b not in FLAG and a!=b,(a,b)
     src=S[v['found_in']]['source']
-    cite=re.sub(r'\s*\((not accessed)\)','',src['citation'])
+    cite=XC.get((a,b)) or re.sub(r'\s*\((not accessed)\)','',src['citation'])
     out.append(dict(teacher=a,student=b,found_in=v['found_in'],cite=cite,evidence_ar=v['ar'],note=D.NOTE.get((a,b))))
 # reciprocal / sanity
 pairs={(o['teacher'],o['student']) for o in out}

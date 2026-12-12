@@ -107,6 +107,11 @@ ADD = [
 ]
 # round 16: removed — sadi→jami (the entry says he did NOT study with al-Saʿdī); hasan-banna→rabi and harras→hasan-banna (forum post only; Rabīʿ's own teacher list omits al-Bannā)
 DROP = {('sadi','jami'),('hasan-banna','rabi'),('harras','hasan-banna')}
-NOTE = {('albani','muqbil'):'attended his sittings for students', ('ibn-baz','muqbil'):'attended some of his night lessons on Ṣaḥīḥ Muslim', ('ibn-sukkarah','ibn-bashkuwal'):'by ijāzah', ('ajurri','asili'):'met him; the entry does not say what he heard', ('shawkani','sulayman-ibn-abd-allah'):'by ijāzah', ('tuwayjiri','rabi'):'by ijāzah',
+# Links whose evidence is in a work other than the scholars' own cited entries: (teacher, student, source file, citation, regex)
+ADDX = [
+ ('ibn-qayyim','ibn-rajab','sources/ext_dhayl_ibn-qayyim.txt','Ibn Rajab, Dhayl Ṭabaqāt al-Ḥanābilah, 5/173 (ed. ʿAbd al-Raḥmān al-ʿUthaymīn, Maktabat al-ʿUbaykān, 1st ed., 1425/2005), in his entry on Ibn al-Qayyim', r'ولازمت مجالسه قبل موته أزيد من'),
+ ('ibn-qayyim','ibn-abd-al-hadi','sources/ext_dhayl_ibn-qayyim.txt','Ibn Rajab, Dhayl Ṭabaqāt al-Ḥanābilah, 5/173 (ed. ʿAbd al-Raḥmān al-ʿUthaymīn, Maktabat al-ʿUbaykān, 1st ed., 1425/2005), in his entry on Ibn al-Qayyim', r'كابن عبد الهادي'),
+]
+NOTE = {('ibn-qayyim','ibn-rajab'):'in his own words: attended his sittings for over a year before his death and heard his Nūniyyah from him', ('albani','muqbil'):'attended his sittings for students', ('ibn-baz','muqbil'):'attended some of his night lessons on Ṣaḥīḥ Muslim', ('ibn-sukkarah','ibn-bashkuwal'):'by ijāzah', ('ajurri','asili'):'met him; the entry does not say what he heard', ('shawkani','sulayman-ibn-abd-allah'):'by ijāzah', ('tuwayjiri','rabi'):'by ijāzah',
         ('ishaq','ibn-khuzaymah'):'heard from him but did not narrate from him', ('ibn-mubarak','ishaq'):'heard from him but did not narrate from him',
         ('ahmad','baqi'):'questions and benefits, not ḥadīth', ('ahmad','bukhari'):'one ḥadīth'}
