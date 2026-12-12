@@ -1,0 +1,23 @@
+[
+ {
+  "id": "sulayman-ibn-yasar",
+  "current": "probably a copyist's slip",
+  "field": "death_note",
+  "arabic": "وهذا وهم، لعله تصحف",
+  "fix": "perhaps a copyist's slip"
+ },
+ {
+  "id": "silafi",
+  "current": "and says he certainly lived past a hundred",
+  "field": "death_note",
+  "arabic": "وقد ذكر غير واحد: أن السلفي ممن نيف على المائة عام",
+  "fix": "and notes that several authorities say he lived past a hundred"
+ },
+ {
+  "id": "ahmad",
+  "current": "even having the door between his house and his son Ṣāliḥ's blocked up",
+  "field": "bio",
+  "arabic": "ذكروا أن أحمد بن حنبل ... وأمر بسد باب بينه وبين صالح",
+  "fix": "reportedly even having the door between his house and his son Ṣāliḥ's blocked up"
+ }
+]
