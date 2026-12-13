@@ -1,0 +1,13 @@
+jami: "Ibn Bāz wrote in 1418 that he knew him" -> "Ibn Bāz wrote that he knew him"
+living notes: normalise to "Living, as far as is known." (keep any substantive line only if not a website citation)
+abu-hatim: "and by Abū Ḥātim al-Labbān's count they numbered nearly three thousand." -> "." ; then "His son ʿAbd al-Raḥmān and" -> "Abū Ḥātim al-Labbān counted nearly three thousand who transmitted from him. His son ʿAbd al-Raḥmān and"
+ibn-khuzaymah: "and called them liars." -> "and declared them liars who had attributed to him what he had not said."
+ibn-mandah: "came home at nearly seventy, and four sons were born to him there." -> "came home in his late sixties, after which four sons were born to him."
+tabarani: "al-Dhahabī shows that he named ʿAbd al-Raḥīm al-Barqī as Aḥmad by mistake" -> "al-Dhahabī shows that al-Ṭabarānī mistakenly called his teacher ʿAbd al-Raḥīm al-Barqī by his brother Aḥmad's name"
+ubayd-allah-ibn-abd-allah: "Al-Zuhrī reports that Ibn ʿAbbās held back from Abū Salamah, while ʿUbayd Allāh's gentleness won him much honour." -> "Al-Zuhrī says that when Abū Salamah questioned Ibn ʿAbbās, Ibn ʿAbbās would keep his knowledge back from him, whereas ʿUbayd Allāh was gentle with him and drew a great deal from him."
+mujahid: "and was with him at his death." -> "and was present at ʿUmar's death."
+sulayman-ibn-yasar: "Mālik thought him among the foremost scholars after Saʿīd, who often agreed with him and never ventured to challenge him." -> "Mālik counted him among the foremost scholars after Saʿīd, adding that he often agreed with Saʿīd, a man people did not dare to contradict."
+tawus DN: "Al-Dhahabī says the year is not in doubt; Ibn Shawdhab gives 105, and al-Haytham's 'some years after 110' is called anomalous." -> "Ibn Shawdhab gives 105, but al-Dhahabī says 106 is beyond doubt and calls al-Haytham's other report, a year in the 110s, anomalous."
+taghlibi: "an expert in the law of inheritance, a devout man whose nisbah shows his attachment to Sufism." -> "an expert in the law of inheritance and a man of devotion, whom his biographer also names al-Ṣūfī."
+suyuti: "His father died when he was five years and seven months old and had only reached Sūrat al-Taḥrīm in his reading." -> "His father died when he was five years and seven months old, by which time the boy had reached Sūrat al-Taḥrīm in learning the Qurʾān."
+diya DN: rewrite -> "He died on Monday 28 Jumādā al-Ākhirah 643, according to al-Dhahabī's Tārīkh al-Islām; his Tadhkirat al-Ḥuffāẓ also gives Jumādā al-Ākhirah 643. Siyar gives no date."
