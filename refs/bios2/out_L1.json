@@ -1,0 +1,420 @@
+[
+ {
+  "id": "ibn-hajar",
+  "bio": "Aḥmad ibn ʿAlī ibn Ḥajar al-ʿAsqalānī, Abū al-Faḍl, was the great ḥāfiẓ (master of ḥadīth) of the ninth century, a Shāfiʿī born and raised in Egypt, and the author of Fatḥ al-Bārī, the commentary on Ṣaḥīḥ al-Bukhārī. He was born in Old Cairo on 22 Shaʿbān 773 and grew up an orphan in the care of one of his guardians, al-Zakī al-Kharrūbī. He memorised the Qurʾān at the age of nine and, as was the custom, prayed with it as imam in Makkah, where he was with his guardian. He began collecting ḥadīth in 793 and from 796 devoted himself to it, attaching himself to Zayn al-Dīn al-ʿIrāqī, with whom he read the Alfiyyah on ḥadīth terminology, its commentary and al-ʿIrāqī's notes on Ibn al-Ṣalāḥ. In fiqh he studied with Sirāj al-Dīn al-Bulqīnī, Ibn al-Mulaqqin and al-Abnāsī, and in the other sciences with ʿIzz al-Dīn ibn Jamāʿah. Al-Tanūkhī taught him the Qurʾānic readings and al-Fīrūzābādī, author of al-Qāmūs, the language. He travelled in Syria, Egypt and the Ḥijāz to take ḥadīth from the leading teachers of each.\n\nHe wrote more than a hundred and fifty works, most of them on ḥadīth, among them Tahdhīb al-Tahdhīb, al-Iṣābah on the Companions, Lisān al-Mīzān and Nukhbat al-Fikar. Fatḥ al-Bārī had no precedent, says al-Sakhāwī: distant rulers asked for copies, one sold for about three hundred dinars, and the banquet at its completion cost about five hundred. He taught tafsīr, ḥadīth and fiqh at many Cairo colleges and dictated over a thousand sessions of ḥadīth from memory. He had long refused the judiciary, but in Muḥarram 827 he accepted the post of Shāfiʿī chief judge. He was dismissed and reappointed several times, grew to regret it, and gave it up for good in Jumādā al-Ākhirah 852 after more than twenty-one years in office. Al-ʿIrāqī testified that he was the most knowledgeable of his students in ḥadīth, and both al-Taqī al-Fāsī and al-Burhān al-Ḥalabī said they had never seen his like. When asked whether he had seen his own equal, he answered with the verse 'So do not claim purity for yourselves.' Al-Sakhāwī, his student, wrote a full biography of him, al-Jawāhir wa-al-Durar.",
+  "death_note": "He died at the end of Dhū al-Ḥijjah 852. The caliph and the sultan attended the funeral prayer, and the sultan put the caliph forward to lead it. He was buried in al-Qarāfah, opposite the tomb of al-Daylamī, with emirs and notables pressing to carry his bier.",
+  "travels": "Makkah with his guardian in childhood; later Syria, Egypt and the Ḥijāz for ḥadīth (al-Sakhāwī); the Shadharāt adds Yemen after a stay in Makkah.",
+  "places_suggest": [
+   {
+    "city": "Cairo",
+    "role": "born",
+    "quote_ar": "ولد في ثاني عشري شعبان سنة ثلاث وسبعين وسبعمائة بمصر العتيقة",
+    "source": "al-Ḍawʾ al-Lāmiʿ 2/36"
+   },
+   {
+    "city": "Makkah",
+    "role": "studied",
+    "quote_ar": "وصلى به على العادة بمكة حيث كان مع وصيه بها",
+    "source": "al-Ḍawʾ al-Lāmiʿ 2/36"
+   },
+   {
+    "city": "Cairo",
+    "role": "judge",
+    "quote_ar": "واستقر في المحرم سنة سبع وعشرين",
+    "source": "al-Ḍawʾ al-Lāmiʿ 2/36"
+   },
+   {
+    "city": "Cairo",
+    "role": "buried",
+    "quote_ar": "ودفن تجاه تربة الديلمي بالقرافة",
+    "source": "al-Ḍawʾ al-Lāmiʿ 2/36"
+   },
+   {
+    "city": "Cairo",
+    "role": "died",
+    "quote_ar": "إلى أن توفي في أواخر ذي الحجة سنة اثنتين وخمسين",
+    "source": "al-Ḍawʾ al-Lāmiʿ 2/36"
+   }
+  ],
+  "sources_used": [
+   "al-Ḍawʾ al-Lāmiʿ 2/36 (no. 104)",
+   "Shadharāt al-Dhahab 9/395-398 (works, Yemen, Fatḥ al-Bārī)"
+  ],
+  "checks": "Both texts agree on birth (22 Shaʿbān 773), appointment (Muḥarram 827) and resignation (Jumādā II 852). Shadharāt says he dictated at the Baybarsiyyah for about twenty years; al-Sakhāwī says over a thousand sessions; I used the latter. Neither text names individual students beyond al-Sakhāwī himself (al-Sakhāwī says heads of scholars of every school were among them), so no student list is given. The verse quoted is Najm 53:32, which al-Sakhāwī cites as فلا تزكوا أنفسكم."
+ },
+ {
+  "id": "suyuti",
+  "bio": "ʿAbd al-Raḥmān ibn Abī Bakr al-Suyūṭī, Jalāl al-Dīn, Abū al-Faḍl, was a Shāfiʿī ḥāfiẓ of Egypt whom al-Ghazzī calls Shaykh al-Islām and whose books, over five hundred by the count of his student al-Dāwūdī, were known in the Ḥijāz, Syria, Anatolia, the Maghrib, India and Yemen within his own lifetime. He was born after sunset on the eve of Sunday, 1 Rajab 849. His father died when he was five years and seven months old and had only reached Sūrat al-Taḥrīm in his reading. Among his guardians was Kamāl al-Dīn ibn al-Humām, who confirmed the boy in a post at the Shaykhūniyyah. He finished the Qurʾān before he was eight and went on to memorise ʿUmdat al-Aḥkām, al-Nawawī's Minhāj, Ibn Mālik's Alfiyyah and al-Bayḍāwī's Minhāj, reciting the first three to leading scholars who licensed him. He began serious study in Rabīʿ al-Awwal 864, first with Shams al-Dīn al-Sīrāmī, and then attached himself to ʿAlam al-Dīn al-Bulqīnī and Sharaf al-Dīn al-Munāwī in fiqh, to Taqī al-Dīn al-Shumunnī in ḥadīth and language, and to Muḥyī al-Dīn al-Kāfiyajī. He also sat for a year with Jalāl al-Maḥallī. Al-Dāwūdī lists fifty-one teachers, and he was licensed to teach and give fatwas.\n\nAl-Dāwūdī says he once saw him write three quires in a single day, and that he was the most learned man of his time in ḥadīth, its narrators, its rare words and the rulings drawn from it. Al-Suyūṭī himself said he knew two hundred thousand ḥadīths and would have learned more had he found them. At forty he turned to worship, gave up teaching and issuing fatwas, explaining why in a book called al-Tanfīs, and settled at Rawḍat al-Miqyās by the Nile, where he stayed until his death. He avoided the sultan and refused his summonses, and wrote a book on not resorting to sultans. When al-Ghawrī sent him a eunuch and a thousand dinars, he returned the money, freed the eunuch and made him a servant at the Prophet's chamber, telling the messenger never to bring gifts again. He died in 911, aged sixty-one, after a seven-day illness with a swelling in his left arm.",
+  "death_note": "He died before dawn on the night of Friday 19 Jumādā al-Ūlā 911 in his house at Rawḍat al-Miqyās, after an illness of seven days, aged sixty-one years, ten months and eighteen days. He was buried in Ḥawsh Qawṣūn outside Bāb al-Qarāfah, and the funeral prayer in absentia was said for him in the Umayyad Mosque at Damascus on Friday 8 Rajab 911.",
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "Cairo",
+    "role": "lived",
+    "quote_ar": "وأقام في روضة المقياس فلم يتحول منها إلى أن مات",
+    "source": "al-Kawākib al-Sāʾirah 1/227"
+   },
+   {
+    "city": "Cairo",
+    "role": "buried",
+    "quote_ar": "ودفن في حوش قوصون خارج باب القرافة",
+    "source": "al-Kawākib al-Sāʾirah 1/227"
+   },
+   {
+    "city": "Cairo",
+    "role": "died",
+    "quote_ar": "في منزله بروضة المقياس",
+    "source": "al-Kawākib al-Sāʾirah 1/227"
+   }
+  ],
+  "sources_used": [
+   "al-Kawākib al-Sāʾirah 1/227 (no. 461)"
+  ],
+  "checks": "The source does not name his birthplace. 'شيخ الإسلام' is al-Ghazzī's own title for him. His age at death (61 years, 10 months, 18 days) is as the source gives it. The Arabic names al-Sīrāmī as 'السيرائي'; ʿAlam al-Dīn is Ṣāliḥ al-Bulqīnī. I left out the pious anecdotes the source reports on the authority of later writers (visions of the Prophet ﷺ and a journey to Makkah) because they are told on the word of single narrators."
+ },
+ {
+  "id": "hajjawi",
+  "bio": "Mūsā ibn Aḥmad al-Ḥajjāwī, Sharaf al-Dīn, was the muftī of the Ḥanbalīs of Damascus and the author of al-Iqnāʿ and Zād al-Mustaqniʿ. He was of Jerusalem by origin and is called al-Maqdisī and then al-Ṣāliḥī. Al-Ghazzī quotes the father of his own teacher as saying that he was a scholar who acted on what he knew and lived austerely. Leadership of the Ḥanbalī scholars and the giving of fatwas passed to him in Damascus, and he held the Ḥanbalī teaching post at the school of Shaykh Abū ʿUmar as well as a class in the Umayyad Mosque. His students included the judges Shams al-Dīn ibn Ṭarīf, Shams al-Dīn al-Rujayḥī and Shihāb al-Dīn al-Shuwaykī, and Aḥmad al-Wafāʾī al-Mufliḥī, who in al-Ghazzī's time was muftī of the Ḥanbalīs of Damascus.\n\nHis best-known book is al-Iqnāʿ, in which he gathered the school's rulings, and al-Ghazzī says it was the standard reference of the Ḥanbalīs of Damascus in his day. The Shadharāt adds that he distilled in it the soundest positions of Imam Aḥmad's school, and lists among his other works a commentary on al-Mufradāt, a commentary on Ibn Mufliḥ's poem on manners, a gloss on al-Furūʿ, and Zād al-Mustaqniʿ, an abridgement of al-Muqniʿ. He died in Damascus in 968 and was buried on the slope of Mount Qāsiyūn. His funeral was crowded, attended by the leading men and notables, and people mourned him.",
+  "death_note": "Al-Ghazzī gives the night before Friday in Rabīʿ al-Awwal 968, with the 17th as the day of the month. He was buried on the slope of Mount Qāsiyūn, and the funeral was attended by the leading men and notables. The Shadharāt places him under 960 and gives Thursday 22 Rabīʿ al-Awwal.",
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "Damascus",
+    "role": "taught",
+    "quote_ar": "وكان بيده تدريس الحنابلة بمدرسة المرحوم الشيخ أبي عمر، وتدريس في الجامع الأموي",
+    "source": "al-Kawākib al-Sāʾirah 3/192"
+   },
+   {
+    "city": "Damascus",
+    "role": "buried",
+    "quote_ar": "ودفن بسفح قاسيون",
+    "source": "al-Kawākib al-Sāʾirah 3/192"
+   }
+  ],
+  "sources_used": [
+   "al-Kawākib al-Sāʾirah 3/192 (no. 1534)",
+   "Shadharāt al-Dhahab 10/471-472 (works, origin)"
+  ],
+  "checks": "Date of death differs. Al-Ghazzī: 'ليلة الجمعة عشر سابع عشر ربيع الأول سنة ثمان وستين وتسعمائة' (the wording is garbled; the existing record reads it as the 17th). Shadharāt lists him under the year 960 ('وفيها' after 'سنة ستين وتسعمائة', before 961), saying he died 'يوم الخميس الثاني والعشرين من ربيع الأول'. I kept 968 and al-Ghazzī's detail as the record has it and did not change the year. The Shadharāt volume/page in the record is 9/173, but the entry I read is at 10/471-472 of the OpenITI text."
+ },
+ {
+  "id": "buhuti",
+  "bio": "Manṣūr ibn Yūnus al-Buhūtī was the shaykh of the Ḥanbalīs of Egypt, and al-Muḥibbī calls him the last of their great scholars there. People travelled to him from distant lands to learn the school of Imam Aḥmad, for in his time he stood alone in fiqh. He was scrupulous and devout, and spent his days verifying points of law. He studied with several late Ḥanbalī teachers, among them Jamāl al-Dīn Yūsuf al-Buhūtī and ʿAbd al-Raḥmān al-Buhūtī, but took most of his learning from Muḥammad al-Shāmī al-Mardāwī. His students included Muḥammad al-Buhūtī, Muḥammad ibn Abī al-Surūr al-Buhūtī and Ibrāhīm ibn Abī Bakr al-Ṣāliḥī. Both fatwas and teaching came to rest with him.\n\nHis books are commentaries and glosses that became standard in the school: a three-part commentary on al-Iqnāʿ, a gloss on al-Iqlāʿ, a commentary and a gloss on Taqī al-Dīn al-Futūḥī's Muntahā al-Irādāt, a commentary on al-Ḥajjāwī's Zād al-Mustaqniʿ, and a commentary on al-Mufradāt of Muḥammad ibn ʿAbd al-Hādī al-Maqdisī. He was generous. Every Thursday night he gave a meal for his circle of Jerusalemites, and when one of them fell ill he visited him and took him into his own house until he recovered. When people brought him charity he shared it out among the students at his lessons and kept none of it. He died on the forenoon of Friday 10 Rabīʿ al-Thānī 1051 in Cairo and was buried in the cemetery of the Mujāwirīn.",
+  "death_note": null,
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "Cairo",
+    "role": "taught",
+    "quote_ar": "شيخ الحنابلة بمصر وخاتمة علمائهم بها",
+    "source": "Khulāṣat al-Athar 4/426"
+   },
+   {
+    "city": "Cairo",
+    "role": "died",
+    "quote_ar": "ضحى يوم الجمعة عاشر شهر ربيع الثانى سنة احدى وخمسين وألف بمصر",
+    "source": "Khulāṣat al-Athar 4/426"
+   },
+   {
+    "city": "Cairo",
+    "role": "buried",
+    "quote_ar": "ودفن فى تربة المجاورين",
+    "source": "Khulāṣat al-Athar 4/426"
+   }
+  ],
+  "sources_used": [
+   "Khulāṣat al-Athar 4/426"
+  ],
+  "checks": "The source spells his main teacher 'محمد الشامى المردارى'; the record and other works read al-Mardāwī, which I kept. 'حاشية على الاقلاع' is read as al-Iqlāʿ as printed (the text may be a corruption of al-Iqnāʿ). 'المقادسة' read as Jerusalemites (people of the Maqdisī families)."
+ },
+ {
+  "id": "abd-al-baqi-bali",
+  "bio": "ʿAbd al-Bāqī ibn ʿAbd al-Bāqī al-Baʿlī, known as Ibn al-Badr and later as Ibn Faqīh Fuṣṣah, was a Ḥanbalī ḥadīth scholar and Qurʾān reciter of Damascus, whom al-Muḥibbī calls an atharī, a follower of the transmitted reports. The second name comes from Fuṣṣah, a village near Baʿlabakk where one of his forefathers was preacher, and all his ancestors were Ḥanbalīs. He was born at Baʿlabakk on the night before Saturday, 8 Rabīʿ al-Thānī 1005, and learned the Qurʾān from his father before going to Damascus. There he studied fiqh with the Ḥanbalī judge Maḥmūd ibn ʿAbd al-Ḥamīd, a grandson of al-Ḥajjāwī, and with Aḥmad ibn Abī al-Wafā al-Mufliḥī. In 1029 he went to Egypt, where he took fiqh from Manṣūr al-Buhūtī and Marʿī, the readings from ʿAbd al-Raḥmān al-Yamanī and ḥadīth from al-Burhān al-Laqqānī. On his return he read grammar, rhetoric and legal theory with ʿUmar al-Qārī. After the Ḥajj of 1036 he held licences from the scholars of Makkah and had studied with those of al-Madīnah and Jerusalem. His highest chain for ḥadīth went back to Ibn Ḥajar al-ʿAsqalānī.\n\nFrom 1041 he taught in the Umayyad Mosque at dawn and between the two night prayers, first at the Ḥanbalī prayer niche and then at the Shāfiʿī one, and never stopped, winter or summer, not even on the night of an ʿīd or the night he married off his two sons. He read the whole of Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim and al-Shifāʾ with his students, and al-Jāmiʿ al-Ṣaghīr and Tafsīr al-Jalālayn twice each. His students included Ibrāhīm al-Kūrānī, Muḥammad ibn ʿAbd al-Rasūl al-Barzanjī, ʿAbd al-Ḥayy al-ʿUkarī and his son Abū al-Mawāhib. He was also shaykh of the city's Qurʾān readers and left an unfinished commentary on al-Bukhārī. Al-Muḥibbī says his poetry was a scholar's verse, with nothing in it worth quoting.",
+  "death_note": null,
+  "travels": "Damascus; Egypt in 1029; Ḥajj in 1036 with study at Makkah, al-Madīnah and Jerusalem.",
+  "places_suggest": [
+   {
+    "city": "Baʿlabakk",
+    "role": "born",
+    "quote_ar": "وقد ولد هو ببعلبك",
+    "source": "Khulāṣat al-Athar 2/283"
+   },
+   {
+    "city": "Damascus",
+    "role": "taught",
+    "quote_ar": "وتصدر للإقراء بالجامع المذكور في سنة إحدى وأربعين وألف",
+    "source": "Khulāṣat al-Athar 2/283"
+   },
+   {
+    "city": "Cairo",
+    "role": "studied",
+    "quote_ar": "ورحل إلى مصر في سنة تسع وعشرين وألف",
+    "source": "Khulāṣat al-Athar 2/283"
+   },
+   {
+    "city": "Makkah",
+    "role": "travelled",
+    "quote_ar": "وحج في سنة ست وثلاثين وألف وأجازه علماء مكة",
+    "source": "Khulāṣat al-Athar 2/283"
+   },
+   {
+    "city": "Damascus",
+    "role": "buried",
+    "quote_ar": "ودفن بتربة الغربا من مقبرة الفراديس",
+    "source": "Khulāṣat al-Athar 2/283"
+   }
+  ],
+  "sources_used": [
+   "Khulāṣat al-Athar 2/283"
+  ],
+  "checks": "The Arabic calls the Egyptian teachers 'الشيخ منصور والشيخ مرعي البهوتيين', so Marʿī is described there as al-Buhūtī too; I wrote only 'Marʿī' to avoid fixing his identity. Studies with 'ʿUmar al-Qārī' on 'النحو والمعاني والحديث والأصول' follow the source. The source inserts 'جميع ذلك فيه نظر' after the list of books he read; I left that aside. The date of death is read as given in the record (27 Dhū al-Ḥijjah 1071)."
+ },
+ {
+  "id": "abu-al-mawahib",
+  "bio": "Abū al-Mawāhib ibn ʿAbd al-Bāqī al-Baʿlī, the son of the scholar above, was muftī of the Ḥanbalīs of Damascus and shaykh of the city's Qurʾān readers and ḥadīth teachers, whom al-Murādī calls unmatched in his age. He was born in Damascus in Rajab 1044 and grew up in his father's care. He memorised the Qurʾān and read it through to him in the seven readings by way of al-Shāṭibiyyah and in the ten by way of al-Ṭayyibah and al-Durrah. His teachers in Damascus included al-Najm al-Ghazzī, whose lessons on al-Bukhārī he attended for a long time and who gave him a personal licence, and Ismāʿīl al-Nābulusī, the father of ʿAbd al-Ghanī. In 1072 he went to Egypt and studied there with Muḥammad al-Bābilī, ʿAlī al-Shabrāmallisī and al-Zurqānī, among others, and his father died while he was away. On his return he took his father's place teaching in the Umayyad Mosque, at dawn and between the two night prayers, reading the two Ṣaḥīḥs, al-Suyūṭī's two Jāmiʿs, al-Shifāʾ and Riyāḍ al-Ṣāliḥīn with his students. Great numbers learned ḥadīth, the readings, inheritance, fiqh and grammar from him, and ʿAbd al-Qādir al-Taghlibī assisted him for decades.\n\nHis writings are short treatises on Qurʾānic verses and the rules of the readings, and notes on al-Bukhārī that continue his father's unfinished work. In 1108, in a drought, people fasted three days and on the fourth went out to the prayer ground. He led the prayer and preached from a chair set up among them, and holding his beard he wept and prayed, 'My God, do not disgrace these white hairs before Your servants.' A dark cloud rose in the west, and that night rain began that lasted three days. In 1115 he wrote to the governor, Muḥammad Pasha ibn Kurd Bayram, asking him to lift a levy of silk forced on the city's merchants. When the pasha threatened his messenger, he wrote again that the people would not bear injustice and would leave the city, and the pasha withdrew it. Al-Murādī says he feared no one's reproach in God's cause. He lost two sons, ʿAbd al-Jalīl and Muṣṭafā, and bore both patiently.",
+  "death_note": "He died in the afternoon of Wednesday 29 Shawwāl 1126 and was buried in the cemetery of Marj al-Daḥdāḥ.",
+  "travels": "Egypt in 1072, where he studied with a number of scholars; his father died while he was away.",
+  "places_suggest": [
+   {
+    "city": "Damascus",
+    "role": "born",
+    "quote_ar": "ولد بدمشق في رجب سنة أربع وأربعين وألف",
+    "source": "Silk al-Durar 1/67"
+   },
+   {
+    "city": "Cairo",
+    "role": "studied",
+    "quote_ar": "وارتحل إلى مصر في سنة اثنين وسبعين وألف",
+    "source": "Silk al-Durar 1/67"
+   },
+   {
+    "city": "Damascus",
+    "role": "taught",
+    "quote_ar": "وجلس للتدريس مكان والده في محراب الشافعية بين العشائين وبكرة النهار",
+    "source": "Silk al-Durar 1/67"
+   },
+   {
+    "city": "Damascus",
+    "role": "buried",
+    "quote_ar": "ودفن بتربة مرج الدحداح",
+    "source": "Silk al-Durar 1/67"
+   }
+  ],
+  "sources_used": [
+   "Silk al-Durar 1/67",
+   "Silk al-Durar 3/58 (for al-Taghlibī's assistance)"
+  ],
+  "checks": "The source text repeats part of the entry. The governor's name is given as 'محمد باشا ابن كرد بيرم'. The raw text says 'ولد بدمشق ... سنة أربع وأربعين' and the death year in the source reads 'ست وعشرين ومائة وألف', matching the record."
+ },
+ {
+  "id": "taghlibi",
+  "bio": "ʿAbd al-Qādir ibn ʿUmar al-Taghlibī was a Ḥanbalī jurist of Damascus, an expert in the law of inheritance, a devout man whose nisbah shows his attachment to Sufism. He was born in Damascus in 1052 and memorised the Qurʾān as a child. He became a close student of ʿAbd al-Bāqī al-Baʿlī and his son Abū al-Mawāhib, reading many books with both, and from the start of 1073 repeated Abū al-Mawāhib's evening lesson to the students until his teacher died. With Muḥammad al-Balbānī he studied fiqh, inheritance and arithmetic, and received a licence for his transmissions. In 1094, on one of his pilgrimages, he met Ibrāhīm al-Kūrānī of al-Madīnah, who also licensed him.\n\nHe earned his living by binding books and from a property at Dūmā, and God blessed his income so that he performed the Ḥajj four times. He taught in the Umayyad Mosque at dawn and, after Abū al-Mawāhib's death, between the two night prayers, and countless students learned from him. He kept away from rulers. Once, obliged to give testimony before the judge of Damascus, he took the cup of coffee he was offered, held it near his mouth and handed it back without drinking. The judge, who had been watching, asked how he earned his living. He answered that he bound books and had made the Ḥajj four times, and when the judge asked how that was possible he said that God created Adam alone and blessed his descendants until they filled the world, and so blesses a small lawful income until it is large. The judge accepted this and praised him. He wrote a commentary on Dalīl al-Ṭālib, a Ḥanbalī handbook, and died on the night before Tuesday, 18 Rabīʿ al-Ākhir 1135.",
+  "death_note": null,
+  "travels": "Four pilgrimages, including one in 1094 when he met Ibrāhīm al-Kūrānī.",
+  "places_suggest": [
+   {
+    "city": "Damascus",
+    "role": "born",
+    "quote_ar": "ولد في دمشق سنة اثنين وخمسين وألف",
+    "source": "Silk al-Durar 3/58"
+   },
+   {
+    "city": "Damascus",
+    "role": "taught",
+    "quote_ar": "وكان يلازم الدرس لأقراء العلوم بالجامع الأموي بكرة النهار",
+    "source": "Silk al-Durar 3/58"
+   },
+   {
+    "city": "Damascus",
+    "role": "buried",
+    "quote_ar": "ودفن تحت رجلي والده بمقبرة مرج الدحداح",
+    "source": "Silk al-Durar 3/58"
+   }
+  ],
+  "sources_used": [
+   "Silk al-Durar 3/58"
+  ],
+  "checks": "The source says he 'wrote talismans for the sick' (ويكتب التمائم للمرضى) and that people sought blessing from him; I left it out. 'الصوفي' in his nisbah is read as Sufi. The source lists many more teachers whom I did not name. Date of death follows the record."
+ },
+ {
+  "id": "hayat-sindi",
+  "bio": "Muḥammad Ḥayāt ibn Ibrāhīm al-Sindī was a Ḥanafī ḥadīth scholar of Sindhī origin who made his life in al-Madīnah, and al-Murādī calls him the standard-bearer of the Sunnah in the city of the Prophet ﷺ. He was born in one of the villages of Sind and began his studies there. He then moved to the chief town of the region, where he read with Muḥammad Muʿīn ibn Muḥammad Amīn, before emigrating to the Two Holy Cities and settling in al-Madīnah. There he attached himself to Abū al-Ḥasan ibn ʿAbd al-Hādī al-Sindī and, when that teacher died, took his place and taught for twenty-four years. He also held licences from ʿAbd Allāh ibn Sālim al-Baṣrī, Muḥammad Abū al-Ṭāhir al-Kūrānī and Abū al-Asrār Ḥasan al-ʿAjīmī. Muḥammad ibn ʿAbd al-Wahhāb was among those who studied with him in al-Madīnah.\n\nAl-Murādī describes him as scrupulous and detached from worldly things, who kept to himself except when he was teaching and never missed the congregational prayer in the first row of the Prophet's Mosque. He wrote a great deal, including a commentary in two volumes on al-Mundhirī's al-Targhīb wa-al-Tarhīb, a very short commentary on al-Nawawī's Forty Ḥadīth, an abridgement of al-Zawājir, and commentaries on the Ḥikam of Ibn ʿAṭāʾ Allāh and on the Ḥikam of al-Ḥaddād, together with other short treatises that al-Murādī praises for their fine verification. He died on the night before the last Wednesday of Ṣafar 1163, the 26th, and was buried in al-Baqīʿ.",
+  "death_note": null,
+  "travels": "Emigrated from Sind to Makkah and al-Madīnah, where he settled.",
+  "places_suggest": [
+   {
+    "city": "al-Madīnah",
+    "role": "lived",
+    "quote_ar": "ثم هاجر إلى الحرمين الشريفين وتوطن المدينة المنورة",
+    "source": "Silk al-Durar 4/34"
+   },
+   {
+    "city": "al-Madīnah",
+    "role": "taught",
+    "quote_ar": "وجلس مجلسه بعد وفاته أربعا وعشرين سنة",
+    "source": "Silk al-Durar 4/34"
+   },
+   {
+    "city": "al-Madīnah",
+    "role": "buried",
+    "quote_ar": "ودفن بالبقيع",
+    "source": "Silk al-Durar 4/34"
+   }
+  ],
+  "sources_used": [
+   "Silk al-Durar 4/34",
+   "al-Durar al-Saniyyah 16 (the entry on Muḥammad ibn ʿAbd al-Wahhāb) for his student"
+  ],
+  "checks": "The source calls him al-Ḥanafī, which the existing bio omitted. It names the town of study as 'تستر قاعدة بلاد السند', which looks like a copyist's error (the existing record has Tattah); I did not name it. The commentary on 'الحكم الحدادية' is as printed."
+ },
+ {
+  "id": "sanani",
+  "bio": "Muḥammad ibn Ismāʿīl al-Ṣanʿānī, known as al-Amīr, was the leading scholar of Ṣanʿāʾ in the eighteenth century, a sayyid descended from al-Ḥasan ibn ʿAlī, whom al-Shawkānī calls an independent mujtahid. He was born at Kaḥlān on the night before Friday, in the middle of Jumādā al-Ākhirah 1099, and in 1107 moved with his father to Ṣanʿāʾ, where he studied with Zayd ibn Muḥammad ibn al-Ḥasan, Ṣalāḥ ibn al-Ḥusayn al-Akhfash, ʿAbd Allāh ibn ʿAlī al-Wazīr and the judge ʿAlī ibn Muḥammad al-ʿAnsī, among others. He travelled to Makkah and read ḥadīth with the leading scholars there and in al-Madīnah. He surpassed his peers and became the unrivalled head of learning in Ṣanʿāʾ. He practised ijtihād openly, acted on the evidence, shunned taqlīd and rejected legal opinions that had no proof behind them, and for this his contemporaries gave him repeated trouble.\n\nUnder the imams al-Mutawakkil al-Qāsim, his son al-Manṣūr al-Ḥusayn and his grandson al-Mahdī al-ʿAbbās, crowds more than once gathered to kill him. Al-Manṣūr made him preacher of the great mosque. Under al-Mahdī, after he omitted the names of the imams customarily mentioned in the sermon one Friday, members of the ruling family stirred up the crowd to kill him on the pulpit the following week. Al-Mahdī imprisoned some of them and him for about two months and gave the pulpit to another, but he went on teaching, giving fatwas and writing. The common people accused him of hostility to the Prophet's family because he read the canonical ḥadīth books and acted on them, and the tribesmen of Jabal Barṭ marched against the imam until he raised their stipends. Many people nonetheless followed him, among them al-Mahdī's vizier Aḥmad ibn ʿAlī al-Nahmī. His works include Subul al-Salām, abridged from al-Badr al-Tamām of al-Maghribī, Minḥat al-Ghaffār, a gloss on al-Jalāl's Ḍawʾ al-Nahār, and a four-volume commentary on al-Suyūṭī's al-Jāmiʿ al-Ṣaghīr, written before he saw al-Munāwī's. Al-Shawkānī counts him among the imams who renewed the landmarks of the religion. He died in 1182.",
+  "death_note": null,
+  "travels": "Moved with his father from Kaḥlān to Ṣanʿāʾ in 1107; later travelled to Makkah to read ḥadīth.",
+  "places_suggest": [
+   {
+    "city": "Kaḥlān",
+    "role": "born",
+    "quote_ar": "ولد ليلة الجمعة نصف جمادى الآخرة سنة 1099 تسع وتسعين وألف بكحلان",
+    "source": "al-Badr al-Ṭāliʿ 2/133"
+   },
+   {
+    "city": "Ṣanʿāʾ",
+    "role": "studied",
+    "quote_ar": "ثم انتقل مع والده إلى مدينة صنعاء سنة 1107 وأخذ عن علمائها",
+    "source": "al-Badr al-Ṭāliʿ 2/133"
+   },
+   {
+    "city": "Makkah",
+    "role": "travelled",
+    "quote_ar": "ورحل إلى مكة وقرأ الحديث على أكابر علمائها وعلماء المدينة",
+    "source": "al-Badr al-Ṭāliʿ 2/133"
+   },
+   {
+    "city": "Ṣanʿāʾ",
+    "role": "taught",
+    "quote_ar": "وتفرد برئاسة العلم في صنعاء",
+    "source": "al-Badr al-Ṭāliʿ 2/133"
+   }
+  ],
+  "sources_used": [
+   "al-Badr al-Ṭāliʿ 2/133"
+  ],
+  "checks": "The text supplied breaks off after 'وتوفي رحمه الله سنة 1182 اث...', so the month and day are not available; the record's year 1182 is kept. The imams' relations (son and grandson) follow the Arabic 'ولده'. Al-Shawkānī's entry also names works I left out (al-ʿUddah, al-Tawḍīḥ, commentary on al-Kāfil) and the poems collected by his son ʿAbd Allāh."
+ },
+ {
+  "id": "miaw",
+  "bio": "Muḥammad ibn ʿAbd al-Wahhāb al-Tamīmī, Abū ʿAlī, was the Ḥanbalī scholar of Najd whose call to tawḥīd and the Sunnah, and against the veneration of graves, trees and saints, transformed central Arabia. The biography in al-Durar al-Saniyyah calls him the reviver of the Islamic call. He was born in al-ʿUyaynah in 1115 and had learned the Qurʾān by heart before he was ten. After he reached puberty his father put him forward to lead the prayer. He made the Ḥajj and stayed two months in al-Madīnah, then returned home to study Ḥanbalī fiqh before travelling again, several times to al-Baṣrah and the Ḥijāz, and to al-Aḥsāʾ. In al-Madīnah he studied with Muḥammad Ḥayāt al-Sindī and Ismāʿīl al-ʿAjlūnī, and he received a licence in ḥadīth from ʿAbd Allāh ibn Ibrāhīm al-Najdī. He stayed long in al-Baṣrah, reading ḥadīth, fiqh and Arabic, and began calling people to tawḥīd there. Back in Najd he joined his father at Ḥuraymilāʾ and then moved to al-ʿUyaynah, where the emir ʿUthmān ibn Muʿammar supported him and the domes over the graves at al-Jubaylah were pulled down. When the chief of Banū Khālid wrote to ʿUthmān ordering that he be killed or expelled, he was sent away and went to al-Dirʿiyyah, where Muḥammad ibn Saʿūd welcomed him, promised him protection and asked him never to leave.\n\nIn al-Dirʿiyyah he taught daily in tawḥīd, tafsīr and fiqh, and students came from every quarter. His students included his sons Ḥusayn, ʿAbd Allāh, ʿAlī and ʿAbd al-ʿAzīz, his grandson ʿAbd al-Raḥmān ibn Ḥasan and Ḥamad ibn Nāṣir ibn Muʿammar, and the others the source names each went on to serve as a judge. The biography says he and Ibn Saʿūd called to jihād, and that he equipped expeditions and corresponded with the towns until the people of Najd submitted. His books include Kitāb al-Tawḥīd, Kashf al-Shubuhāt, Uṣūl al-Īmān, Faḍāʾil al-Islām, two works on the Prophet's life and abridgements of al-Inṣāf with the Sharḥ al-Kabīr and of Fatḥ al-Bārī. In fiqh he followed the Ḥanbalī school but took the evidence, and the compiler says no opinion of his departs from all four schools. He rose at night to pray, taught by day, and gave away the money that passed through his hands from the public treasury. He died in al-Dirʿiyyah on the last day of Shawwāl 1206.",
+  "death_note": "He died in al-Dirʿiyyah on Monday, the last day of Shawwāl 1206. People pressed around his bier, the funeral prayer was said in al-Dirʿiyyah, and young and old followed the funeral. Several scholars, among them al-Shawkānī, wrote elegies for him.",
+  "travels": "Ḥajj and two months in al-Madīnah; al-Baṣrah and the Ḥijāz several times; al-Aḥsāʾ; he intended to go to Syria but was prevented.",
+  "places_suggest": [
+   {
+    "city": "al-ʿUyaynah",
+    "role": "born",
+    "quote_ar": "ولد رحمه الله تعالى، سنة ١١١٥ من الهجرة، في بلد العيينة من أرض نجد",
+    "source": "al-Durar al-Saniyyah 16/315"
+   },
+   {
+    "city": "al-Madīnah",
+    "role": "studied",
+    "quote_ar": "وفي المدينة عن الشيخ العالم محمد حياة السندي المدني",
+    "source": "al-Durar al-Saniyyah 16/315"
+   },
+   {
+    "city": "al-Baṣrah",
+    "role": "studied",
+    "quote_ar": "وقد سمع رحمه الله تعالى الحديث والفقه، من جماعة بالبصرة كثيرين، وطالت إقامته بها",
+    "source": "al-Durar al-Saniyyah 16/315"
+   },
+   {
+    "city": "al-Aḥsāʾ",
+    "role": "studied",
+    "quote_ar": "وأتى الأحساء وهي إذ ذاك آهلة بالمشائخ والعلماء",
+    "source": "al-Durar al-Saniyyah 16/315"
+   },
+   {
+    "city": "Ḥuraymilāʾ",
+    "role": "lived",
+    "quote_ar": "ووجد والده قد ارتحل إلى بلدة حريملاء، فاستقر معه فيها",
+    "source": "al-Durar al-Saniyyah 16/315"
+   },
+   {
+    "city": "al-Dirʿiyyah",
+    "role": "died",
+    "quote_ar": "وصلوا عليه في بلده الدرعية",
+    "source": "al-Durar al-Saniyyah 16/315"
+   }
+  ],
+  "sources_used": [
+   "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah 16/315 (the biography of the imam of the call), read in /sources/ent_miaw.txt"
+  ],
+  "checks": "The source prints the death year as '١٢٠٦?'; the record's 1206 is kept. The compiler's sentence on his legal opinions is 'لا يوجد له قول مخالف لما ذهب إليه الأئمة الأربعة'. I did not use the long panegyric verses. 'ʿAbd Allāh ibn Ibrāhīm al-Najdī' (Ibn Sayf) is as printed. 'Abū ʿAlī' is the kunyah in the source."
+ },
+ {
+  "id": "husayn-miaw",
+  "bio": "Ḥusayn ibn Muḥammad ibn ʿAbd al-Wahhāb was a son of the reformer of Najd, and succeeded him as judge of al-Dirʿiyyah. He studied with his father and was strong in legal theory, the details of fiqh and Qurʾānic commentary. The compiler of al-Durar al-Saniyyah says people benefited from his knowledge and that his classes were full of jurists and ḥadīth scholars. After his father's death he served as judge of al-Dirʿiyyah, led the Friday prayer in the great mosque of al-Ṭurayf, which stands below the palace of Āl Saʿūd in the western quarters, and was also imam of the mosque of al-Bujayrī. He gave fatwas, and the source describes him as humble with scholars and common people alike, patient and dignified.\n\nHis students included his sons ʿAlī and Ḥusayn and the latter's son ʿAbd al-Raḥmān, Sulaymān ibn ʿAbd Allāh, ʿAbd al-Raḥmān ibn Ḥasan and his son, ʿAbd al-ʿAzīz ibn Ḥamad ibn Nāṣir, Aḥmad al-Wuhaybī and Saʿīd ibn Ḥajjī, among them a number of judges. The scholar Muḥammad ibn Aḥmad al-Ḥafẓī praised him in verse together with his brothers ʿAbd Allāh and Ibrāhīm. He died in al-Dirʿiyyah in Rabīʿ al-Ākhir 1224, and his study circles and the people at large wept for him. Some of his contemporaries wrote elegies.",
+  "death_note": null,
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "al-Dirʿiyyah",
+    "role": "judge",
+    "quote_ar": "وكان هو القاضي في بلد الدرعية بعد والده",
+    "source": "al-Durar al-Saniyyah 16/380"
+   },
+   {
+    "city": "al-Dirʿiyyah",
+    "role": "taught",
+    "quote_ar": "وله مجالس في التدريس، أخذ عنه العلم جماعة من العلماء",
+    "source": "al-Durar al-Saniyyah 16/380"
+   },
+   {
+    "city": "al-Dirʿiyyah",
+    "role": "died",
+    "quote_ar": "في ربيع الآخر، في بلد الدرعية",
+    "source": "al-Durar al-Saniyyah 16/380"
+   }
+  ],
+  "sources_used": [
+   "al-Durar al-Saniyyah 16/380 (/sources/ent_husayn-miaw.txt)"
+  ],
+  "checks": "The source prints the death year as '١٢٢٤?', so it is not certain; the record's 1224 is kept. In the student list 'الشيخ حسين وابنه عبد الرحمن' is read as a son Ḥusayn and his son ʿAbd al-Raḥmān, and 'عبد الرحمن بن حسن وابنه' as another pair. Al-Ḥafẓī is given only as 'الشيخ محمد بن أحمد الحفظي'."
+ },
+ {
+  "id": "hamad-ibn-muammar",
+  "bio": "Ḥamad ibn Nāṣir ibn ʿUthmān ibn Muʿammar was a jurist and ḥadīth scholar of Najd and one of the leading students of Muḥammad ibn ʿAbd al-Wahhāb. The compiler of al-Durar al-Saniyyah calls him a mujtahid and a ḥāfiẓ, with a firm grasp of legal rulings, and describes him as a man of dignity, intelligence and good character. He took his knowledge from Muḥammad ibn ʿAbd al-Wahhāb and his brother Sulaymān, and learned Arabic from Ḥusayn ibn Ghannām. He was strong in legal theory, in fiqh, in ḥadīth and in the Arabic language, and his study circles were full of jurists. Among those who studied with him were his son ʿAbd al-ʿAzīz, ʿAbd al-Raḥmān ibn Ḥasan, ʿAbd Allāh Abā Buṭayn, Sulaymān ibn ʿAbd Allāh and ʿAlī ibn al-Ḥasan al-Yamānī.\n\nHis letters and answers to questions would fill a volume, and the compiler placed them in the relevant parts of the book. He served as judge at al-Dirʿiyyah and elsewhere, and Imam Saʿūd later sent him to Makkah as judge and teacher. He stayed there for some time and died there in the last ten days of Dhū al-Ḥijjah 1225. The funeral prayer was said beneath the Kaʿbah, and he was then carried out to al-Bayāḍiyyah, where Imam Saʿūd and a large number of Muslims prayed over him again. He was buried in Makkah.",
+  "death_note": "He died at Makkah in the last ten days of Dhū al-Ḥijjah 1225. The Muslims prayed over him beneath the Kaʿbah, and he was taken out to al-Bayāḍiyyah, where Imam Saʿūd and many others prayed over him. He was buried in Makkah.",
+  "travels": "Sent by Imam Saʿūd to Makkah as judge and teacher.",
+  "places_suggest": [
+   {
+    "city": "al-Dirʿiyyah",
+    "role": "judge",
+    "quote_ar": "وكان قاضيا في الدرعية وغيرها",
+    "source": "al-Durar al-Saniyyah 16/382"
+   },
+   {
+    "city": "Makkah",
+    "role": "judge",
+    "quote_ar": "وأرسله الإمام سعود قاضيا ومعلما في مكة المكرمة",
+    "source": "al-Durar al-Saniyyah 16/382"
+   },
+   {
+    "city": "Makkah",
+    "role": "died",
+    "quote_ar": "وتوفي فيها رحمه الله تعالى",
+    "source": "al-Durar al-Saniyyah 16/382"
+   },
+   {
+    "city": "Makkah",
+    "role": "buried",
+    "quote_ar": "ودفن بمكة",
+    "source": "al-Durar al-Saniyyah 16/382"
+   }
+  ],
+  "sources_used": [
+   "al-Durar al-Saniyyah 16/382 (/sources/ent_hamad-ibn-muammar.txt)"
+  ],
+  "checks": "The source prints the year as '١٢٢٥?', so it is not certain; the record's 1225 is kept. The nasab 'ibn ʿUthmān ibn Muʿammar' is not tied by the source to the emir ʿUthmān ibn Muʿammar of al-ʿUyaynah, so I make no claim of kinship. 'Abā Buṭayn' is the form printed."
+ }
+]

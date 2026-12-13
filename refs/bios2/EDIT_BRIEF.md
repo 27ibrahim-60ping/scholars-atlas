@@ -1,0 +1,13 @@
+# Final editing pass on the atlas biographies
+
+The bios in /home/claude/scholars-atlas/scholars.json (field `bio`, two paragraphs split by "\n\n"; field `death.note`) were drafted from the Arabic sources by several writers. The owner, a British Muslim reader of Arabic, is strict: the English must read as natural, dignified prose written by one careful author, and every fact must stay exactly as it is. Read /home/claude/scholars-atlas/refs/bios2/BRIEF.md (style and language rules) first.
+
+Your ids: /home/claude/scholars-atlas/refs/bios2/edit_batches.json, key given in your prompt. Do NOT edit scholars.json. Write /home/claude/scholars-atlas/refs/bios2/edit_<KEY>.json: a JSON list of {"id", "bio", "death_note"} for EVERY id in your batch (copy unchanged text if no change is needed). Save after every 5 scholars; validate with python3 -m json.tool.
+
+For each scholar:
+1. Language. Rewrite any awkward, literal or stilted sentence; break up long chains joined by semicolons; vary sentence openings ("His students included" etc. should not recur in every bio); cut filler; keep transliteration conventions (ʿ ʾ, macrons, al-, AH years bare). Never "client"; avoid repeated "heard/narrated". Make sure the first sentence names him and says plainly who he was. Do not open with "Al-Dhahabī calls him ...".
+2. Facts. Do not add, drop or alter any fact, name, date, number or attribution, and keep every hedge ("it is said", "according to"). If something looks wrong, leave it and add a line to /home/claude/scholars-atlas/refs/bios2/edit_flags_<KEY>.txt. Exception: remove in-text mentions of websites (e.g. "according to the Tarajm page", "Midad says") — say "one biography says" / "another account gives" instead; the sources are cited elsewhere.
+3. Death. The death note is shown in italics directly under the scholar's name, above the bio. So the bio must NOT repeat the death date: if the bio ends (or contains) a sentence giving the date/age/place of death or funeral, move every detail of it into death_note (merging with the existing note without repeating anything, with any disagreements between reports), and remove it from the bio. The death_note should be one to three clean sentences, beginning "He died ..." (or "Death date not recorded" style if unknown). Living scholars: keep their note as is.
+4. Length. Bio at most ~2,300 characters (the very greatest imams — Mālik, al-Shāfiʿī, Aḥmad, al-Bukhārī, Muslim, Ibn Taymiyyah, Ibn al-Qayyim, al-Dhahabī, Ibn Kathīr, Ibn ʿAbd al-Wahhāb, Ibn Bāz, al-Albānī, Ibn ʿUthaymīn — up to ~2,600). Trim by cutting the least important detail or a long list of names, never by cramming.
+5. ibn-baz and shabi were approved by the owner: only light touches.
+Reply with a 3-line summary when done.

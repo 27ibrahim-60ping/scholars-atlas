@@ -1,0 +1,198 @@
+[
+ {
+  "id": "zaylai",
+  "translit": "Jamāl al-Dīn ʿAbd Allāh ibn Yūsuf al-Zaylaʿī",
+  "arabic": "جمال الدين أبو محمد عبد الله بن يوسف بن محمد بن أيوب بن موسى الحنفي الزيلعي",
+  "kunyah": "Abū Muḥammad",
+  "laqab": "Jamāl al-Dīn",
+  "period": "middle",
+  "birth": null,
+  "death": {
+   "ah": 762,
+   "ce": "1360",
+   "note": "Died in Cairo in Muḥarram 762 (Ibn Fahd gives the 11th of the month); his birth date is blank in the manuscript of Ibn Fahd's Laḥẓ al-Alḥāẓ."
+  },
+  "places": [
+   {
+    "city": "Zaylaʿ",
+    "city_ar": "زيلع",
+    "lat": 11.35,
+    "lon": 43.47,
+    "role": "born",
+    "quote_ar": "أصله من الزيلع (في الصومال)",
+    "source": "al-Zirikli, al-Aʿlām 4/147 (via midad.com/scholar/42893); the nisbah is explained as a town on the Abyssinian coast in the muḥaqqiq's introduction to Naṣb al-Rāyah (shamela.ws/book/11428/6), citing al-Suyūṭī, al-Lubāb. Origin only: no source read states where he was born."
+   },
+   {
+    "city": "Alexandria",
+    "city_ar": "الإسكندرية",
+    "lat": 31.2001,
+    "lon": 29.9187,
+    "role": "studied",
+    "quote_ar": "سمع على ... من أصحاب النجيب الحراني ومن بعدهم (شهاب الدين التجيبي مسند الإسكندرية، تقي الدين اللخمي الإسكندري، تاج الدين البلبيسي الكرمي الإسكندري، جمال الدين البوري الإسكندري)",
+    "source": "Introduction to Naṣb al-Rāyah (shamela.ws/book/11428/6); Ibn Fahd, Laḥẓ al-Alḥāẓ p.88 (shamela.ws/book/7313/41), which says he heard in Alexandria and Cairo (read in summary only)"
+   },
+   {
+    "city": "Cairo",
+    "city_ar": "القاهرة",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "role": "died",
+    "quote_ar": "ووفاته في القاهرة",
+    "source": "al-Zirikli, al-Aʿlām 4/147 (via midad.com/scholar/42893 and tarajm.com/people/17979); Ṭabaqāt al-Ḥuffāẓ and al-Badr al-Ṭāliʿ give Muḥarram 762 (via tarajm.com)"
+   }
+  ],
+  "bio": "Jamāl al-Dīn ʿAbd Allāh ibn Yūsuf al-Zaylaʿī, Abū Muḥammad, was a Ḥanafī jurist and ḥadīth scholar of Cairo in the eighth century, best known for Naṣb al-Rāyah, his sourcing of the ḥadīths of al-Hidāyah. His family came from Zaylaʿ on the Abyssinian coast, and nothing is recorded of his birth, which Ibn Fahd's manuscript leaves blank. He took his fiqh from Fakhr al-Dīn al-Zaylaʿī, the author of Tabyīn al-Ḥaqāʾiq, a commentary on Kanz al-Daqāʾiq, and, according to al-Shawkānī, also from the qāḍī ʿAlāʾ al-Dīn ibn al-Turkumānī. For ḥadīth he went to the last pupils of al-Najīb al-Ḥarrānī and to the generation after them, in Alexandria as well as Cairo, among them the Alexandrian musnid Shihāb al-Dīn al-Tujībī and the Shāfiʿī shaykh Shams al-Dīn ibn ʿAdlān.\n\nIbn Fahd says he studied fiqh and excelled in it, kept up his reading and teaching, and went on to sift ḥadīth, source it, compile and write. His chief work, Naṣb al-Rāyah li-Aḥādīth al-Hidāyah, traces every ḥadīth cited in al-Marghīnānī's Hidāyah to its sources and judges its standing. He wrote a similar takhrīj for the ḥadīths of al-Zamakhsharī's al-Kashshāf. Later scholars built on these books: Ibn Ḥajar made an abridgement of Naṣb al-Rāyah, Qāsim ibn Quṭlūbughā wrote a supplement to it, Munyat al-Almaʿī, and, according to Ibn Ḥajar's Durar, al-Zarkashī drew on his takhrīj of al-Hidāyah for his own work on al-Rāfiʿī. He is said to have worked through ḥadīth together with Zayn al-Dīn al-ʿIrāqī. He died in Cairo in Muḥarram 762.",
+  "source": {
+   "work": "Laḥẓ al-Alḥāẓ bi-Dhayl Ṭabaqāt al-Ḥuffāẓ",
+   "work_ar": "لحظ الألحاظ بذيل طبقات الحفاظ",
+   "author": "Taqī al-Dīn ibn Fahd al-Makkī",
+   "volume": null,
+   "page": 88,
+   "citation": "Ibn Fahd, Laḥẓ al-Alḥāẓ, p. 88 (Shamela, book 7313)",
+   "url": "https://shamela.ws/book/7313/41"
+  },
+  "evidence_ar": "عبد الله بن يوسف بن محمد بن أيوب بن موسى الحنفي الفقيه الإمام الحافظ جمال الدين ... توفي في المحرم سنة اثنتين وستين وسبعمائة",
+  "links": [],
+  "sources_used": [
+   "https://shamela.ws/book/7313/41 (Ibn Fahd, Laḥẓ al-Alḥāẓ p.88; read via summarising fetch, only the opening words verbatim)",
+   "https://shamela.ws/book/11428/6 (muḥaqqiq's introduction to Naṣb al-Rāyah: name, nisbah, teachers, Ibn Fahd's praise)",
+   "https://tarajm.com/people/17979 and https://www.taraajem.com/index.php/persons/6465/ (blocks from al-Durar al-Kāminah 2-3, al-Badr al-Ṭāliʿ 1/402, Ṭabaqāt al-Ḥuffāẓ 1/535, al-Ṭabaqāt al-Sunniyyah 4/252, al-Aʿlām 4/147, read via summarising fetch)",
+   "https://islamonline.net (article Jamāl al-Dīn al-Zaylaʿī ṣāḥib Naṣb al-Rāyah)",
+   "https://www.alukah.net/culture/0/98569/",
+   "https://midad.com/scholar/42893"
+  ],
+  "checks": "(1) Ibn Ḥajar's Durar entry itself could not be read verbatim: shamela.ws, ketabonline, islamweb, archive.org and wikisource are blocked in this session (HTTP 403) and the OpenITI file could not be located; Durar content is taken from tarajm.com/taraajem.com excerpts only, with no page numbers beyond the 3/95 given by alukah. The Ṭabaqāt al-Ḥuffāẓ line printed there reads 'اثنتين وسبعمائة' (702) and Suyūṭī's Dhayl p.240 also, a plain scribal slip against 762 given by Ibn Fahd, Durar, al-Badr and al-Zirikli; 762 kept. (2) /home/claude/refs/shadharat.md has no entry for him (the only الزيلعي hit is an unrelated person). Ibn Quṭlūbughā's Tāj al-Tarājim could not be reached. (3) No teacher-student link proposed: islamonline.net says he also took from al-Mizzī, al-Dhahabī and Ibn ʿAqīl, but no primary source read states it (tarajm.com blocks do not mention al-Mizzī or al-Dhahabī), so it is left out. (4) 'Fakhr al-Dīn al-Zaylaʿī' (ʿUthmān ibn ʿAlī, d. 743) is a different man, the author of Tabyīn al-Ḥaqāʾiq; Zaylaʿ origin is not a birthplace. (5) Whole-page fetches were summaries, so quote_ar fields in places are from those summaries; re-verify against print before publishing. (6) Death 11th Muḥarram is Ibn Fahd's, read in summary."
+ },
+ {
+  "id": "faqihi",
+  "translit": "ʿAlī ibn Muḥammad ibn Nāṣir al-Faqīhī",
+  "arabic": "علي بن محمد بن ناصر آل حامض الفقيهي",
+  "kunyah": null,
+  "laqab": null,
+  "period": "later",
+  "birth": {
+   "ah": 1354,
+   "ce": 1935,
+   "place": "al-Manjārah, Aḥad al-Musāriḥah, Jazan"
+  },
+  "death": {
+   "ah": 1446,
+   "ce": "20 August 2024",
+   "note": "Died on Tuesday 16 Ṣafar 1446 aged about 91; prayed over at Fajr on Wednesday in the Prophet's Mosque and buried in al-Baqīʿ. Not living."
+  },
+  "places": [
+   {
+    "city": "al-Manjārah (Jazan)",
+    "city_ar": "المنجارة",
+    "lat": 16.72,
+    "lon": 42.95,
+    "role": "born",
+    "quote_ar": "ولد في قرية المنجارة من قرى منطقة جازان عام 1354هـ",
+    "source": "https://mosannefat.net/authors/1166 ; https://salafcenter.org/9133/ (coordinates approximate: Aḥad al-Musāriḥah area)"
+   },
+   {
+    "city": "Samtah",
+    "city_ar": "صامطة",
+    "lat": 16.5961,
+    "lon": 42.9442,
+    "role": "studied",
+    "quote_ar": "التحق بالمعهد العلمي بصامطة وأنهى الثانوية 1380هـ (summary of salafcenter.org/9133/)",
+    "source": "https://salafcenter.org/9133/ (read in summary; verify wording)"
+   },
+   {
+    "city": "al-Madīnah",
+    "city_ar": "المدينة المنورة",
+    "lat": 24.4686,
+    "lon": 39.6142,
+    "role": "taught",
+    "quote_ar": "المدرس بالمسجد النبوي الشريف والجامعة الإسلامية",
+    "source": "https://howiyapress.com (obituary of 20 Aug 2024); https://salafcenter.org/9133/"
+   },
+   {
+    "city": "Makkah",
+    "city_ar": "مكة المكرمة",
+    "lat": 21.4225,
+    "lon": 39.8262,
+    "role": "studied",
+    "quote_ar": "حصل على شهادة الدكتوراه متخصصاً في الشريعة – قسم العقيدة، من جامعة الملك عبد العزيز فرع مكة (1399هـ)",
+    "source": "https://mosannefat.net/authors/1166"
+   },
+   {
+    "city": "al-Madīnah",
+    "city_ar": "المدينة المنورة",
+    "lat": 24.4686,
+    "lon": 39.6142,
+    "role": "died",
+    "quote_ar": "وصلي عليه فجر الأربعاء بالمسجد النبوي",
+    "source": "https://salafcenter.org/9133/"
+   },
+   {
+    "city": "al-Madīnah (al-Baqīʿ)",
+    "city_ar": "البقيع",
+    "lat": 24.4673,
+    "lon": 39.6141,
+    "role": "buried",
+    "quote_ar": "ودفن بالبقيع عن عمر يناهز 91 سنة",
+    "source": "https://salafcenter.org/9133/"
+   }
+  ],
+  "bio": "ʿAlī ibn Muḥammad ibn Nāṣir al-Faqīhī was a Saudi scholar of creed who taught at the Islamic University of al-Madīnah and in the Prophet's Mosque, and who edited a good part of the early Sunnī literature on belief, above all Ibn Mandah's Kitāb al-Īmān and Kitāb al-Tawḥīd. He was born in 1354 in the village of al-Manjārah in the Jazan region. His first teacher was ʿAbd Allāh al-Qarʿāwī, who taught him the Qurʾān and tajwīd and the basic creed texts, and he was later connected with the institutes of al-Qarʿāwī's school in the south, whose director was Ḥāfiẓ al-Ḥakamī, named among his teachers. He finished secondary school at the Samtah institute in 1380 and graduated first in his year from the Islamic University of al-Madīnah in 1385. There he studied with the great scholars of the city: ḥadīth with al-Albānī for three years, fiqh with ʿAbd al-Muḥsin al-ʿAbbād, and he also counted Ibn Bāz, Muḥammad al-Amīn al-Shinqīṭī and Ḥammād al-Anṣārī among his teachers.\n\nHe took his master's at Umm al-Qurā in 1395, with a thesis on the Qurʾānic method of calling to faith, published as Manhaj al-Qurʾān fī al-Daʿwah ilā al-Īmān, and his doctorate there in 1399 in the department of creed, with an edition of Ibn Mandah's al-Īmān. He joined the staff of the Islamic University, where he served as dean of library affairs, secretary-general and head of the council for da'wah affairs, advised the King Fahd Complex for the Printing of the Qurʾān, and taught in the Prophet's Mosque for about thirty years. Besides Ibn Mandah's books, he edited works of al-Dāraquṭnī, Abū Nuʿaym, al-Kinānī, al-Harawī and the first volume of Ibn al-Qayyim's al-Ṣawāʿiq al-Mursalah, and he wrote al-Bidʿah: Ḍawābiṭuhā wa-Āthāruhā al-Sayyiʾ and al-Radd al-Qawīm al-Bāligh, against a book of Aḥmad al-Khalīlī. Among his students were Abū Bakr al-Shihal and ʿĀrif ibn ʿAwaḍ al-Rakābī. He died in al-Madīnah on 16 Ṣafar 1446, aged about 91.",
+  "source": {
+   "work": "Tarjamat al-Shaykh Dr. ʿAlī Nāṣir Faqīhī (Markaz Salaf)",
+   "work_ar": "ترجمة الشيخ د. علي ناصر فقيهي",
+   "author": "Markaz Salaf lil-Buḥūth wa-al-Dirāsāt",
+   "volume": null,
+   "page": null,
+   "citation": "Markaz Salaf, biography of al-Shaykh Dr ʿAlī Nāṣir Faqīhī",
+   "url": "https://salafcenter.org/9133/"
+  },
+  "evidence_ar": "وتوفي في ١٦ صفر ١٤٤٦ هـ (shamela.ws/author/2113); وصلي عليه فجر الأربعاء بالمسجد النبوي ودفن بالبقيع عن عمر يناهز 91 سنة (salafcenter.org/9133)",
+  "links": [
+   {
+    "teacher_id": "albani",
+    "student_id": "faqihi",
+    "quote_ar": "وقد درس عليه ثلاث سنوات الحديث",
+    "source": "https://salafcenter.org/9133/ (the page names al-Albānī; clause read in summarising fetch)"
+   },
+   {
+    "teacher_id": "abbad",
+    "student_id": "faqihi",
+    "quote_ar": "درس عليه مادة الفقه",
+    "source": "https://salafcenter.org/9133/ (names ʿAbd al-Muḥsin al-ʿAbbād)"
+   },
+   {
+    "teacher_id": "ibn-baz",
+    "student_id": "faqihi",
+    "quote_ar": "الشيخ العلامة عبد العزيز بن باز رحمه الله (listed under أبرز شيوخه)",
+    "source": "https://salafcenter.org/9133/"
+   },
+   {
+    "teacher_id": "shinqiti",
+    "student_id": "faqihi",
+    "quote_ar": "الشيخ المفسر محمد الأمين الشنقيطي رحمه الله (listed among his shuyūkh)",
+    "source": "https://salafcenter.org/9133/"
+   },
+   {
+    "teacher_id": "hammad-ansari",
+    "student_id": "faqihi",
+    "quote_ar": "الشيخ المحدث حماد بن محمد الأنصاري (listed among his shuyūkh)",
+    "source": "https://salafcenter.org/9133/"
+   },
+   {
+    "teacher_id": "hafiz-hakami",
+    "student_id": "faqihi",
+    "quote_ar": "تتلمذ على عدد من المشايخ في مدارس الشيخ عبد الله القرعاوي العلمية في الجنوب، وكان من شيوخه الشيخ حافظ الحكمي.",
+    "source": "https://mosannefat.net/authors/1166 ; https://t.me/s/alifakhihi?before=1947"
+   }
+  ],
+  "sources_used": [
+   "https://salafcenter.org/9133/ (Markaz Salaf tarjamah; main)",
+   "https://shamela.ws/author/2113 (Shamela author page: name, birth 1354, doctorate 1399, posts, books, death 16 Ṣafar 1446)",
+   "https://mosannefat.net/authors/1166",
+   "https://t.me/s/alifakhihi?before=1947 (his lessons channel: death announcement Tue 16 Ṣafar 1446)",
+   "https://howiyapress.com obituary (20 Aug 2024, aged 91, teacher at Prophet's Mosque and Islamic University)",
+   "https://ketabonline.com/ar/authors/1047322 (incidental: al-Zahrānī calls him director of the institute and says he later worked at King Fahd Complex)"
+  ],
+  "checks": "(1) Living? No: died Tuesday 16 Ṣafar 1446 (20 Aug 2024), aged ~91 (Presidency of Religious Affairs at the Two Holy Mosques condolence, 91 years, seen only as search snippet; Markaz Salaf; Shamela; his channel). Older forum pages (ajurry) still say 'ḥafiẓahu Allāh'. (2) Full name given as 'ʿAlī ibn Muḥammad ibn Nāṣir Āl Ḥāmiḍ al-Faqīhī' by Markaz Salaf; ʿAlī ibn Nāṣir Faqīhī is the common form. (3) Ḥāfiẓ al-Ḥakamī: mosannefat/Shamela/the channel say he was among his shuyūkh; Markaz Salaf presents him as director of the institute. Ḥakamī d. 1377, consistent with study in the 1370s. (4) Ibn Bāz, al-Shinqīṭī, Ḥammād al-Anṣārī are only listed as teachers without detail; no link proposed for Harrās (not mentioned in any source read). (5) salafcenter, mosannefat and shamela were read through summarising fetches, not as raw text; verify quote wording before publication. mimham.net/che-38 (sīrah) and ajurry.com failed to load. (6) Manjārah coordinates approximate; CE 1935 is 1354 AH converted (1935-36). Samtah institute and MA 1395 details from Markaz Salaf summary only."
+ }
+]

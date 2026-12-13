@@ -1,0 +1,369 @@
+[
+ {
+  "id": "tabari",
+  "bio": "Muḥammad ibn Jarīr al-Ṭabarī, Abū Jaʿfar, was a scholar of Āmul in Ṭabaristān who left behind some of the largest works of Islamic learning: a commentary on the Qurʾān and a history of the world. Al-Dhahabī calls him a mujtahid, one of the rare men of his age in knowledge, intelligence and sheer output, and says few eyes will see his like. He was born in 224 and began his studies after 240, travelling widely and meeting the leading scholars of the day. He read the Qurʾān in Bayrūt with al-ʿAbbās ibn al-Walīd, wrote down ḥadīth in Egypt, and finally settled in Baghdad. Among his teachers were Abū Kurayb, Hannād ibn al-Sarī, Bundār, Muḥammad ibn al-Muthannā and Yūnus ibn ʿAbd al-Aʿlā. Those who transmitted from him included al-Ṭabarānī, Ibn ʿAdī, Abū Bakr al-Shāfiʿī and the judge Aḥmad ibn Kāmil. He told his pupil Hārūn ibn ʿAbd al-ʿAzīz that he had upheld the school of al-Shāfiʿī and followed it in Baghdad for ten years; as his learning widened, his own research led him to the positions he set out in his books.\n\nAl-Khaṭīb al-Baghdādī wrote that scholars accepted his rulings and deferred to his opinion, and that he combined sciences no contemporary shared: Qurʾān, its readings and meanings, the rulings of the Qurʾān, the Sunnah with its chains, sound and weak, the sayings of the Companions and Successors, and history. His Tafsīr, he said, had no equal, as had his Tahdhīb al-Āthār, which he left unfinished. His history runs to his own time, and he also wrote on jurisprudence, among them Laṭīf al-Qawl and the shorter al-Khafīf, and on creed (al-Tabṣīr and Sharḥ al-Sunnah). Al-Khaṭīb reports that he wrote forty pages a day for forty years. He refused a judgeship, the court of grievances and the gifts of caliph and vizier, living on the small income of his father's land. Ibn Khuzaymah, after reading the whole Tafsīr, said he knew of no one on earth more learned, and that the Ḥanbalīs had wronged him. Al-Dhahabī adds that the Ḥanbalīs, who sided with Ibn Abī Dāwūd in their quarrel with him, harassed him until he kept to his house, and that the charge of mild Shīʿism against him found no support in what he saw. He died in Baghdad and was buried in his own house.",
+  "death_note": "Died in Baghdad on the evening of Sunday, two nights before the end of Shawwāl 310 (Aḥmad ibn Kāmil), buried in his house in Raḥbat Yaʿqūb; crowds prayed at his grave for months, by night and day. Abū Bakr al-Dīnawarī describes his last day as a Monday, when he insisted on praying Ẓuhr and ʿAṣr each in its time.",
+  "travels": "Left Āmul after learning the Qurʾān as a youth, with his father's permission and support; studied in Bayrūt (Qurʾān with al-ʿAbbās ibn al-Walīd), wrote in Egypt, and settled in Baghdad.",
+  "places_suggest": [
+   {
+    "city": "Āmul",
+    "role": "born",
+    "quote_ar": "من أهل آمل طبرستان. مولده: سنة أربع وعشرين ومائتين",
+    "source": "Siyar 14/267"
+   },
+   {
+    "city": "Bayrūt",
+    "role": "studied",
+    "quote_ar": "قرأ القرآن ببيروت على العباس بن الوليد",
+    "source": "Siyar 14/267"
+   },
+   {
+    "city": "Egypt",
+    "role": "studied",
+    "quote_ar": "كتب بمصر، ورجع إلى بغداد",
+    "source": "Siyar 14/267 (Ibn Yūnus)"
+   },
+   {
+    "city": "Baghdad",
+    "role": "lived",
+    "quote_ar": "واستقر في أواخر أمره ببغداد",
+    "source": "Siyar 14/267"
+   },
+   {
+    "city": "Baghdad",
+    "role": "buried",
+    "quote_ar": "ودفن في داره برحبة يعقوب",
+    "source": "Siyar 14/267"
+   }
+  ],
+  "sources_used": [
+   "Siyar 14/267 (entry 175)"
+  ],
+  "checks": "Bio wording rests on Siyar only. Al-Dhahabī's statement on Ḥanbalī harassment: 'وكانت الحنابلة حزب أبي بكر بن أبي داود، فكثروا وشغبوا على ابن جرير، وناله أذى، ولزم بيته'. Date: Aḥmad ibn Kāmil says Sunday evening, two nights left of Shawwāl 310; al-Dīnawarī speaks of Monday. Left as in record (310)."
+ },
+ {
+  "id": "khallal",
+  "bio": "Abū Bakr Aḥmad ibn Muḥammad ibn Hārūn al-Khallāl of Baghdad was the man who gathered and wrote down the legal teaching of Aḥmad ibn Ḥanbal, and the leading scholar of the Ḥanbalīs of his time. He was born in 234 or the year after, so that, as al-Dhahabī observes, he could conceivably have seen Imam Aḥmad himself. In any case he learned fiqh from a great many of Aḥmad's companions and was above all a pupil of Abū Bakr al-Marwazī. He also studied ḥadīth with al-Ḥasan ibn ʿArafah, Abū Dāwūd al-Sijistānī, al-ʿAbbās al-Dūrī, Ibrāhīm al-Ḥarbī and Aḥmad's son ʿAbd Allāh, and met Yaʿqūb ibn Sufyān al-Fasawī in Fārs. He travelled to Fārs, Syria and the Jazīrah to track down Aḥmad's legal opinions and answers, and wrote down what he found from old and young alike, even from Aḥmad's own pupils.\n\nFrom this material he compiled al-Jāmiʿ, a work of about twenty volumes in which Aḥmad's words are given with their chains of transmission, together with al-ʿIlal in three volumes and a three-volume work on the Sunnah and Aḥmad's phrasing, with the ḥadīth that support it. Al-Dhahabī writes that Aḥmad had no independent school before this: al-Khallāl followed and recorded his texts and established the school after 300. Ibn Shahriyār said that the Ḥanbalīs were all his followers, since no one had gathered Aḥmad's learning before him, and al-Khaṭīb al-Baghdādī judged that none among Aḥmad's followers had gathered more of it. His students included ʿAbd al-ʿAzīz ibn Jaʿfar, known as Ghulām al-Khallāl, and Muḥammad ibn al-Muẓaffar. Al-Dhahabī adds that his own transmission is scarce. He died in Rabīʿ al-Awwal 311, aged seventy-seven (some say he was past eighty), and was buried beside al-Marwazī.",
+  "death_note": "Died in Rabīʿ al-Awwal 311 aged 77, though some say over eighty; buried beside Abū Bakr al-Marwazī (Abū Yaʿlā ibn al-Farrāʾ, in al-Khaṭīb).",
+  "travels": "Travelled to Fārs, Syria and the Jazīrah to collect the fiqh, fatwās and answers of Aḥmad ibn Ḥanbal; met Yaʿqūb ibn Sufyān in Fārs.",
+  "places_suggest": [
+   {
+    "city": "Baghdad",
+    "role": "born",
+    "quote_ar": "أحمد بن محمد بن هارون بن يزيد البغدادي الخلال",
+    "source": "Siyar 14/297"
+   },
+   {
+    "city": "Fārs",
+    "role": "travelled",
+    "quote_ar": "ورحل إلى فارس، وإلى الشام، والجزيرة يتطلب فقه الإمام أحمد",
+    "source": "Siyar 14/297"
+   },
+   {
+    "city": "Baghdad",
+    "role": "buried",
+    "quote_ar": "دفن أبو بكر الخلال إلى جنب أبي بكر المروذي",
+    "source": "Siyar 14/297"
+   }
+  ],
+  "sources_used": [
+   "Siyar 14/297 (entry 193)"
+  ],
+  "checks": "Siyar: born 234 'أو في التي تليها'; died aged 77 'ويقال: بل نيف على الثمانين'. The claim that Aḥmad had no independent school before him is al-Dhahabī's ('ولم يكن قبله للإمام مذهب مستقل'), attributed in the bio."
+ },
+ {
+  "id": "ibn-khuzaymah",
+  "bio": "Muḥammad ibn Isḥāq ibn Khuzaymah al-Sulamī, Abū Bakr, of Nīshāpūr, was a Shāfiʿī jurist and ḥāfiẓ (master of ḥadīth) whom al-Ḥākim calls the imam of the imams. He was born in 223 and gave himself to ḥadīth and fiqh from boyhood, until his breadth and precision became proverbial. He studied with Isḥāq ibn Rāhawayh and Muḥammad ibn Ḥumayd but never transmitted from them, because he had written down their ḥadīth as a child, before he could understand it properly. His later teachers included Muḥammad ibn Bashshār, Muḥammad ibn al-Muthannā, Abū Kurayb, ʿAlī ibn Ḥujr and Yūnus ibn ʿAbd al-Aʿlā, and he attended the lessons of al-Muzanī. When he asked his father's leave to travel to Qutaybah, his father made him first learn the Qurʾān by heart and then wait until he had prayed with the complete recitation; only after the festival did he let him go. He reached Marw and took ḥadīth in Marw al-Rūdh from Muḥammad ibn Hishām, when word came that Qutaybah had died. In Egypt, a story goes, he and three fellow students, Ibn Jarīr al-Ṭabarī, Muḥammad ibn Naṣr al-Marwazī and al-Rūyānī, were reduced to hunger until the governor, after a dream, sent each of them fifty dinars.\n\nAl-Bukhārī and Muslim transmitted from him outside their Ṣaḥīḥs, as did Ibn Ḥibbān, Ibn ʿAdī and his own teacher Muḥammad ibn ʿAbd Allāh ibn ʿAbd al-Ḥakam. Among his companions were Abū ʿAlī al-Thaqafī, who first carried the learning of al-Shāfiʿī to Khurāsān, and Abū Bakr al-Ṣibghī, who succeeded him in giving fatwās. Al-Ḥākim counted over 140 of his books, apart from more than a hundred parts of legal questions, and al-Dhahabī mentions his large Kitāb al-Tawḥīd. Ibn Ḥibbān said he had never seen anyone who knew the Sunan as he did, with their exact wording and additions, as though they were all before his eyes. Al-Dāraquṭnī called him firm and without equal, and Ibn Surayj said he drew out the subtle points of the Prophet's ḥadīth with tweezers. Late in life he fell out with al-Thaqafī, al-Ṣibghī and others of his companions after opponents told him they held the doctrine of the Kullābiyyah, and called them liars; al-Dhahabī answers that they were not liars but reliable imams, and that the shaykh spoke on what was reported to him. He died on 2 Dhū al-Qaʿdah 311, aged eighty-nine.",
+  "death_note": "Died on 2 Dhū al-Qaʿdah 311, aged 89 (al-Ḥākim, Tārīkh Naysābūr, as quoted by al-Dhahabī).",
+  "travels": "Set out for Qutaybah by way of Marw and took ḥadīth in Marw al-Rūdh from Muḥammad ibn Hishām, when news of Qutaybah's death came; later in Egypt (story told by Abū al-ʿAbbās al-Bakrī in the al-Ṭabarī entry).",
+  "places_suggest": [
+   {
+    "city": "Nīshāpūr",
+    "role": "born",
+    "quote_ar": "أبو بكر السلمي النيسابوري",
+    "source": "Siyar 14/365 (nisbah)"
+   },
+   {
+    "city": "Marw al-Rūdh",
+    "role": "studied",
+    "quote_ar": "وسمعت بمرو الروذ من محمد بن هشام - صاحب هشيم",
+    "source": "Siyar 14/365"
+   },
+   {
+    "city": "Egypt",
+    "role": "travelled",
+    "quote_ar": "جمعت الرحلة بين ابن جرير، وابن خزيمة، ومحمد بن نصر المروزي، ومحمد بن هارون الروياني بمصر",
+    "source": "Siyar 14/267 (al-Ṭabarī entry)"
+   }
+  ],
+  "sources_used": [
+   "Siyar 14/365 (entry 214)",
+   "Siyar 14/267 (al-Ṭabarī entry) for the Egypt episode"
+  ],
+  "checks": "'Wait until he had prayed with the complete recitation' renders 'امكث حتى تصلي بالختمة ... فلما عيدنا أذن لي'. Siyar does not say where he attended al-Muzanī's lesson ('حضرت مجلس المزني'). The Egypt anecdote is by Abū al-ʿAbbās al-Bakrī, via al-Khaṭīb, in the al-Ṭabarī entry. The Kullābī quarrel: Siyar says he called al-Thaqafī, al-Ṣibghī and Yaḥyā ibn Manṣūr 'كذبة' and al-Dhahabī replies 'ما هؤلاء بكذبة، بل أئمة أثبات'; Siyar names Ibn Abī ʿUthmān too. Birth 223 and death 2 Dhū al-Qaʿdah 311 aged 89 as in Siyar. Siyar does not say where he died."
+ },
+ {
+  "id": "ibn-al-mundhir",
+  "bio": "Muḥammad ibn Ibrāhīm ibn al-Mundhir al-Naysābūrī, Abū Bakr, was a jurist of Nīshāpūr who settled in Makkah and made his name with books on the differences among the scholars. He was born around the time Aḥmad ibn Ḥanbal died. He took ḥadīth from al-Rabīʿ ibn Sulaymān, Muḥammad ibn ʿAbd Allāh ibn ʿAbd al-Ḥakam, Muḥammad ibn Ismāʿīl al-Ṣāʾigh, Muḥammad ibn Maymūn and ʿAlī ibn ʿAbd al-ʿAzīz, along with many others whom he names in his own books. Abū Bakr ibn al-Muqriʾ, Muḥammad ibn Yaḥyā ibn ʿAmmār al-Dimyāṭī and the two sons of ʿAlī ibn Shaʿbān transmitted from him. Al-Dhahabī notes that he learned from the companions of al-Shāfiʿī, and he is counted among the Shāfiʿī jurists.\n\nHis best-known works are al-Ishrāf fī Ikhtilāf al-ʿUlamāʾ (on the disagreements of the scholars), al-Ijmāʿ (on points of consensus) and al-Mabsūṭ, and he also wrote a large commentary on the Qurʾān in over ten volumes, which in al-Dhahabī's view makes him an authority on exegesis as well. Abū Isḥāq al-Shīrāzī wrote that no one had produced anything like his books on the differences of the scholars, and that those who agreed with him and those who did not both needed them. Al-Nawawī said that his careful verification had no equal, that he knew ḥadīth thoroughly, and that he followed the evidence wherever it led instead of binding himself to one school. Al-Dhahabī agrees, saying only the limited or the partisan hold to a single school, and that Ibn al-Mundhir belonged with Ibn Jarīr and Ibn Surayj among those who carry the proof. Al-Dhahabī adds that he never entered Damascus, which is why he is absent from the History of Damascus.",
+  "death_note": "Al-Shīrāzī says he died at Makkah in 309 or 310; al-Dhahabī rejects the date, since Ibn ʿAmmār studied with him in 316, and cites 318 from Ibn al-Qaṭṭān al-Fāsī.",
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "Nīshāpūr",
+    "role": "born",
+    "quote_ar": "أبو بكر محمد بن إبراهيم بن المنذر النيسابوري",
+    "source": "Siyar 14/490 (nisbah only)"
+   },
+   {
+    "city": "Makkah",
+    "role": "lived",
+    "quote_ar": "النيسابوري الفقيه، نزيل مكة",
+    "source": "Siyar 14/490"
+   },
+   {
+    "city": "Makkah",
+    "role": "died",
+    "quote_ar": "مات بمكة، سنة تسع - أو عشر - وثلاث مائة",
+    "source": "Siyar 14/490 (al-Shīrāzī, date rejected)"
+   }
+  ],
+  "sources_used": [
+   "Siyar 14/490 (entry 275)"
+  ],
+  "checks": "Siyar says born 'في حدود موت أحمد بن حنبل' (Aḥmad d. 241); Death: al-Shīrāzī 309/310 vs al-Dhahabī's 318 (from Ibn al-Qaṭṭān). Siyar names Nīshāpūr only by nisbah; the place of death (Makkah) is reported by al-Shīrāzī and not contradicted by al-Dhahabī. The remark about Ibn ʿAsākir's history is Siyar's 'ولا (تاريخ دمشق)، فإنه ما دخلها'."
+ },
+ {
+  "id": "tahawi",
+  "bio": "Aḥmad ibn Muḥammad ibn Salāmah al-Azdī al-Ṭaḥāwī, Abū Jaʿfar, came from the village of Ṭaḥā in Egypt and became the country's leading ḥadīth scholar and jurist, and head of the Ḥanafīs there. He was born in 239 (Abū Isḥāq al-Shīrāzī gives 238). Ḥadīth was his first study, and he told Abū Sulaymān ibn Zabr that the first man he wrote it down from was al-Muzanī, his maternal uncle, whose Shāfiʿī teaching he adopted. Years later Aḥmad ibn Abī ʿImrān came to Egypt as judge. Al-Ṭaḥāwī attached himself to him, became a Ḥanafī, and studied fiqh under him. Al-Shīrāzī tells that al-Muzanī had once said to him, 'By God, nothing will come of you', and he left in anger; when he later wrote his own Mukhtaṣar he is reported to have said that al-Muzanī, were he alive, would have had to atone for that oath. Among his other teachers were Yūnus ibn ʿAbd al-Aʿlā, al-Rabīʿ al-Murādī, Bakkār ibn Qutaybah and Hārūn ibn Saʿīd al-Aylī. In 268 he travelled to Syria, where he met the judge Abū Khāzim and studied fiqh with him as well.\n\nHe served as deputy to the judge of Egypt, Muḥammad ibn ʿAbdah, in the 270s. Al-Dhahabī tells how a man at the court asked about what Abū ʿUbaydah ibn ʿAbd Allāh ibn Masʿūd related from his mother and father, and al-Ṭaḥāwī gave the ḥadīth with its chain at once; the man then said he had seen him in the morning among the jurists in their field and now among the ḥadīth scholars in theirs, adding that few combine the two. Al-Shīrāzī names his works Ikhtilāf al-ʿUlamāʾ, al-Shurūṭ, Aḥkām al-Qurʾān and Maʿānī al-Āthār. Ibn Yūnus judged him reliable, accurate and sensible, a jurist whose like was not left behind him, and al-Dhahabī says anyone who studies his books will see how widely he read. Al-Ṭabarānī, Ibn al-Muqriʾ, Yūsuf al-Mayānjī and Muḥammad ibn al-Muẓaffar took ḥadīth from him, together with many travelling students from Egypt and Damascus. He died at the start of Dhū al-Qaʿdah 321.",
+  "death_note": "Died at the beginning of Dhū al-Qaʿdah 321 (Ibn Yūnus).",
+  "travels": "Travelled to Syria in 268, met the judge Abū Khāzim and studied fiqh with him.",
+  "places_suggest": [
+   {
+    "city": "Ṭaḥā",
+    "role": "born",
+    "quote_ar": "من أهل قرية طحا من أعمال مصر",
+    "source": "Siyar 15/27"
+   },
+   {
+    "city": "Syria",
+    "role": "travelled",
+    "quote_ar": "وارتحل إلى الشام في سنة ثمان وستين ومائتين",
+    "source": "Siyar 15/27"
+   },
+   {
+    "city": "Egypt",
+    "role": "judge",
+    "quote_ar": "ناب في القضاء عن أبي عبيد الله محمد بن عبدة، قاضي مصر",
+    "source": "Siyar 15/27"
+   }
+  ],
+  "sources_used": [
+   "Siyar 15/27 (entry 15)"
+  ],
+  "checks": "Born 239 per Siyar; al-Shīrāzī (in Siyar) says 238 and death 321. Siyar gives no place of death. The Muzanī 'oath' story: al-Shīrāzī reports al-Muzanī said 'والله لا جاء منك شيء'; the remark 'لو كان حيا لكفر عن يمينه' is reported as al-Ṭaḥāwī's after he wrote his Mukhtaṣar. 'Abū Isḥāq' in Siyar is al-Shīrāzī (Ṭabaqāt al-Fuqahāʾ). Date of death 'مستهل ذي القعدة سنة إحدى وعشرين' from Ibn Yūnus."
+ },
+ {
+  "id": "ibn-jabbab",
+  "bio": "Aḥmad ibn Khālid ibn Yazīd, Abū ʿUmar, known as Ibn al-Jabbāb, was the leading ḥadīth scholar of al-Andalus in his day, from Cordoba. His byname comes from selling jubbahs (al-jubāb). He was born in 246 and studied with Baqī ibn Makhlad, Muḥammad ibn Waḍḍāḥ, Qāsim ibn Muḥammad, Isḥāq ibn Ibrāhīm al-Dabarī and ʿAlī ibn ʿAbd al-ʿAzīz al-Baghawī, among others of their generation. Al-Dhahabī calls him a ḥāfiẓ (master of ḥadīth) and critic, one of a kind among the imams.\n\nThe judge ʿIyāḍ writes that he was a leading authority on Mālikī jurisprudence and that in ḥadīth no one disputed his standing; a great many people learned from him. His own son Muḥammad, Ibn Abī Dulaym, ʿAbd Allāh ibn Muḥammad al-Bājī and the people of Cordoba took ḥadīth from him. ʿIyāḍ lists among his works a Musnad of Mālik ibn Anas and books on prayer, on faith and on the stories of the prophets. Someone said that al-Andalus never produced a ḥāfiẓ like Ibn al-Jabbāb, other than Ibn ʿAbd al-Barr. He died in Jumādā al-Ākhirah 322.",
+  "death_note": null,
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "Cordoba",
+    "role": "lived",
+    "quote_ar": "محدث الأندلس، أبو عمر أحمد بن خالد بن يزيد القرطبي",
+    "source": "Siyar 15/240"
+   }
+  ],
+  "sources_used": [
+   "Siyar 15/240 (entry 95)"
+  ],
+  "checks": "Siyar is very short; no birthplace, travels or death place given. Wording of last sentence: 'ما أخرجت الأندلس حافظا مثل ابن الجباب، وابن عبد البر' attributed to an unnamed 'بعضهم'."
+ },
+ {
+  "id": "ibn-abi-hatim",
+  "bio": "ʿAbd al-Raḥmān ibn Muḥammad ibn Idrīs, Abū Muḥammad, known as Ibn Abī Ḥātim al-Rāzī, was a ḥāfiẓ (master of ḥadīth) who drew his knowledge from his father, Abū Ḥātim, and from Abū Zurʿah, and went on to write a major book on the narrators of ḥadīth. He was born in 240 or 241. When he was still a boy his father took him on pilgrimage and in search of ḥadīth in 255; he reached puberty at Dhū al-Ḥulayfah, which delighted his father, since he would perform the obligatory pilgrimage as an adult, and that year he learned from Muḥammad ibn Abī ʿAbd al-Raḥmān al-Muqriʾ. His father would not let him begin on ḥadīth until he had read the Qurʾān under al-Faḍl ibn Shādhān. He later travelled by himself to the coast, Syria and Egypt in 262 and to Iṣbahān in 264. In Egypt he and a companion spent seven months without once eating a cooked meal, since their days went to the shaykhs' lessons and their nights to copying and comparing, and he said that knowledge is not gained by resting the body. His teachers included Abū Saʿīd al-Ashajj, al-Ḥasan ibn ʿArafah, al-Zaʿfarānī, Yūnus ibn ʿAbd al-Aʿlā, al-Rabīʿ ibn Sulaymān al-Muʾadhdhin and Ibn Wārah.\n\nHis works include al-Jarḥ wa al-Taʿdīl, in four volumes, a refutation of the Jahmiyyah, a large Tafsīr that consists mostly of reports with their chains and which al-Dhahabī counts among the best, and a book on ḥadīth defects (al-ʿIlal). Yaḥyā ibn Mandah adds a Musnad of a thousand parts, as well as books on asceticism and on kunyahs. Ibn ʿAdī, Yūsuf al-Mayānjī, Abū al-Shaykh ibn Ḥayyān and Abū Aḥmad al-Ḥākim took ḥadīth from him. Al-Khalīlī said that he took in the knowledge of his father and of Abū Zurʿah, that he was an ocean in the sciences and the knowledge of narrators, and that he was an ascetic counted among the Abdāl; it is also said that the Sunnah in Rayy ended with him. Abū al-Walīd al-Bājī called him reliable and a ḥāfiẓ. He died at Rayy in Muḥarram 327, aged over eighty.",
+  "death_note": "Died at Rayy in Muḥarram 327, aged over eighty.",
+  "travels": "Journey with his father in 255–256 (reached puberty at Dhū al-Ḥulayfah in 255); then the pilgrimage and study with Muḥammad ibn Ḥammād; alone to the coast, Syria and Egypt in 262 (seven months in Egypt); to Iṣbahān in 264, where he met Yūnus ibn Ḥabīb.",
+  "places_suggest": [
+   {
+    "city": "Rayy",
+    "role": "died",
+    "quote_ar": "توفي ابن أبي حاتم: في المحرم، سنة سبع وعشرين وثلاث مائة بالري",
+    "source": "Siyar 13/263"
+   },
+   {
+    "city": "Egypt",
+    "role": "studied",
+    "quote_ar": "كنا بمصر سبعة أشهر",
+    "source": "Siyar 13/263"
+   },
+   {
+    "city": "Iṣbahān",
+    "role": "studied",
+    "quote_ar": "ثم رحل إلى أصبهان، في سنة أربع وستين، فلقي يونس بن حبيب",
+    "source": "Siyar 13/263"
+   }
+  ],
+  "sources_used": [
+   "Siyar 13/263 (entry 129)"
+  ],
+  "checks": "Siyar's text of the three journeys: 'الأولى مع أبيه سنة خمس، وسنة ست، ثم حج وسمع محمد بن حماد في سنة ثنتين' — the years are given without century; I took 255/256 and 262 following the context; the 'second journey' dating 'سنة اثنتين وستين' is as printed. al-Rabīʿ is listed as 'الربيع بن سليمان المؤذن' (al-Muʾadhdhin), not al-Murādī;  'Reached puberty... so that he performed the obligatory pilgrimage as an adult' is paraphrase of 'سر أبي حيث أدركت حجة الإسلام'. Birthplace not given (the entry says only born 240 or 241)."
+ },
+ {
+  "id": "barbahari",
+  "bio": "Al-Ḥasan ibn ʿAlī ibn Khalaf al-Barbahārī, Abū Muḥammad, was the leading Ḥanbalī of Baghdad in his generation, a jurist who spoke the truth openly, called people to the reports of the early generations and, in al-Dhahabī's words, feared no one's reproach in God's cause. He kept company with Abū Bakr al-Marwazī and also with Sahl ibn ʿAbd Allāh al-Tustarī. Abū Bakr Muḥammad ibn Muḥammad ibn ʿUthmān, Ibn Baṭṭah and Ibn Samʿūn transmitted from him. Ibn Baṭṭah recalled him saying that when al-Ḥajjāj was arrested, he would help him with a hundred thousand dinars, and again and again, five times over. His sayings include a warning against small innovations, since small ones grow large, and the rule that one speaks of the Lord only as He described Himself, never asking why or how of His attributes.\n\nA story is told that al-Ashʿarī came to Baghdad, visited him and began to say that he had refuted al-Jubbāʾī, the Zoroastrians and the Christians. Al-Barbahārī answered that he did not know what he was saying and knew only what Imam Aḥmad had said. Al-Ashʿarī left and wrote al-Ibānah, but it was not accepted from him. Abū al-Ḥusayn ibn al-Farrāʾ says that his opponents turned the ruler's heart against him. In 321 they tried to imprison him and he went into hiding, while some of his leading companions were taken to al-Baṣrah; then the vizier Ibn Muqlah was punished and al-Barbahārī returned to honour, with more followers than before. Later the opponents so worked on the caliph al-Rāḍī that it was proclaimed in Baghdad that no two of his companions might meet. He hid again and died in concealment in Rajab 328.",
+  "death_note": "Died in hiding in Rajab 328; buried in the house of Tūzūn's sister. Shadharāt lists him under 329. A report from Tārīkh Muḥammad ibn Mahdī gives his age as 77.",
+  "travels": null,
+  "places_suggest": [
+   {
+    "city": "Baghdad",
+    "role": "lived",
+    "quote_ar": "فلما قدم بغداد جاء إلى أبي محمد البربهاري",
+    "source": "Siyar 15/90"
+   },
+   {
+    "city": "Baghdad",
+    "role": "died",
+    "quote_ar": "نودي في بغداد: لا يجتمع اثنان من أصحاب البربهاري، فاختفى، وتوفي مستترا في رجب سنة ثمان وعشرين وثلاث مائة",
+    "source": "Siyar 15/90"
+   }
+  ],
+  "sources_used": [
+   "Siyar 15/90 (entry 52)"
+  ],
+  "checks": "Siyar is the only source; no birth, upbringing or teachers beyond al-Marwazī and al-Tustarī are given. Shadharāt lists him under 329 (record note). Another report quoted in Siyar from Tārīkh Muḥammad ibn Mahdī puts the persecution in 323 and his age at 77; not used in the bio. Residence in Baghdad inferred from the Ashʿarī anecdote and the proclamation in Baghdad. 'Al-Ḥajjāj' is not further identified in the text I read. 'Leading Ḥanbalī' renders 'شيخ الحنابلة'."
+ },
+ {
+  "id": "ibn-ayman",
+  "bio": "Muḥammad ibn ʿAbd al-Malik ibn Ayman ibn Faraj, Abū ʿAbd Allāh, of Cordoba, was the senior scholar of al-Andalus in his time and the country's foremost authority on isnāds. He was born in 252 and was the travelling companion of Qāsim ibn Aṣbagh on their journey in search of ḥadīth. He studied with Muḥammad ibn Waḍḍāḥ, Muḥammad ibn al-Jahm al-Summarī, Muḥammad ibn Ismāʿīl al-Ṣāʾigh, Aḥmad ibn Abī Khaythamah, the judge Ismāʿīl ibn Isḥāq and ʿAlī ibn ʿAbd al-ʿAzīz al-Baghawī. ʿAbbās ibn Aṣbagh al-Ḥijārī, his son Aḥmad and many students from al-Andalus took ḥadīth from him.\n\nHis name became widely known, and he was appointed to lead the prayer in the great mosque of Cordoba. Al-Dhahabī describes him as sound in fiqh, an able muftī, and a scholar of ḥadīth and its chains. He compiled a book of Sunan arranged on the model of Abū Dāwūd's Sunan. He died in the middle of Shawwāl 330.",
+  "death_note": null,
+  "travels": "Travelled in search of ḥadīth with Qāsim ibn Aṣbagh; Siyar does not list the stages.",
+  "places_suggest": [
+   {
+    "city": "Cordoba",
+    "role": "lived",
+    "quote_ar": "محمد بن عبد الملك بن أيمن بن فرج القرطبي",
+    "source": "Siyar 15/241"
+   },
+   {
+    "city": "Cordoba",
+    "role": "taught",
+    "quote_ar": "ولي الصلاة بجامع قرطبة",
+    "source": "Siyar 15/241"
+   }
+  ],
+  "sources_used": [
+   "Siyar 15/241 (entry 96)"
+  ],
+  "checks": "Siyar: 'رفيق قاسم بن أصبغ الحافظ في الرحلة'. 'ولي الصلاة' rendered 'appointed to lead the prayer'. 'Foremost authority on isnāds' renders 'مسندها في زمانه'."
+ },
+ {
+  "id": "qasim-asbagh",
+  "bio": "Qāsim ibn Aṣbagh ibn Muḥammad ibn Yūsuf ibn Nāṣiḥ (some say Wāḍiḥ, in place of Nāṣiḥ), Abū Muḥammad, of Cordoba, was the leading ḥadīth scholar of al-Andalus in his day. He was of non-Arab origin, attached to Banū Umayyah. In al-Andalus he studied with Baqī ibn Makhlad, Muḥammad ibn Waḍḍāḥ and Aṣbagh ibn Khalīl. In Makkah he took ḥadīth from Muḥammad ibn Ismāʿīl al-Ṣāʾigh and others of his generation, and further afield from Ibn Qutaybah, Ibn Abī al-Dunyā, al-Ḥārith ibn Abī Usāmah and Muḥammad ibn Ismāʿīl al-Tirmidhī. The judge Ismāʿīl ibn Isḥāq was a teacher from whom he took a great deal, and he learned Ibn Abī Khaythamah's history from its author.\n\nHe had missed hearing Abū Dāwūd and Muslim in person, so he compiled his own Sunan on the plan of Abū Dāwūd's and a Ṣaḥīḥ on the plan of Muslim's. His other works include a book on kindness to parents, a Musnad of Mālik, al-Muntaqā fī al-Āthār and a fine book on genealogies. His students included his grandson Qāsim ibn Muḥammad, ʿAbd Allāh ibn Muḥammad al-Bājī, ʿAbd Allāh ibn Naṣr, Abū ʿUthmān Saʿīd ibn Naṣr and Abū ʿUmar Aḥmad ibn al-Jusūr. Al-Dhahabī says that the shortest chains in al-Andalus ended with him, combined with a sure memory, mastery of Arabic, leadership in giving fatwās and great dignity, and that many scholars praised him. The books of Ibn Ḥazm, Ibn ʿAbd al-Barr and Abū al-Walīd al-Bājī are full of his transmissions. He died in Cordoba in Jumādā al-Ūlā 340, in his nineties.",
+  "death_note": null,
+  "travels": "Studied in al-Andalus, then in Makkah and with scholars of the East; Siyar does not list the stages.",
+  "places_suggest": [
+   {
+    "city": "Cordoba",
+    "role": "died",
+    "quote_ar": "مات بقرطبة في جمادى الأولى سنة أربعين وثلاث مائة",
+    "source": "Siyar 15/472"
+   },
+   {
+    "city": "Makkah",
+    "role": "studied",
+    "quote_ar": "ومحمد بن إسماعيل الصائغ، وطبقته بمكة",
+    "source": "Siyar 15/472"
+   }
+  ],
+  "sources_used": [
+   "Siyar 15/472 (entry 266)"
+  ],
+  "checks": "Name variant Nāṣiḥ/Wāḍiḥ is in Siyar ('وقيل: واضح بدل ناصح'). مولى بني أمية rendered as 'of non-Arab origin, attached to Banū Umayyah'. 'انتهى إليه علو الإسناد' rendered 'the shortest chains in al-Andalus ended with him' (i.e. he was the last to hold the highest isnāds). Siyar names Makkah only as the place of al-Ṣāʾigh and his generation; the other teachers' places are not stated. I wrote 'learned Ibn Abī Khaythamah's history' for 'وحمل عنه تاريخه'."
+ },
+ {
+  "id": "ibn-hibban",
+  "bio": "Muḥammad ibn Ḥibbān ibn Aḥmad al-Tamīmī al-Dārimī al-Bustī, Abū Ḥātim, was the leading ḥadīth scholar of Khurāsān in his day and the author of a large Ṣaḥīḥ. He came from Bust in Sijistān and was born in the 270s. He travelled and wrote down ḥadīth in many cities: the eldest of his teachers was Abū Khalīfah al-Faḍl ibn al-Ḥubāb, whom he heard in al-Baṣrah, and he also studied there with Zakariyyā al-Sājī. He heard al-Nasāʾī in Egypt, Abū Yaʿlā in Mosul, al-Ḥasan ibn Sufyān at Nasā, Ibn Khuzaymah and al-Sarrāj in Nīshāpūr, and further teachers in Baghdad, Damascus, Jerusalem, Makkah, Harāt, Ḥarrān, Antioch and Bukhārā. He wrote in one of his books that he had perhaps taken ḥadīth from over two thousand shaykhs. Abū ʿAbd Allāh ibn Mandah and al-Ḥākim were among those who transmitted from him.\n\nAbū Saʿd al-Idrīsī reports that he served as judge of Samarqand for a time and that he was a jurist, a preserver of reports, and learned in medicine and astronomy. Al-Ḥākim writes that he came to Nīshāpūr in 334, went to take up the judgeship of Nasā, and returned in 337, when he built a khānqāh and read many of his books to students; in 340 he went home to Sijistān, and people travelled there to hear his books. His Musnad Ṣaḥīḥ is the work known as al-Anwāʿ wa al-Taqāsīm, and he also compiled a history of reliable narrators, a book on weak ones, and many studies of ḥadīth defects, as listed by Masʿūd ibn Nāṣir. Al-Khaṭīb called him reliable, noble and discerning. Ibn al-Ṣalāḥ, by contrast, said that he made serious errors in his rulings. His saying that prophecy is knowledge and action brought a charge of heresy, and a report says that he was shunned and the caliph, written to about him, ordered his execution, a story al-Dhahabī calls strange, defending the remark as a statement of what matters most in prophecy. The preacher Yaḥyā ibn ʿAmmār said that he and others drove him out of Sijistān for denying that God has a limit, and al-Dhahabī answers that this objection was itself an innovation. He died at Bust in Shawwāl 354, in his eighties.",
+  "death_note": "Died at Bust in Sijistān in Shawwāl 354, in his eighties ('وهو في عشر الثمانين').",
+  "travels": "Heard Abū Khalīfah and al-Sājī in al-Baṣrah; al-Nasāʾī in Egypt; Abū Yaʿlā in Mosul; al-Ḥasan ibn Sufyān at Nasā; ʿImrān al-Sakhtiyānī in Jurjān; in Baghdad, Damascus, Nīshāpūr (Ibn Khuzaymah, al-Sarrāj), ʿAsqalān, Jerusalem, Tiberias, Harāt, Tustar, Manbij, al-Ubullah, Ḥarrān, Makkah, Antioch and Bukhārā.",
+  "places_suggest": [
+   {
+    "city": "Bust",
+    "role": "died",
+    "quote_ar": "توفي ابن حبان بسجستان بمدينة بست في شوال سنة أربع وخمسين وثلاث مائة",
+    "source": "Siyar 16/92"
+   },
+   {
+    "city": "Samarqand",
+    "role": "judge",
+    "quote_ar": "كان على قضاء سمرقند زمانا",
+    "source": "Siyar 16/92 (al-Idrīsī)"
+   },
+   {
+    "city": "Nasā",
+    "role": "judge",
+    "quote_ar": "فسار إلى قضاء نسا",
+    "source": "Siyar 16/92 (al-Ḥākim)"
+   },
+   {
+    "city": "Nīshāpūr",
+    "role": "lived",
+    "quote_ar": "فأقام عندنا بنيسابور، وبنى الخانقاه",
+    "source": "Siyar 16/92 (al-Ḥākim)"
+   },
+   {
+    "city": "al-Baṣrah",
+    "role": "studied",
+    "quote_ar": "سمع منه بالبصرة",
+    "source": "Siyar 16/92"
+   }
+  ],
+  "sources_used": [
+   "Siyar 16/92 (entry 70)"
+  ],
+  "checks": "'بضع وسبعين ومائتين' = born in the 270s. 'شيخ خراسان' rendered 'leading ḥadīth scholar of Khurāsān'. The execution story is via Abū Ismāʿīl al-Anṣārī: 'فحكموا عليه بالزندقة، هجر، وكتب فيه إلى الخليفة، فكتب بقتله' ('هجر' read as the passive verb 'he was shunned'). Yaḥyā ibn ʿAmmār's words: 'نحن أخرجناه من سجستان ... أنكر الحد لله'. Ibn al-Ṣalāḥ's judgement in Ṭabaqāt al-Shāfiʿiyyah. Teachers' places (al-Baṣrah, Egypt, Mosul, Nasā, Jurjān, Baghdad, Damascus, Nīshāpūr, ʿAsqalān, Jerusalem, Tiberias, Harāt, Tustar, Manbij, al-Ubullah, Ḥarrān, Makkah, Antioch, Bukhārā) come from the Siyar list."
+ },
+ {
+  "id": "tabarani",
+  "bio": "Sulaymān ibn Aḥmad ibn Ayyūb al-Lakhmī al-Ṭabarānī, Abū al-Qāsim, was a ḥadīth scholar of Syrian origin who spent sixteen years travelling in search of ḥadīth, settled in Iṣbahān and lived to over a hundred, and is remembered above all for his three Muʿjams. He was born in Acre in Ṣafar 260, to a mother from the town. He began to study ḥadīth in 273, and in 275 his father, himself a ḥadīth man and a companion of Duḥaym, took him on his first journey, taking great pains over his education. He studied with about a thousand shaykhs in the Two Sanctuaries, Yemen, Syria, Egypt, Baghdad, al-Kūfah, al-Baṣrah, Iṣbahān and Khūzistān; al-Dhahabī remarks that he came to Iraq only after finishing the rest, and had he gone there first he would have gained a great isnād. He settled in Iṣbahān and spent about sixty years there teaching and writing. Abū Nuʿaym says he first came in 290, left, and returned to stay, and Ibn Mardawayh adds that on his second arrival, in 310, Abū ʿAlī ibn Rustam took him in and paid him a stipend until his death. Asked how he had amassed so much ḥadīth, he said that he had slept on mats for thirty years.\n\nThe Ṣaghīr, in one volume, takes a single ḥadīth from each shaykh; the Kabīr, in eight, gathers the Companions and what they transmitted, though without Abū Hurayrah's Musnad; and the Awsaṭ, in five, draws on his shaykhs with the most ḥadīth, giving the rarest report he had from each. He is said to have called the Awsaṭ his soul. He also wrote a very large Tafsīr and books on the Sunnah, on supplication and on the proofs of prophethood. Abū Nuʿaym, Ibn Mandah and Ibn Mardawayh took ḥadīth from him, as did two of his own teachers, Abū Khalīfah and Ibn ʿUqdah. Ibn ʿUqdah said he knew no one like him in al-Kūfah. The vizier Ibn al-ʿAmīd said he had thought nothing sweeter than his own office until he watched al-Ṭabarānī and al-Jiʿābī debate in his presence, al-Ṭabarānī prevailing by memory and al-Jiʿābī by quickness of mind. Some criticised him: Abū ʿAlī al-Naysābūrī distrusted him over a ḥadīth he cited in discussion, which al-Ḍiyāʾ al-Maqdisī calls a slip, and al-Dhahabī shows that he named ʿAbd al-Raḥīm al-Barqī as Aḥmad by mistake. Ibn Mardawayh held something against him, yet when Abū Nuʿaym asked whom he had seen like him, he said nothing. He died at Iṣbahān two nights before the end of Dhū al-Qaʿdah 360, aged a hundred years and ten months.",
+  "death_note": "Died at Iṣbahān two nights before the end of Dhū al-Qaʿdah 360 (Abū Nuʿaym); lived 100 years and 10 months (al-Dhahabī). His son Abū Dharr died in 399.",
+  "travels": "First journey 275, lasting sixteen years: the Two Sanctuaries, Yemen, Syrian cities (Jerusalem, Tiberias, Caesarea), Egypt, Baghdad, al-Kūfah, al-Baṣrah, Iṣbahān, Khūzistān; first reached Iṣbahān in 290 and settled there (second arrival 310 per Ibn Mardawayh).",
+  "places_suggest": [
+   {
+    "city": "Acre",
+    "role": "born",
+    "quote_ar": "مولده: بمدينة عكا، في شهر صفر، سنة ستين ومائتين",
+    "source": "Siyar 16/119"
+   },
+   {
+    "city": "Iṣbahān",
+    "role": "lived",
+    "quote_ar": "ثم استوطن أصبهان، وأقام بها نحوا من ستين سنة ينشر العلم ويؤلفه",
+    "source": "Siyar 16/119"
+   },
+   {
+    "city": "Iṣbahān",
+    "role": "died",
+    "quote_ar": "توفي الطبراني لليلتين بقيتا من ذي القعدة سنة ستين وثلاث مائة بأصبهان",
+    "source": "Siyar 16/119"
+   },
+   {
+    "city": "Jerusalem",
+    "role": "studied",
+    "quote_ar": "حدثه ببيت المقدس في سنة أربع وسبعين",
+    "source": "Siyar 16/119"
+   },
+   {
+    "city": "Egypt",
+    "role": "studied",
+    "quote_ar": "وسمع: بالحرمين، واليمن، ومدائن الشام ومصر، وبغداد، والكوفة، والبصرة، وأصبهان، وخوزستان",
+    "source": "Siyar 16/119"
+   }
+  ],
+  "sources_used": [
+   "Siyar 16/119 (entry 86)"
+  ],
+  "checks": "First hearing 273, first journey 275 (father took him). Abū Nuʿaym: first came to Iṣbahān 290, left, then returned to stay sixty years; Ibn Mardawayh: second arrival 310. Names: 'Abū Khalīfah' in the Jiʿābī story is al-Jumaḥī. The al-Barqī slip: Siyar says al-Ṭabarānī named ʿAbd al-Raḥīm as Aḥmad. Abū Khalīfah and Ibn ʿUqdah are among his shaykhs and also transmitted from him (Siyar). Age 100 years and 10 months per al-Dhahabī, who (note) lists the death of Abū Nuʿaym's report. The 'Kabīr ... without Abū Hurayrah's Musnad' is Siyar's wording 'ليس فيه مسند أبي هريرة'. Teachers' places in the bio come from Siyar's list ('وسمع: بالحرمين، واليمن...'). Ibn al-ʿAmīd story: he said he had not thought anything sweeter than his vizierate until he watched al-Ṭabarānī and al-Jiʿābī debate, al-Ṭabarānī prevailing by memory and al-Jiʿābī by quick wit, and wished he were al-Ṭabarānī. The bio compresses this."
+ }
+]

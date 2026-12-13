@@ -1,6 +1,14 @@
 [
  {
   "teacher": "abbad",
+  "student": "faqihi",
+  "found_in": "x:web:abbad--faqihi",
+  "cite": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf — https://salafcenter.org/9133/",
+  "evidence_ar": "درس عليه مادة الفقه",
+  "note": ""
+ },
+ {
+  "teacher": "abbad",
   "student": "jabiri",
   "found_in": "jabiri",
   "cite": "Tarjamah mukhtaṣarah (Shabakat al-Ājurrī, from his recorded account); death notice, alulama.org, 22 Nov 2022",
@@ -465,6 +473,14 @@
  },
  {
   "teacher": "albani",
+  "student": "faqihi",
+  "found_in": "x:web:albani--faqihi",
+  "cite": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf — https://salafcenter.org/9133/",
+  "evidence_ar": "وقد درس عليه ثلاث سنوات الحديث",
+  "note": ""
+ },
+ {
+  "teacher": "albani",
   "student": "muqbil",
   "found_in": "muqbil",
   "cite": "Tarjamat Abī ʿAbd al-Raḥmān Muqbil ibn Hādī al-Wādiʿī (his own account; excerpts at midad.com)",
@@ -753,6 +769,14 @@
  },
  {
   "teacher": "hafiz-hakami",
+  "student": "faqihi",
+  "found_in": "x:web:hafiz-hakami--faqihi",
+  "cite": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Muṣannafāt — https://mosannefat.net/authors/1166",
+  "evidence_ar": "تتلمذ على عدد من المشايخ في مدارس الشيخ عبد الله القرعاوي العلمية في الجنوب، وكان من شيوخه الشيخ حافظ الحكمي.",
+  "note": ""
+ },
+ {
+  "teacher": "hafiz-hakami",
   "student": "najmi",
   "found_in": "najmi",
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, p. 29",
@@ -830,6 +854,14 @@
   "cite": "al-Durar al-Saniyyah fī al-Ajwibah al-Najdiyyah, 16/382",
   "evidence_ar": "معمورة، وبالفقهاء مشحونة، وأوقاته بالخير مقرونة، وأخلاقه بالزكاء مشهورة. أخذ عنه العلم ابنه الشيخ عبد العزيز، والشيخ عبد الرحمن بن حسن، والشيخ عبد الله أبا بطين، والشيخ سليمان بن عبد الله",
   "note": null
+ },
+ {
+  "teacher": "hammad-ansari",
+  "student": "faqihi",
+  "found_in": "x:web:hammad-ansari--faqihi",
+  "cite": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf — https://salafcenter.org/9133/",
+  "evidence_ar": "الشيخ المحدث حماد بن محمد الأنصاري (listed among his shuyūkh)",
+  "note": ""
  },
  {
   "teacher": "hammad-ansari",
@@ -1078,6 +1110,14 @@
   "cite": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on ʿAbd al-Muḥsin al-ʿAbbād — https://shamela.ws/book/2080/196",
   "evidence_ar": "أمثال الشيخ محمد بن إبراهيم والشيخ عبد العزيز بن باز والشيخ محمد الأمين الشنقيطي ... والشيخ عبد الرزاق عفيفي",
   "note": null
+ },
+ {
+  "teacher": "ibn-baz",
+  "student": "faqihi",
+  "found_in": "x:web:ibn-baz--faqihi",
+  "cite": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf — https://salafcenter.org/9133/",
+  "evidence_ar": "الشيخ العلامة عبد العزيز بن باز رحمه الله (listed under أبرز شيوخه)",
+  "note": ""
  },
  {
   "teacher": "ibn-baz",
@@ -2084,7 +2124,7 @@
   "student": "abu-hanifah",
   "found_in": "shabi",
   "cite": "Siyar Aʿlām al-Nubalāʾ, 4/294 (entry no. 113)",
-  "evidence_ar": "د الرحمن الغداني، وعطاء بن السائب، ومغيرة بن مقسم، ومحمد بن سوقة، ومجالد، ويونس بن أبي إسحاق، وابن أبي ليلى، وأبو حنيفة، وعيسى بن أبي عيسى الحناط (1) ، وع",
+  "evidence_ar": "وابن عون، وإسماعيل بن أبي خالد، وعاصم الأحول، ومكحول الشامي، ومنصور بن عبد الرحمن الغداني، وعطاء بن السائب، ومغيرة بن مقسم، ومحمد بن سوقة، ومجالد، ويونس بن أبي إسحاق، وابن أبي ليلى، وأبو حنيفة",
   "note": null
  },
  {
@@ -2158,6 +2198,14 @@
   "cite": "Biography of ʿAbd Allāh al-ʿAqīl, Midad — https://midad.com/scholar/499",
   "evidence_ar": "أمثال الشيخ العلامة محمد الأمين الشنقيطي صاحب أضواء البيان، والشيخ عبد الرزاق عفيفي، وغيرهما.",
   "note": "at the College of Sharīʿah in al-Riyāḍ"
+ },
+ {
+  "teacher": "shinqiti",
+  "student": "faqihi",
+  "found_in": "x:web:shinqiti--faqihi",
+  "cite": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf — https://salafcenter.org/9133/",
+  "evidence_ar": "الشيخ المفسر محمد الأمين الشنقيطي رحمه الله (listed among his shuyūkh)",
+  "note": ""
  },
  {
   "teacher": "shinqiti",

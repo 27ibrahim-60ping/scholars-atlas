@@ -268,5 +268,59 @@
   "source": "al-Muʿjam al-Jāmiʿ fī Tarājim al-ʿUlamāʾ wa-Ṭalabat al-ʿIlm al-Muʿāṣirīn, entry on Ḥammād al-Anṣārī",
   "quote_ar": "هذا وقد تتلمذ على يديه - رحمه الله - جمع غفير من طلاب العلم والمشايخ ... الشيخ بكر أبو زيد , والشيخ ربيع بن هادي , والشيخ صالح العبود , والشيخ صالح آل الشيخ",
   "note": "named in Ḥammād's biography among his students"
+ },
+ {
+  "key": "albani--faqihi",
+  "teacher": "albani",
+  "student": "faqihi",
+  "url": "https://salafcenter.org/9133/",
+  "source": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf",
+  "quote_ar": "وقد درس عليه ثلاث سنوات الحديث",
+  "note": ""
+ },
+ {
+  "key": "abbad--faqihi",
+  "teacher": "abbad",
+  "student": "faqihi",
+  "url": "https://salafcenter.org/9133/",
+  "source": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf",
+  "quote_ar": "درس عليه مادة الفقه",
+  "note": ""
+ },
+ {
+  "key": "ibn-baz--faqihi",
+  "teacher": "ibn-baz",
+  "student": "faqihi",
+  "url": "https://salafcenter.org/9133/",
+  "source": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf",
+  "quote_ar": "الشيخ العلامة عبد العزيز بن باز رحمه الله (listed under أبرز شيوخه)",
+  "note": ""
+ },
+ {
+  "key": "shinqiti--faqihi",
+  "teacher": "shinqiti",
+  "student": "faqihi",
+  "url": "https://salafcenter.org/9133/",
+  "source": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf",
+  "quote_ar": "الشيخ المفسر محمد الأمين الشنقيطي رحمه الله (listed among his shuyūkh)",
+  "note": ""
+ },
+ {
+  "key": "hammad-ansari--faqihi",
+  "teacher": "hammad-ansari",
+  "student": "faqihi",
+  "url": "https://salafcenter.org/9133/",
+  "source": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Markaz Salaf",
+  "quote_ar": "الشيخ المحدث حماد بن محمد الأنصاري (listed among his shuyūkh)",
+  "note": ""
+ },
+ {
+  "key": "hafiz-hakami--faqihi",
+  "teacher": "hafiz-hakami",
+  "student": "faqihi",
+  "url": "https://mosannefat.net/authors/1166",
+  "source": "Biography of ʿAlī ibn Nāṣir al-Faqīhī, Muṣannafāt",
+  "quote_ar": "تتلمذ على عدد من المشايخ في مدارس الشيخ عبد الله القرعاوي العلمية في الجنوب، وكان من شيوخه الشيخ حافظ الحكمي.",
+  "note": ""
  }
 ]
